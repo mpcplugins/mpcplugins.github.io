@@ -1,0 +1,75 @@
+# Rebuilds the MPC Plugins list every night on GitHub's servers and publishes the site.
+# Uses GitHub's built-in per-run pass (GITHUB_TOKEN). The optional MPC_OUTREACH_TOKEN secret (set by Jason only)
+# lets it post at most one note a day to a maker whose plugin newly became Tested & Working; without it, nothing is sent.
+name: Nightly plugin list
+on:
+  schedule:
+    - cron: '30 4 * * *'      # 4:30 AM UTC every day
+  workflow_dispatch:           # "Run workflow" button
+  push:
+    branches: [main]
+permissions:
+  contents: write              # save the list of known plugin repos back to this repo
+  pages: write
+  id-token: write
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      # The nightly records (date added, download history, known repos, seeds) live on their own "state" branch,
+      # so the robot never commits to main and pushes from Jason's PC never collide with it.
+      - name: Load saved state
+        run: |
+          if git fetch -q origin state; then git checkout FETCH_HEAD -- state && echo "state loaded"; else echo "no saved state yet"; fi
+      - name: Search GitHub and build the list
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MPC_OUTREACH_TOKEN: ${{ secrets.MPC_OUTREACH_TOKEN }}
+        run: python -u -m mpcplugins.build --out site --inspect --outreach --search
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      # --search (every run): finds plugin repos nobody listed yet. A find goes live
+      # only if its files pass every safety check; the rest wait in state/review.json.
+      - name: Save state to the state branch
+        run: |
+          set -e
+          mkdir -p /tmp/st && cp -r state /tmp/st/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch -q origin state; then git checkout -q -f -B state FETCH_HEAD; else git checkout -q -f --orphan state; git rm -rqf . || true; fi
+          rm -rf state seeds.json && cp -r /tmp/st/state .
+          git rm -q --cached --ignore-unmatch seeds.json
+          git add -f state
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -q -m "Nightly state"
+          git push -q origin state
+      # If the build crashed, publish only the error report (state/last_error.txt) so it can be read without signing in.
+      - name: Save the error report
+        if: failure()
+        run: |
+          set -e
+          test -f state/last_error.txt || exit 0
+          cp state/last_error.txt /tmp/last_error.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin state && git checkout -q -f -B state FETCH_HEAD
+          mkdir -p state && cp /tmp/last_error.txt state/last_error.txt
+          git add -f state/last_error.txt && git commit -q -m "Build error report" && git push -q origin state
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
