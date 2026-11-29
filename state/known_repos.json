@@ -193,6 +193,14 @@
   "stars": 0,
   "license": null
  },
+ "TwistedGenetics/Choppage": {
+  "repo": "TwistedGenetics/Choppage",
+  "owner": "TwistedGenetics",
+  "description": "Break chopper for MPC and Desktop",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "sd88me/mpc-vst-clementineXT": {
   "repo": "sd88me/mpc-vst-clementineXT",
   "owner": "sd88me",
@@ -257,6 +265,14 @@
   "stars": 2,
   "license": "GPL-3.0"
  },
+ "shhQuiet/DriftwaterMPC": {
+  "repo": "shhQuiet/DriftwaterMPC",
+  "owner": "shhQuiet",
+  "description": "Driftwater is a stereo insert effect for standalone Akai MPCs. It adds a gently drifting delay to guitar, keys, drums, and other input. Rate, Damp, and Depth shape the motion, LPG lets transients brighten the wet signal, and Mix blends it with the dry input. The Info tab explains the controls and credits the Fairfield Circuitry Shallow Water.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "sunskiefer/DrLogueXXL": {
   "repo": "sunskiefer/DrLogueXXL",
   "owner": "sunskiefer",
@@ -285,6 +301,22 @@
   "repo": "Devko/EffectWerk",
   "owner": "Devko",
   "description": "Effect rack VST for MPC OS on the Akai Force: drive, filter, EQ, compressor/OTT, chorus, phaser/flanger, delay and reverb in any order, macros, LFOs, mod matrix, touchscreen pages",
+  "topics": [],
+  "stars": 1,
+  "license": "MIT"
+ },
+ "petzoospain/EnvFollowerFX": {
+  "repo": "petzoospain/EnvFollowerFX",
+  "owner": "petzoospain",
+  "description": "Envelope follower insert effect for Akai MPC standalone; source code, touch UI assets, and installable ARM binaries.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "lichthaus/mpc-vst-esque80": {
+  "repo": "lichthaus/mpc-vst-esque80",
+  "owner": "lichthaus",
+  "description": "ESQUE80: an 8-voice cross-wave synthesizer plugin for Akai MPC standalone hardware",
   "topics": [],
   "stars": 1,
   "license": "MIT"
@@ -374,6 +406,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "TwistedGenetics/Twisted-Helix": {
+  "repo": "TwistedGenetics/Twisted-Helix",
+  "owner": "TwistedGenetics",
+  "description": "A wavetable synthesizer for jungle, drum & bass and dark bass music (Reese, hoover, growl, neuro, 90s pads), in the spirit of Serum and Massive. It runs natively on Akai standalone MPCs through inMusic's official MPC Plugin SDK (MPC OS 3.10.1+, 32-bit Gen1 incl. MPC One / One Retro, and 64-bit Gen2), and on the desktop as VST3 / AU / Standalone.",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "swtdr34mz-afk/HYDRATE": {
   "repo": "swtdr34mz-afk/HYDRATE",
   "owner": "swtdr34mz-afk",
@@ -382,6 +422,14 @@
   "stars": 6,
   "license": "MPL-2.0"
  },
+ "properstudio/infected-mpc": {
+  "repo": "properstudio/infected-mpc",
+  "owner": "properstudio",
+  "description": "Virus TI emulation plugin for Akai MPC standalone",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
  "sunskiefer/InterzoneXXL": {
   "repo": "sunskiefer/InterzoneXXL",
   "owner": "sunskiefer",
@@ -389,6 +437,22 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "miathedev/mpc-vst-jamclock": {
+  "repo": "miathedev/mpc-vst-jamclock",
+  "owner": "miathedev",
+  "description": "JamClock is a listen-only insert effect for Akai MPC. Put it on an input track carrying your band's live audio (e.g. Input 3/4): it beat-tracks the signal on a background thread and emits MIDI Clock (24 ppq) plus Start/Continue/Stop on its own ALSA sequencer port, JamClock MIDI Out. Connect that port to the MPC app's MIDI input and set the MPC to e",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
+ "Yan-1977/jamiro-mpc": {
+  "repo": "Yan-1977/jamiro-mpc",
+  "owner": "Yan-1977",
+  "description": "Jamiro: Novation X-Station-style polysynth (KS engine) for Akai MPC standalone. Loads your X-Station .syx banks.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "sd88me/mpc-vst-je8086": {
   "repo": "sd88me/mpc-vst-je8086",
@@ -557,6 +621,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "michaelmenesescs/mpc-sequencers": {
+  "repo": "michaelmenesescs/mpc-sequencers",
+  "owner": "michaelmenesescs",
+  "description": "Generative acid sequencer that runs on its own clock, so it keeps playing in the background.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "sd88me/mpc-vst-model72": {
   "repo": "sd88me/mpc-vst-model72",
   "owner": "sd88me",
@@ -597,6 +669,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "sttm/mpc-looper": {
+  "repo": "sttm/mpc-looper",
+  "owner": "sttm",
+  "description": "Four-loop live looper for MPC Standalone: beat/bar-quantized recording up to 32 bars, overdub, host tempo sync, pitch-preserving Warp, undo and separate WAV exports. Gen1/Gen2 builds; MPC OS 3.10.1+.",
+  "topics": [],
+  "stars": 2,
+  "license": "MIT"
+ },
  "poloq-instruments/mpc-vst-plaits": {
   "repo": "poloq-instruments/mpc-vst-plaits",
   "owner": "poloq-instruments",
@@ -604,6 +684,14 @@
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
+ },
+ "jacob-sabella/mpc-addin-sample-kitload": {
+  "repo": "jacob-sabella/mpc-addin-sample-kitload",
+  "owner": "jacob-sabella",
+  "description": "MPC Sample addin: Load Kit bank by bank (the KITLOAD page): put a kit's banks onto the banks you choose, keep the rest",
+  "topics": [],
+  "stars": 1,
+  "license": "MIT"
  },
  "sunskiefer/MS20XXL": {
   "repo": "sunskiefer/MS20XXL",
@@ -669,6 +757,22 @@
   "stars": 4,
   "license": "NOASSERTION"
  },
+ "B0ss-M/MrHighMan": {
+  "repo": "B0ss-M/MrHighMan",
+  "owner": "B0ss-M",
+  "description": "multi-format player for the mpc",
+  "topics": [],
+  "stars": 9,
+  "license": "NOASSERTION"
+ },
+ "krimple/mpc-vst-ondes": {
+  "repo": "krimple/mpc-vst-ondes",
+  "owner": "krimple",
+  "description": "Ondes Martenot-style instrument for Akai MPC OS (native VST2 with an MPC screen skin)",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
  "stampman3000-jpg/op3000": {
   "repo": "stampman3000-jpg/op3000",
   "owner": "stampman3000-jpg",
@@ -713,6 +817,14 @@
   "topics": [],
   "stars": 6,
   "license": "MPL-2.0"
+ },
+ "biomassa/mpc-plugins": {
+  "repo": "biomassa/mpc-plugins",
+  "owner": "biomassa",
+  "description": "Plugins for Akai MPC standalone hardware, made with the MPC Plugin SDK",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "stampman3000-jpg/phase": {
   "repo": "stampman3000-jpg/phase",
@@ -761,6 +873,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "Adison-Negron/Poli-Plugins": {
+  "repo": "Adison-Negron/Poli-Plugins",
+  "owner": "Adison-Negron",
+  "description": "Learn-the-noise spectral de-noiser (RX style): Learn, Threshold, Reduction, 6 nodes, Pass, Diff",
+  "topics": [],
+  "stars": 1,
+  "license": "NOASSERTION"
  },
  "tkleisas/polivoks-1982-vst": {
   "repo": "tkleisas/polivoks-1982-vst",
@@ -978,6 +1098,14 @@
   "stars": 1,
   "license": "AGPL-3.0"
  },
+ "lichthaus/mpc-vst-revvy85": {
+  "repo": "lichthaus/mpc-vst-revvy85",
+  "owner": "lichthaus",
+  "description": "Revvy85: REV7-style 1985 digital reverb for Akai MPC Gen2, emulated hardware running your own V1.0 EPROM (not included)",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "sunskiefer/RMXXXL": {
   "repo": "sunskiefer/RMXXXL",
   "owner": "sunskiefer",
@@ -994,6 +1122,14 @@
   ],
   "stars": 6,
   "license": "GPL-3.0"
+ },
+ "shhQuiet/ScatterloomMPC": {
+  "repo": "shhQuiet/ScatterloomMPC",
+  "owner": "shhQuiet",
+  "description": "A sample-driven euclidean sequencer that uses a Markov chain to choose samples. ",
+  "topics": [],
+  "stars": 1,
+  "license": "MIT"
  },
  "lightlikemusic/sculpt": {
   "repo": "lightlikemusic/sculpt",
@@ -1051,6 +1187,14 @@
   "description": "An SSL 4000 E/G-style mixing console, written from the public behaviour of the 4000 series — as a plugin for the Akai MPC One (MPC OS 3.10.1) and as a Desktop VST3 / AU with the full 8-channel board.",
   "topics": [],
   "stars": 0,
+  "license": "MIT"
+ },
+ "stampman3000-jpg/mpc-stream": {
+  "repo": "stampman3000-jpg/mpc-stream",
+  "owner": "stampman3000-jpg",
+  "description": "Stream is a multichannel USB audio effect send. It needs BlackHole 64ch and a Mac helper app.",
+  "topics": [],
+  "stars": 1,
   "license": "MIT"
  },
  "lightlikemusic/studio424": {
@@ -1123,6 +1267,14 @@
   "stars": 1,
   "license": "MIT"
  },
+ "GreasyCratez/TouchEQ-8": {
+  "repo": "GreasyCratez/TouchEQ-8",
+  "owner": "GreasyCratez",
+  "description": "TouchEQ 8: 8-band touch EQ for standalone Akai MPCs",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "swtdr34mz-afk/TREEGONE": {
   "repo": "swtdr34mz-afk/TREEGONE",
   "owner": "swtdr34mz-afk",
@@ -1162,6 +1314,14 @@
   "topics": [],
   "stars": 0,
   "license": "AGPL-3.0"
+ },
+ "TwistedGenetics/Twisted-Block": {
+  "repo": "TwistedGenetics/Twisted-Block",
+  "owner": "TwistedGenetics",
+  "description": "MPC Tracker Plugin",
+  "topics": [],
+  "stars": 0,
+  "license": null
  },
  "sunskiefer/VARIANT": {
   "repo": "sunskiefer/VARIANT",
@@ -1250,6 +1410,14 @@
   "topics": [],
   "stars": 0,
   "license": "GPL-3.0"
+ },
+ "kuhlenbergtv/Zen-Plus": {
+  "repo": "kuhlenbergtv/Zen-Plus",
+  "owner": "kuhlenbergtv",
+  "description": "Zen+ — AC3 Technologies MPC synthesizer plugin",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "eldontyrellcorp/mpc-plugin-xp08": {
   "repo": "eldontyrellcorp/mpc-plugin-xp08",

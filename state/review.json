@@ -139,6 +139,23 @@
    ]
   },
   {
+   "repo": "jacob-sabella/mpc-addin-filebrowser",
+   "name": "MPC File Browser",
+   "version": "1.1.1",
+   "why": [
+    "risky functions: runs programs",
+    "installer does: downloads files"
+   ]
+  },
+  {
+   "repo": "NoireNext/mpc-folder-sync",
+   "name": "mpc folder sync",
+   "version": "1.7.1",
+   "why": [
+    "risky functions: runs programs, stops programs"
+   ]
+  },
+  {
    "repo": "anthonytheinventor/mpc-plugin-optimize",
    "name": "mpc plugin optimize",
    "version": "1.8.1",
@@ -157,11 +174,35 @@
    ]
   },
   {
+   "repo": "jacob-sabella/mpc-addin-sample-draw-handler",
+   "name": "MPC Sample draw handler addin",
+   "version": "1.1.1",
+   "why": [
+    "risky functions: web server"
+   ]
+  },
+  {
    "repo": "sd88me/mpc-addin-skipback",
    "name": "MPC Skipback",
    "version": "0.6.4",
    "why": [
     "installer does: remounts system read-write"
+   ]
+  },
+  {
+   "repo": "shhQuiet/MPCTemplateChooser",
+   "name": "MPC Template Chooser",
+   "version": "1.0.2",
+   "why": [
+    "risky functions: runs programs, stops programs"
+   ]
+  },
+  {
+   "repo": "iwazowsky/mpc-nam-player",
+   "name": "nam player",
+   "version": "1.0.0",
+   "why": [
+    "risky functions: web server"
    ]
   },
   {
