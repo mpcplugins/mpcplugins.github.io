@@ -1,0 +1,684 @@
+{
+ "baseline": "2026-11-18",
+ "contacted": {
+  "Devko": {
+   "date": "2026-11-19",
+   "plugins": [
+    "effectforce"
+   ],
+   "repo": "Devko/EffectWerk",
+   "url": "https://github.com/Devko/EffectWerk/issues/2"
+  },
+  "Forge-Audio": {
+   "date": "2026-11-20",
+   "plugins": [
+    "mpc-radio"
+   ],
+   "repo": "Forge-Audio/mpc-radio",
+   "url": "https://github.com/Forge-Audio/mpc-radio/issues/1"
+  },
+  "fastgbeats-cmd": {
+   "date": "2026-11-23",
+   "plugins": [
+    "fast-g-bitcrusher"
+   ],
+   "repo": "fastgbeats-cmd/FASTG-BITCRUSHER",
+   "url": "https://github.com/fastgbeats-cmd/FASTG-BITCRUSHER/issues/1"
+  },
+  "keebz": {
+   "date": "2026-11-21",
+   "plugins": [
+    "z950"
+   ],
+   "repo": "keebz/Z950",
+   "url": "https://github.com/keebz/Z950/issues/1"
+  },
+  "shhQuiet": {
+   "date": "2026-11-22",
+   "plugins": [
+    "scatterloom"
+   ],
+   "repo": "shhQuiet/ScatterloomMPC",
+   "url": "https://github.com/shhQuiet/ScatterloomMPC/issues/1"
+  }
+ },
+ "key_check": {
+  "date": "2026-11-29",
+  "login": "mpcplugins",
+  "ok": true,
+  "result": "OK: key for mpcplugins, can post notes",
+  "scopes": [
+   "public_repo"
+  ]
+ },
+ "last_sent": "2026-11-23",
+ "makers_seen": {
+  "303inmyheart": "baseline",
+  "3dthc": "baseline",
+  "Adison-Negron": "2026-11-26",
+  "B0ss-M": "baseline",
+  "Bombest-Audio": "baseline",
+  "CLVRK3": "baseline",
+  "Devko": "baseline",
+  "Eurikon": "baseline",
+  "Forge-Audio": "2026-11-19",
+  "GreasyCratez": "2026-11-29",
+  "GreasySavage": "2026-11-21",
+  "HEADDRUMZ": "2026-11-27",
+  "Lewinator56": "baseline",
+  "Luminous-Works": "baseline",
+  "MagicStino": "baseline",
+  "PotentialBreakfast": "baseline",
+  "RAS-G": "2026-11-21",
+  "SamplingHigh": "baseline",
+  "ShoveD01": "2026-11-29",
+  "Shrekage2024": "baseline",
+  "SoundBot": "2026-11-26",
+  "Sunghyun23": "2026-11-19",
+  "Tinythingz": "baseline",
+  "Yan-1977": "baseline",
+  "anthonytheinventor": "baseline",
+  "asearan": "baseline",
+  "baktagurk": "2026-11-29",
+  "billbiggah-sudo": "2026-11-29",
+  "biloo77-cell": "2026-11-23",
+  "burgerbarn": "baseline",
+  "djokenzi": "baseline",
+  "dnkkit": "baseline",
+  "dollaman04-lgtm": "2026-11-29",
+  "dreamstaticsounds": "baseline",
+  "drj-io": "baseline",
+  "eldontyrellcorp": "baseline",
+  "elizmita": "baseline",
+  "fastgbeats-cmd": "2026-11-21",
+  "frere12": "baseline",
+  "fullbann": "baseline",
+  "gmorb": "baseline",
+  "gonziWeb": "2026-11-26",
+  "jacob-sabella": "baseline",
+  "jamiefaye": "2026-11-21",
+  "jasonnicklaus1980-coder": "2026-11-26",
+  "keebz": "2026-11-19",
+  "krimple": "2026-11-27",
+  "leonardoMirabal": "baseline",
+  "lichthaus": "baseline",
+  "lightlikemusic": "baseline",
+  "macdigi": "baseline",
+  "mcardonaserrano": "baseline",
+  "miathedev": "2026-11-26",
+  "michaelmenesescs": "2026-11-27",
+  "mitchoster": "baseline",
+  "mjasikowski": "2026-11-21",
+  "mmiroshnikov": "baseline",
+  "molgino": "baseline",
+  "mpcplugins": "2026-11-19",
+  "nachtaktiv303": "baseline",
+  "no3z": "baseline",
+  "noahsoconnor": "2026-11-21",
+  "open-mpc": "baseline",
+  "padbangers": "baseline",
+  "poloq-instruments": "baseline",
+  "quirkey": "baseline",
+  "saustin2010": "baseline",
+  "sd88me": "baseline",
+  "shhQuiet": "2026-11-19",
+  "stampman3000-jpg": "baseline",
+  "sttm": "2026-11-21",
+  "sunskiefer": "baseline",
+  "swtdr34mz-afk": "2026-11-25",
+  "timomacquis": "baseline",
+  "tkleisas": "2026-11-29",
+  "tonyalonsotech": "baseline",
+  "vulnerablecodes": "baseline",
+  "ymn27nhnwd-hue": "2026-11-26",
+  "zay2001-beatsbylonza": "baseline"
+ },
+ "paused": "GitHub answered HTTP 307 on 2026-11-24: Moved Permanently",
+ "pending": {
+  "303inmyheart": {
+   "plugins": [
+    "geonkick-mpc"
+   ],
+   "since": "2026-11-23"
+  },
+  "Adison-Negron": {
+   "plugins": [
+    "poliplug",
+    "poliwow",
+    "shhhhh"
+   ],
+   "since": "2026-11-26"
+  },
+  "B0ss-M": {
+   "plugins": [
+    "omni-sampler"
+   ],
+   "since": "2026-11-24"
+  },
+  "Bombest-Audio": {
+   "plugins": [
+    "cluster",
+    "cwo",
+    "dbox",
+    "delay",
+    "digital",
+    "dna",
+    "drumsampler",
+    "drwave",
+    "dsynth",
+    "fm",
+    "grid",
+    "nitro",
+    "op1-suite",
+    "phase",
+    "phone",
+    "pulse",
+    "punch",
+    "sampler",
+    "spring",
+    "string",
+    "voltage"
+   ],
+   "since": "2026-11-19"
+  },
+  "Devko": {
+   "plugins": [
+    "effectforce"
+   ],
+   "since": "2026-11-19"
+  },
+  "Forge-Audio": {
+   "plugins": [
+    "mpc-radio"
+   ],
+   "since": "2026-11-19"
+  },
+  "GreasyCratez": {
+   "plugins": [
+    "moodring"
+   ],
+   "since": "2026-11-29"
+  },
+  "GreasySavage": {
+   "plugins": [
+    "toucheq-8"
+   ],
+   "since": "2026-11-21"
+  },
+  "PotentialBreakfast": {
+   "plugins": [
+    "potentialcrates",
+    "potentialbreakfast-potentialbreaks"
+   ],
+   "since": "2026-11-19"
+  },
+  "RAS-G": {
+   "plugins": [
+    "osc-to-midi"
+   ],
+   "since": "2026-11-21"
+  },
+  "SoundBot": {
+   "plugins": [
+    "fet-compressor"
+   ],
+   "since": "2026-11-26"
+  },
+  "Yan-1977": {
+   "plugins": [
+    "jamiro"
+   ],
+   "since": "2026-11-23"
+  },
+  "anthonytheinventor": {
+   "plugins": [
+    "chimera-mpc"
+   ],
+   "since": "2026-11-29"
+  },
+  "biloo77-cell": {
+   "plugins": [
+    "costello-reverb",
+    "nepenthe",
+    "rev-246"
+   ],
+   "since": "2026-11-23"
+  },
+  "eldontyrellcorp": {
+   "plugins": [
+    "rack-95"
+   ],
+   "since": "2026-11-29"
+  },
+  "fastgbeats-cmd": {
+   "plugins": [
+    "fast-g-bitcrusher"
+   ],
+   "since": "2026-11-21"
+  },
+  "gmorb": {
+   "plugins": [
+    "liminal-hz"
+   ],
+   "since": "2026-11-27"
+  },
+  "gonziWeb": {
+   "plugins": [
+    "beat-and-dungeon"
+   ],
+   "since": "2026-11-26"
+  },
+  "jacob-sabella": {
+   "plugins": [
+    "mpc-sample-kit-load-addin"
+   ],
+   "since": "2026-11-26"
+  },
+  "jamiefaye": {
+   "plugins": [
+    "downrush"
+   ],
+   "since": "2026-11-21"
+  },
+  "keebz": {
+   "plugins": [
+    "z950"
+   ],
+   "since": "2026-11-19"
+  },
+  "krimple": {
+   "plugins": [
+    "ondes"
+   ],
+   "since": "2026-11-27"
+  },
+  "lichthaus": {
+   "plugins": [
+    "revvy85",
+    "md-glitch",
+    "mem-purge"
+   ],
+   "since": "2026-11-26"
+  },
+  "lightlikemusic": {
+   "plugins": [
+    "lx-800",
+    "binaural-echo",
+    "sculpt"
+   ],
+   "since": "2026-11-19"
+  },
+  "miathedev": {
+   "plugins": [
+    "jamclock"
+   ],
+   "since": "2026-11-26"
+  },
+  "mjasikowski": {
+   "plugins": [
+    "mjx-mpc-twister"
+   ],
+   "since": "2026-11-21"
+  },
+  "mmiroshnikov": {
+   "plugins": [
+    "air3",
+    "buttercomp2",
+    "chamber2",
+    "chorusensemble",
+    "console7channel",
+    "density2",
+    "galactic",
+    "galactic2",
+    "galactic3",
+    "galacticvibe",
+    "infinity2",
+    "kalienspaceship",
+    "kcathedral5",
+    "kcosmos",
+    "matrixverb",
+    "pitchdelay",
+    "tapedelay2",
+    "tovinyl4",
+    "verbity2",
+    "zacidlowpass",
+    "zlowpass2"
+   ],
+   "since": "2026-11-19"
+  },
+  "molgino": {
+   "plugins": [
+    "noxed-acidline",
+    "noxed-mpc-overwitch",
+    "noxed-mpc-overwitch-send",
+    "noxed-mpc-usb-bridge",
+    "noxed-prism-wave",
+    "molgino-noxed-acidline",
+    "molgino-noxed-prism-wave"
+   ],
+   "since": "2026-11-19"
+  },
+  "mpcplugins": {
+   "plugins": [
+    "mpc-plugins-manager",
+    "hybrid-phatt",
+    "mpc-plugin-scanner",
+    "trifecta-workstation",
+    "ashy-to-classy",
+    "warm-front-compressor",
+    "reel-to-real",
+    "diskking-670-compressor",
+    "dkx-160-compressor",
+    "king-ex90",
+    "remix16",
+    "king-ex75",
+    "king-ex65",
+    "king-ex70",
+    "king-ex80",
+    "king-ex85",
+    "king-sp-1200"
+   ],
+   "since": "2026-11-19"
+  },
+  "noahsoconnor": {
+   "plugins": [
+    "mpseejay"
+   ],
+   "since": "2026-11-21"
+  },
+  "open-mpc": {
+   "plugins": [
+    "plugin-manager-g2",
+    "open-mpc-pimorph",
+    "plugin-manager-app",
+    "pimorph"
+   ],
+   "since": "2026-11-19"
+  },
+  "sd88me": {
+   "plugins": [
+    "daemon",
+    "daemon-listen",
+    "machinemodule",
+    "machinemodule-tap",
+    "monomodule-fx",
+    "monomodule-one",
+    "mono-101",
+    "crate-digger",
+    "mpc-skipback"
+   ],
+   "since": "2026-11-19"
+  },
+  "shhQuiet": {
+   "plugins": [
+    "scatterloom",
+    "midi-transport",
+    "mpc-template-chooser"
+   ],
+   "since": "2026-11-19"
+  },
+  "stampman3000-jpg": {
+   "plugins": [
+    "op3000",
+    "twenty",
+    "twenty-fx",
+    "voxboy",
+    "voxman",
+    "mpc-clip-bridge"
+   ],
+   "since": "2026-11-21"
+  },
+  "sttm": {
+   "plugins": [
+    "mpc-looper"
+   ],
+   "since": "2026-11-29"
+  },
+  "sunskiefer": {
+   "plugins": [
+    "xxl-pro",
+    "xxl-strip",
+    "xxl-strip-bus",
+    "xxl-strip-master",
+    "remixxxl",
+    "ms20xxl",
+    "amgr",
+    "variant"
+   ],
+   "since": "2026-11-19"
+  },
+  "ymn27nhnwd-hue": {
+   "plugins": [
+    "argevox-geraet"
+   ],
+   "since": "2026-11-26"
+  }
+ },
+ "skip": {},
+ "tested_seen": {
+  "8bit-schmitter-studio": "baseline",
+  "acid": "baseline",
+  "air3": "2026-11-19",
+  "alpha": "baseline",
+  "amgr": "2026-11-24",
+  "argevox-geraet": "2026-11-26",
+  "ashy-to-classy": "2026-11-22",
+  "beat-and-dungeon": "2026-11-26",
+  "binaural-echo": "2026-11-20",
+  "boris-granular": "baseline",
+  "buttercomp2": "2026-11-19",
+  "cadenza": "baseline",
+  "chamber2": "2026-11-19",
+  "chimera-mpc": "2026-11-29",
+  "chorusensemble": "2026-11-19",
+  "clementine-xt": "baseline",
+  "cluster": "2026-11-19",
+  "console7channel": "2026-11-19",
+  "costello-reverb": "2026-11-23",
+  "crate-digger": "2026-11-24",
+  "csxxl": "baseline",
+  "ctrl-mixbus": "baseline",
+  "cwo": "2026-11-19",
+  "daemon": "2026-11-19",
+  "daemon-listen": "2026-11-19",
+  "dbox": "2026-11-19",
+  "delay": "2026-11-19",
+  "density2": "2026-11-19",
+  "dexed-dx7": "baseline",
+  "digital": "2026-11-19",
+  "diskking-670-compressor": "2026-11-23",
+  "djfx-looper-native": "baseline",
+  "dkx-160-compressor": "2026-11-24",
+  "dna": "2026-11-19",
+  "downrush": "2026-11-21",
+  "drips": "baseline",
+  "drumsampler": "2026-11-19",
+  "drwave": "2026-11-19",
+  "dsynth": "2026-11-19",
+  "dub-force-siren": "baseline",
+  "early-reflections": "baseline",
+  "effectforce": "2026-11-19",
+  "eq-artist": "baseline",
+  "esque80": "baseline",
+  "euclid": "baseline",
+  "evil-tuner-xxl": "baseline",
+  "fast-g-bitcrusher": "2026-11-21",
+  "fet-compressor": "2026-11-26",
+  "fm": "2026-11-19",
+  "force-link-audio": "baseline",
+  "galactic": "2026-11-19",
+  "galactic2": "2026-11-19",
+  "galactic3": "2026-11-19",
+  "galacticvibe": "2026-11-19",
+  "geonkick-mpc": "2026-11-23",
+  "glass-spheres": "baseline",
+  "gpp-link": "baseline",
+  "grainbloom": "baseline",
+  "grid": "2026-11-19",
+  "hall": "baseline",
+  "hybrid-phatt": "2026-11-21",
+  "infinity2": "2026-11-19",
+  "jamclock": "2026-11-26",
+  "jamiro": "2026-11-23",
+  "jc303-mpc": "baseline",
+  "jn-106": "baseline",
+  "jv-880": "baseline",
+  "kalienspaceship": "2026-11-19",
+  "kcathedral5": "2026-11-19",
+  "kcosmos": "2026-11-19",
+  "king-ex65": "2026-11-25",
+  "king-ex70": "2026-11-25",
+  "king-ex75": "2026-11-25",
+  "king-ex80": "2026-11-25",
+  "king-ex85": "2026-11-25",
+  "king-ex90": "2026-11-24",
+  "king-sp-1200": "2026-11-26",
+  "liminal-amp": "baseline",
+  "liminal-hz": "2026-11-27",
+  "looper": "baseline",
+  "lucky-dip": "baseline",
+  "lufest": "baseline",
+  "lufs-vu": "baseline",
+  "lx-800": "2026-11-19",
+  "lxrxxl-bazzline": "baseline",
+  "lxrxxl-zynth": "baseline",
+  "machinemodule": "2026-11-19",
+  "machinemodule-tap": "2026-11-19",
+  "matrixverb": "2026-11-19",
+  "md-glitch": "2026-11-29",
+  "mem-purge": "2026-11-29",
+  "meowsynth": "baseline",
+  "midi-transport": "2026-11-24",
+  "mjx-mpc-twister": "2026-11-21",
+  "model-72": "baseline",
+  "molgino-noxed-acidline": "2026-11-23",
+  "molgino-noxed-prism-wave": "2026-11-23",
+  "mono-101": "2026-11-20",
+  "monomodule-fx": "2026-11-19",
+  "monomodule-one": "2026-11-19",
+  "monoslide": "baseline",
+  "moodring": "2026-11-29",
+  "mori": "baseline",
+  "morpho-pe": "baseline",
+  "mpc-clip-bridge": "2026-11-29",
+  "mpc-file-browser": "baseline",
+  "mpc-gateway": "baseline",
+  "mpc-looper": "2026-11-29",
+  "mpc-midi-converter": "baseline",
+  "mpc-multihead-echo": "baseline",
+  "mpc-plaits": "baseline",
+  "mpc-plugin-scanner": "2026-11-21",
+  "mpc-plugins-manager": "2026-11-19",
+  "mpc-radio": "2026-11-19",
+  "mpc-remote-addin": "baseline",
+  "mpc-sample-draw-handler-addin": "baseline",
+  "mpc-sample-kit-load-addin": "2026-11-26",
+  "mpc-skipback": "2026-11-24",
+  "mpc-template-chooser": "2026-11-24",
+  "mpc-usb-audio-addin": "baseline",
+  "mpseejay": "2026-11-21",
+  "ms20xxl": "2026-11-22",
+  "ms2kr": "baseline",
+  "nam": "baseline",
+  "nepenthe": "2026-11-23",
+  "nitro": "2026-11-19",
+  "nodalred2x": "baseline",
+  "noxed-acidline": "2026-11-19",
+  "noxed-mpc-overwitch": "2026-11-19",
+  "noxed-mpc-overwitch-send": "2026-11-19",
+  "noxed-mpc-usb-bridge": "2026-11-19",
+  "noxed-prism-wave": "2026-11-19",
+  "omni-sampler": "2026-11-24",
+  "ondes": "2026-11-27",
+  "op1-suite": "2026-11-19",
+  "op3000": "2026-11-21",
+  "open-mpc-pimorph": "2026-11-19",
+  "osc-to-midi": "2026-11-21",
+  "osirus": "baseline",
+  "ostirusmpc": "baseline",
+  "overcast": "baseline",
+  "padstep-16": "baseline",
+  "phase": "2026-11-19",
+  "phone": "2026-11-19",
+  "pimorph": "2026-11-29",
+  "pitchdelay": "2026-11-19",
+  "plate": "baseline",
+  "plugin-manager-app": "2026-11-24",
+  "plugin-manager-g2": "2026-11-19",
+  "poliplug": "2026-11-26",
+  "poliwow": "2026-11-26",
+  "potential1200": "baseline",
+  "potentialbleed": "baseline",
+  "potentialbreakfast-potentialbreaks": "2026-11-19",
+  "potentialbreaks": "baseline",
+  "potentialcrates": "2026-11-19",
+  "potentialgrit": "baseline",
+  "potentialheat": "baseline",
+  "potentialkits": "baseline",
+  "potentialnoise": "baseline",
+  "potentialpatina": "baseline",
+  "potentialpunch": "baseline",
+  "potentialwarp": "baseline",
+  "potentialwax": "baseline",
+  "prloguexxl": "baseline",
+  "profit-08": "baseline",
+  "profit-5": "baseline",
+  "ps3100xxl": "baseline",
+  "pulse": "2026-11-19",
+  "punch": "2026-11-19",
+  "rack-95": "2026-11-29",
+  "reel-to-real": "2026-11-23",
+  "remix16": "2026-11-24",
+  "remixxxl": "2026-11-19",
+  "rev-246": "2026-11-23",
+  "revvy85": "2026-11-26",
+  "rmxxxl": "baseline",
+  "room": "baseline",
+  "sampler": "2026-11-19",
+  "scatterloom": "2026-11-19",
+  "scratchivision": "baseline",
+  "sculpt": "2026-11-25",
+  "setbfree-organ": "baseline",
+  "shhhhh": "2026-11-26",
+  "spring": "2026-11-19",
+  "sq8lmpc": "baseline",
+  "steprunner-8": "baseline",
+  "stream": "baseline",
+  "string": "2026-11-19",
+  "studio424": "baseline",
+  "sturm-tp": "baseline",
+  "subforce": "baseline",
+  "surgexxl": "baseline",
+  "syn-303": "baseline",
+  "tapedelay2": "2026-11-19",
+  "tidal-verb": "baseline",
+  "toucheq-8": "2026-11-21",
+  "tovinyl4": "2026-11-19",
+  "tributary": "baseline",
+  "trifecta-workstation": "2026-11-21",
+  "twenty": "2026-11-21",
+  "twenty-fx": "2026-11-21",
+  "undertow": "baseline",
+  "vader": "baseline",
+  "variant": "2026-11-24",
+  "vavra": "baseline",
+  "verbity2": "2026-11-19",
+  "vhs-vibes": "baseline",
+  "vintage-military-radio": "baseline",
+  "voltage": "2026-11-19",
+  "voxboy": "2026-11-21",
+  "voxman": "2026-11-21",
+  "warm-front-compressor": "2026-11-23",
+  "warpline": "baseline",
+  "welle": "baseline",
+  "wreck": "baseline",
+  "xenia": "baseline",
+  "xxl-pro": "2026-11-19",
+  "xxl-strip": "2026-11-19",
+  "xxl-strip-bus": "2026-11-19",
+  "xxl-strip-master": "2026-11-19",
+  "z950": "2026-11-19",
+  "zacidlowpass": "2026-11-19",
+  "zlowpass2": "2026-11-19"
+ }
+}

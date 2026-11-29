@@ -1,0 +1,515 @@
+{
+ "3dthc/Nova-Editor": {
+  "found": "2026-11-19"
+ },
+ "asearan/Wavelight": {
+  "found": "2026-11-19"
+ },
+ "Devko/AmbientWerk": {
+  "found": "2026-11-19"
+ },
+ "Devko/GrooveWerk": {
+  "found": "2026-11-19"
+ },
+ "Devko/MasterWerk": {
+  "found": "2026-11-19"
+ },
+ "eldontyrellcorp/mpc-plugin-xp08": {
+  "found": "2026-11-19"
+ },
+ "gmorb/mpc-vst-dragonfly": {
+  "found": "2026-11-19"
+ },
+ "Luminous-Works/mpc-vst-sunflower": {
+  "found": "2026-11-19"
+ },
+ "Luminous-Works/mpc-vst-vulcan-rotary": {
+  "found": "2026-11-19"
+ },
+ "MagicStino/force-openplugin": {
+  "found": "2026-11-19"
+ },
+ "molgino/noxend-mpc-plugins": {
+  "found": "2026-11-19"
+ },
+ "open-mpc/mpc-vst-plugins": {
+  "found": "2026-11-19"
+ },
+ "poloq-instruments/mpc-vst-manager": {
+  "found": "2026-11-19"
+ },
+ "PotentialBreakfast/potential-plugins": {
+  "found": "2026-11-19"
+ },
+ "sunskiefer/DINXXL": {
+  "found": "2026-11-19"
+ },
+ "sunskiefer/EMU": {
+  "found": "2026-11-19"
+ },
+ "sunskiefer/Tone3000MPC": {
+  "found": "2026-11-19"
+ },
+ "timomacquis/piClideaN-MPC": {
+  "found": "2026-11-19"
+ },
+ "lightlikemusic/binaural-echo": {
+  "found": "2026-11-20"
+ },
+ "sd88me/mpc-vst-mono101": {
+  "found": "2026-11-20"
+ },
+ "3dthc/fretty-mpc": {
+  "found": "2026-11-29"
+ },
+ "3dthc/mpc-addin-nova-audio": {
+  "found": "2026-11-29"
+ },
+ "3dthc/MPC-MIDI-Converter": {
+  "found": "2026-11-29"
+ },
+ "3dthc/OB-XD-MPC": {
+  "found": "2026-11-29"
+ },
+ "3dthc/Odin2-MPC": {
+  "found": "2026-11-29"
+ },
+ "3dthc/OxZygen": {
+  "found": "2026-11-29"
+ },
+ "3dthc/Shapey-MPC": {
+  "found": "2026-11-29"
+ },
+ "3dthc/Sonix": {
+  "found": "2026-11-29"
+ },
+ "3dthc/Tropix": {
+  "found": "2026-11-29"
+ },
+ "3dthc/Tuney-MPC": {
+  "found": "2026-11-29"
+ },
+ "asearan/Retrolooper-One-MPC-Force": {
+  "found": "2026-11-29"
+ },
+ "Devko/EffectWerk": {
+  "found": "2026-11-29"
+ },
+ "Devko/PolyWerk": {
+  "found": "2026-11-29"
+ },
+ "Devko/SubWerk": {
+  "found": "2026-11-29"
+ },
+ "eldontyrellcorp/mpc-plugin-grainology": {
+  "found": "2026-11-29"
+ },
+ "eldontyrellcorp/mpc-plugin-ju08": {
+  "found": "2026-11-29"
+ },
+ "eldontyrellcorp/mpc-plugin-rack95": {
+  "found": "2026-11-29"
+ },
+ "gmorb/mpc-vst-dragonfly-early-reflections": {
+  "found": "2026-11-29"
+ },
+ "gmorb/mpc-vst-dragonfly-hall": {
+  "found": "2026-11-29"
+ },
+ "gmorb/mpc-vst-dragonfly-plate": {
+  "found": "2026-11-29"
+ },
+ "gmorb/mpc-vst-dragonfly-room": {
+  "found": "2026-11-29"
+ },
+ "gmorb/mpc-vst-liminal-amp": {
+  "found": "2026-11-29"
+ },
+ "gmorb/mpc-vst-liminal-hz": {
+  "found": "2026-11-29"
+ },
+ "gmorb/mpc-vst-sfizz": {
+  "found": "2026-11-29"
+ },
+ "lightlikemusic/grainbloom": {
+  "found": "2026-11-29"
+ },
+ "lightlikemusic/lx-800": {
+  "found": "2026-11-29"
+ },
+ "lightlikemusic/sculpt": {
+  "found": "2026-11-29"
+ },
+ "lightlikemusic/studio424": {
+  "found": "2026-11-29"
+ },
+ "Luminous-Works/mpc-vst-audity-78": {
+  "found": "2026-11-29"
+ },
+ "Luminous-Works/mpc-vst-Dust-87": {
+  "found": "2026-11-29"
+ },
+ "Luminous-Works/mpc-vst-f4-phantom": {
+  "found": "2026-11-29"
+ },
+ "Luminous-Works/mpc-vst-syzygy": {
+  "found": "2026-11-29"
+ },
+ "MagicStino/Clif-Tape": {
+  "found": "2026-11-29"
+ },
+ "MagicStino/Magic-Tape-Echo": {
+  "found": "2026-11-29"
+ },
+ "MagicStino/pulytek": {
+  "found": "2026-11-29"
+ },
+ "MagicStino/TinyFreaky": {
+  "found": "2026-11-29"
+ },
+ "open-mpc/plugin-manager": {
+  "found": "2026-11-29"
+ },
+ "poloq-instruments/mpc-vst-plaits": {
+  "found": "2026-11-29"
+ },
+ "PotentialBreakfast/mpc-vst-potential1200": {
+  "found": "2026-11-29"
+ },
+ "PotentialBreakfast/mpc-vst-potentialbleed": {
+  "found": "2026-11-29"
+ },
+ "PotentialBreakfast/mpc-vst-potentialbreaks": {
+  "found": "2026-11-29"
+ },
+ "PotentialBreakfast/mpc-vst-potentialcrates": {
+  "found": "2026-11-29"
+ },
+ "PotentialBreakfast/mpc-vst-potentialgrit": {
+  "found": "2026-11-29"
+ },
+ "PotentialBreakfast/mpc-vst-potentialheat": {
+  "found": "2026-11-29"
+ },
+ "PotentialBreakfast/mpc-vst-potentialkits": {
+  "found": "2026-11-29"
+ },
+ "PotentialBreakfast/mpc-vst-potentialnoise": {
+  "found": "2026-11-29"
+ },
+ "PotentialBreakfast/mpc-vst-potentialpatina": {
+  "found": "2026-11-29"
+ },
+ "PotentialBreakfast/mpc-vst-potentialpunch": {
+  "found": "2026-11-29"
+ },
+ "PotentialBreakfast/mpc-vst-potentialwarp": {
+  "found": "2026-11-29"
+ },
+ "PotentialBreakfast/mpc-vst-potentialwax": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-addin-skipback": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-acid": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-acid303": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-airwindows": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-boris": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-clementineXT": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-cratedigger": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-daemon": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-dx7": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-euclid": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-je8086": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-jn106": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-jv880": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-luckydip": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-machinedrum": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-maze": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-model72": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-monomodule": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-morpho-PE": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-ms2kr": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-nodalred2x": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-osirus": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-OTT": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-profit5": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-profit8": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-reverbicon224": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-sturm": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-TR-MPC": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-vavra": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-welle": {
+  "found": "2026-11-29"
+ },
+ "sd88me/mpc-vst-xenia": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/ALPHA": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/AMGR": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/BUSTEDXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/CSXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/DrLogueXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/DroneXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/Evil-Tuner-XXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/GAIAXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/InterzoneXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/Loop-SaboteurXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/LUFest": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/LXR02XXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/LXRXXL-BAZZLINE": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/LXRXXL-ZYNTH": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/MANTRA": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/Meta4MPCXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/MORI": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/MS20XXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/PhyXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/PlateauXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/PrLogueXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/PS3100XXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/reMixXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/RMXXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/SQ8LMPC": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/SurgeXXL": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/VADER": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/VARIANT": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/Wreck": {
+  "found": "2026-11-29"
+ },
+ "sunskiefer/XXL-Strips": {
+  "found": "2026-11-29"
+ },
+ "timomacquis/piAMB-MPC": {
+  "found": "2026-11-29"
+ },
+ "timomacquis/piMorpH-MPC": {
+  "found": "2026-11-29"
+ },
+ "timomacquis/piRemote-Force": {
+  "found": "2026-11-29"
+ },
+ "timomacquis/piToniC-MPC": {
+  "found": "2026-11-29"
+ },
+ "tkleisas/voxcoder-vst": {
+  "found": "2026-11-29"
+ },
+ "anthonytheinventor/chimera-mpc": {
+  "found": "2026-11-29"
+ },
+ "billbiggah-sudo/ssl4000-mixing-board": {
+  "found": "2026-11-29"
+ },
+ "billbiggah-sudo/top-10-boards-mpc": {
+  "found": "2026-11-29"
+ },
+ "leonardoMirabal/frodhes": {
+  "found": "2026-11-29"
+ },
+ "ShoveD01/Wulz": {
+  "found": "2026-11-29"
+ },
+ "swtdr34mz-afk/FAKE5": {
+  "found": "2026-11-29"
+ },
+ "swtdr34mz-afk/Konsequent-37": {
+  "found": "2026-11-29"
+ },
+ "swtdr34mz-afk/PROBLEM-12": {
+  "found": "2026-11-29"
+ },
+ "swtdr34mz-afk/REEVES": {
+  "found": "2026-11-29"
+ },
+ "swtdr34mz-afk/TREEGONE": {
+  "found": "2026-11-29"
+ },
+ "tkleisas/ans-1964": {
+  "found": "2026-11-29"
+ },
+ "tkleisas/bytebeat-vst": {
+  "found": "2026-11-29"
+ },
+ "tkleisas/polivoks-1982-vst": {
+  "found": "2026-11-29"
+ },
+ "ymn27nhnwd-hue/argevox-geraet": {
+  "found": "2026-11-29"
+ },
+ "anthonytheinventor/mpc-plugin-optimize": {
+  "found": "2026-11-29"
+ },
+ "anthonytheinventor/vhs-vibes": {
+  "found": "2026-11-29"
+ },
+ "baktagurk/disco-pole": {
+  "found": "2026-11-29"
+ },
+ "CLVRK3/warpline-mpc": {
+  "found": "2026-11-29"
+ },
+ "dollaman04-lgtm/Chop-Key": {
+  "found": "2026-11-29"
+ },
+ "GreasyCratez/MoodRing": {
+  "found": "2026-11-29"
+ },
+ "jamiefaye/mpc-deluge": {
+  "found": "2026-11-29"
+ },
+ "lichthaus/mpc-vst-md-glitch": {
+  "found": "2026-11-29"
+ },
+ "lichthaus/mpc-vst-mem-purge": {
+  "found": "2026-11-29"
+ },
+ "michaelmenesescs/mpc-schwung-ports": {
+  "found": "2026-11-29"
+ },
+ "shhQuiet/MPCMidiTransport": {
+  "found": "2026-11-29"
+ },
+ "stampman3000-jpg/mpc-clip-bridge": {
+  "found": "2026-11-29"
+ },
+ "stampman3000-jpg/mpc-tributary": {
+  "found": "2026-11-29"
+ },
+ "stampman3000-jpg/op3000": {
+  "found": "2026-11-29"
+ },
+ "stampman3000-jpg/phase": {
+  "found": "2026-11-29"
+ },
+ "stampman3000-jpg/twenty": {
+  "found": "2026-11-29"
+ },
+ "stampman3000-jpg/voxman": {
+  "found": "2026-11-29"
+ },
+ "swtdr34mz-afk/ARIA": {
+  "found": "2026-11-29"
+ },
+ "swtdr34mz-afk/HYDRATE": {
+  "found": "2026-11-29"
+ },
+ "swtdr34mz-afk/PEEK": {
+  "found": "2026-11-29"
+ },
+ "swtdr34mz-afk/PROBLEM-6-VST": {
+  "found": "2026-11-29"
+ }
+}
