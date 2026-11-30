@@ -34,6 +34,14 @@
    ]
   },
   {
+   "repo": "jacob-sabella/mpc-addin-sample-scalemode",
+   "name": "Enable Scale Mode",
+   "version": "0.2.0",
+   "why": [
+    "risky functions: web server"
+   ]
+  },
+  {
    "repo": "sunskiefer/Evil-Tuner-XXL",
    "name": "Evil Tuner XXL",
    "version": "0.2.0",
@@ -139,6 +147,14 @@
    ]
   },
   {
+   "repo": "jacob-sabella/mpc-addin-commander",
+   "name": "MPC Commander addin",
+   "version": "1.3.2",
+   "why": [
+    "risky functions: web server"
+   ]
+  },
+  {
    "repo": "jacob-sabella/mpc-addin-filebrowser",
    "name": "MPC File Browser",
    "version": "1.1.1",
@@ -153,6 +169,14 @@
    "version": "1.7.1",
    "why": [
     "risky functions: runs programs, stops programs"
+   ]
+  },
+  {
+   "repo": "jacob-sabella/mpc-addin-gateway",
+   "name": "MPC Gateway",
+   "version": "1.0.2",
+   "why": [
+    "risky functions: runs programs"
    ]
   },
   {
@@ -174,9 +198,42 @@
    ]
   },
   {
+   "repo": "krimple/mpc-addin-rate-bridge",
+   "name": "MPC Rate Bridge",
+   "version": "0.2.0",
+   "why": [
+    "installer does: remounts system read-write"
+   ]
+  },
+  {
+   "repo": "jacob-sabella/mpc-addin-remote",
+   "name": "MPC Remote addin",
+   "version": "1.4.1",
+   "why": [
+    "risky functions: web server"
+   ]
+  },
+  {
    "repo": "jacob-sabella/mpc-addin-sample-draw-handler",
    "name": "MPC Sample draw handler addin",
    "version": "1.1.1",
+   "why": [
+    "risky functions: web server"
+   ]
+  },
+  {
+   "repo": "jacob-sabella/mpc-addin-sample-rack",
+   "name": "MPC Sample rack addin",
+   "version": "1.1.0",
+   "why": [
+    "risky functions: loads code, runs programs",
+    "installer does: remounts system read-write"
+   ]
+  },
+  {
+   "repo": "jacob-sabella/mpc-addin-sample-scalemode",
+   "name": "MPC Sample Scale Mode",
+   "version": "1.2.0",
    "why": [
     "risky functions: web server"
    ]
@@ -195,6 +252,22 @@
    "version": "1.0.2",
    "why": [
     "risky functions: runs programs, stops programs"
+   ]
+  },
+  {
+   "repo": "sttm/mpcairlink",
+   "name": "mpcairlink",
+   "version": "1.3.0",
+   "why": [
+    "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
+   "repo": "jacob-sabella/mpc-vst-nam",
+   "name": "NAM",
+   "version": "1.1.2",
+   "why": [
+    "risky functions: web server"
    ]
   },
   {
@@ -274,9 +347,9 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager App",
-   "version": "2.1.0",
+   "version": "2.2.0",
    "why": [
-    "risky functions: internet, loads code, runs programs, web server",
+    "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
    ]
   },
@@ -285,7 +358,17 @@
    "name": "Plugin Manager G2",
    "version": "1.1.0",
    "why": [
-    "risky functions: loads code, runs programs, web server"
+    "risky functions: loads code, runs programs, web server",
+    "same plugin ID as open-mpc-plugin-manager-g2 (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/plugin-manager",
+   "name": "Plugin Manager G2",
+   "version": "2.2.0",
+   "why": [
+    "risky functions: internet, loads code, runs programs, web server",
+    "same plugin ID as plugin-manager-g2 (maybe a copy)"
    ]
   },
   {
@@ -326,6 +409,16 @@
    "version": "0.2.0",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
+   "repo": "TwistedGenetics/Twisted-MPC-Breaks",
+   "name": "Twisted Breaks",
+   "version": "1.9.0-build.25",
+   "why": [
+    "failed the file check: needs a newer system library (glibc 2.38) than MPC OS has",
+    "risky functions: loads code, runs programs, stops programs",
+    "download pulled by the safety check"
    ]
   },
   {

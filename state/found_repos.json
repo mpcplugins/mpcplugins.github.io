@@ -589,5 +589,56 @@
  },
  "Yan-1977/jamiro-mpc": {
   "found": "2026-11-29"
+ },
+ "eldontyrellcorp/mpc-plugin-felis": {
+  "found": "2026-11-30"
+ },
+ "jacob-sabella/mpc-addin-commander": {
+  "found": "2026-11-30"
+ },
+ "jacob-sabella/mpc-addin-gateway": {
+  "found": "2026-11-30"
+ },
+ "jacob-sabella/mpc-addin-remote": {
+  "found": "2026-11-30"
+ },
+ "jacob-sabella/mpc-addin-sample-rack": {
+  "found": "2026-11-30"
+ },
+ "jacob-sabella/mpc-addin-sample-scalemode": {
+  "found": "2026-11-30"
+ },
+ "jacob-sabella/mpc-addin-usb-audio": {
+  "found": "2026-11-30"
+ },
+ "jacob-sabella/mpc-vst-chordsmith": {
+  "found": "2026-11-30"
+ },
+ "jacob-sabella/mpc-vst-keyscope": {
+  "found": "2026-11-30"
+ },
+ "jacob-sabella/mpc-vst-nam": {
+  "found": "2026-11-30"
+ },
+ "jacob-sabella/mpc-vst-stompbox": {
+  "found": "2026-11-30"
+ },
+ "jacob-sabella/mpc-vst-tuner": {
+  "found": "2026-11-30"
+ },
+ "krimple/mpc-addin-rate-bridge": {
+  "found": "2026-11-30"
+ },
+ "sttm/mpcairlink": {
+  "found": "2026-11-30"
+ },
+ "sunskiefer/STROBE": {
+  "found": "2026-11-30"
+ },
+ "TwistedGenetics/Crafty-Synth": {
+  "found": "2026-11-30"
+ },
+ "TwistedGenetics/Twisted-MPC-Breaks": {
+  "found": "2026-11-30"
  }
 }

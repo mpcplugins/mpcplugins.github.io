@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -251,7 +251,8 @@
   },
   "eldontyrellcorp": {
    "plugins": [
-    "rack-95"
+    "rack-95",
+    "felis"
    ],
    "since": "2026-11-29"
   },
@@ -410,7 +411,8 @@
     "monomodule-one",
     "mono-101",
     "crate-digger",
-    "mpc-skipback"
+    "mpc-skipback",
+    "acid-303"
    ],
    "since": "2026-11-19"
   },
@@ -448,7 +450,8 @@
     "remixxxl",
     "ms20xxl",
     "amgr",
-    "variant"
+    "variant",
+    "strobe"
    ],
    "since": "2026-11-19"
   },
@@ -463,6 +466,7 @@
  "tested_seen": {
   "8bit-schmitter-studio": "baseline",
   "acid": "baseline",
+  "acid-303": "2026-11-30",
   "air3": "2026-11-19",
   "alpha": "baseline",
   "amgr": "2026-11-24",
@@ -508,6 +512,7 @@
   "euclid": "baseline",
   "evil-tuner-xxl": "baseline",
   "fast-g-bitcrusher": "2026-11-21",
+  "felis": "2026-11-30",
   "fet-compressor": "2026-11-26",
   "fm": "2026-11-19",
   "force-link-audio": "baseline",
@@ -650,6 +655,7 @@
   "steprunner-8": "baseline",
   "stream": "baseline",
   "string": "2026-11-19",
+  "strobe": "2026-11-30",
   "studio424": "baseline",
   "sturm-tp": "baseline",
   "subforce": "baseline",

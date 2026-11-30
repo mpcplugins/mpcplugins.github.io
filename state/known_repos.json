@@ -135,15 +135,15 @@
   "owner": "sd88me",
   "description": "Thirty-eight Airwindows utilities (gain, pan, trims, mid/side, monitoring, mix checks and more) in one plugin.",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "MIT"
  },
  "open-mpc/mpc-vst-plugins": {
   "repo": "open-mpc/mpc-vst-plugins",
   "owner": "open-mpc",
-  "description": "Sunflower Fibonacci Sequencer: two arms step through a Vogel sunflower lattice (3:5 to 34:55 Fibonacci pairs, golden angle) over a Latin/Caribbean percussion bed. Self-sounding, follows the MPC clock. Lumina Aerospace LLC.",
+  "description": "Dual-part analog-modeling synth: two mono parts (Layer / Split / Dual Ch), 2 oscillators with Ring / Sync / Decimator cross-mod, 24 dB low-pass, EG, glide, distortion and delay / chorus / flanger per part, a 4-bar (64-step) sequencer and Motion Sequence per part synced to the MPC clock, RAND randomizer, 4 banks of 128 presets plus a 128-slot user b",
   "topics": [],
-  "stars": 227,
+  "stars": 228,
   "license": "NOASSERTION"
  },
  "lightlikemusic/binaural-echo": {
@@ -201,6 +201,14 @@
   "stars": 0,
   "license": null
  },
+ "jacob-sabella/mpc-vst-chordsmith": {
+  "repo": "jacob-sabella/mpc-vst-chordsmith",
+  "owner": "jacob-sabella",
+  "description": "Chord tool for Akai MPC OS standalone devices: a native VST2 plugin with its own screen skin",
+  "topics": [],
+  "stars": 4,
+  "license": "NOASSERTION"
+ },
  "sd88me/mpc-vst-clementineXT": {
   "repo": "sd88me/mpc-vst-clementineXT",
   "owner": "sd88me",
@@ -216,6 +224,14 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
+ },
+ "TwistedGenetics/Crafty-Synth": {
+  "repo": "TwistedGenetics/Crafty-Synth",
+  "owner": "TwistedGenetics",
+  "description": "Clone of the Modal Craft Synth",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
  },
  "sunskiefer/CSXXL": {
   "repo": "sunskiefer/CSXXL",
@@ -264,6 +280,14 @@
   "topics": [],
   "stars": 2,
   "license": "GPL-3.0"
+ },
+ "biomassa/mpc-plugins": {
+  "repo": "biomassa/mpc-plugins",
+  "owner": "biomassa",
+  "description": "Plugins for Akai MPC standalone hardware, made with the MPC Plugin SDK",
+  "topics": [],
+  "stars": 1,
+  "license": "MIT"
  },
  "shhQuiet/DriftwaterMPC": {
   "repo": "shhQuiet/DriftwaterMPC",
@@ -334,7 +358,7 @@
   "owner": "Luminous-Works",
   "description": "F4 Phantom: an 8-voice subtractive synth for Akai MPC with stereo chorus and a rotary gate (Lumina Aerospace)",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "swtdr34mz-afk/FAKE5": {
@@ -342,8 +366,16 @@
   "owner": "swtdr34mz-afk",
   "description": "A 5-voice (or 10-voice) polysynth in the manner of the Sequential Take 5, as a VST3 for Windows and the Mac, an AU for the Mac, a standalone app and a plugin for Akai MPC hardware. By swtdr34mz. Its sound is its own: two oscillators with the Take 5's continuous SHAPE (sine → saw → square → narrow pulse), linear FM 2>1, a 4-pole ladder low-pass with",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "MPL-2.0"
+ },
+ "eldontyrellcorp/mpc-plugin-felis": {
+  "repo": "eldontyrellcorp/mpc-plugin-felis",
+  "owner": "eldontyrellcorp",
+  "description": "The repository contains the code for my freely available MPC plugin Felis, a duophonic analogue-style synthesizer",
+  "topics": [],
+  "stars": 1,
+  "license": "GPL-3.0"
  },
  "3dthc/fretty-mpc": {
   "repo": "3dthc/fretty-mpc",
@@ -419,7 +451,7 @@
   "owner": "swtdr34mz-afk",
   "description": "ASMR",
   "topics": [],
-  "stars": 6,
+  "stars": 11,
   "license": "MPL-2.0"
  },
  "properstudio/infected-mpc": {
@@ -459,7 +491,7 @@
   "owner": "sd88me",
   "description": "A Roland JP-8000 emulation that runs as a plugin instrument on Akai MPC Gen2 standalone devices. It runs the JP-8000's original firmware on gearmulator's emulation of the synth's chips.",
   "topics": [],
-  "stars": 3,
+  "stars": 4,
   "license": "GPL-3.0"
  },
  "sd88me/mpc-vst-jn106": {
@@ -486,12 +518,20 @@
   "stars": 21,
   "license": "NOASSERTION"
  },
+ "jacob-sabella/mpc-vst-keyscope": {
+  "repo": "jacob-sabella/mpc-vst-keyscope",
+  "owner": "jacob-sabella",
+  "description": "Key and chord detection for MPC OS standalone devices: a native VST2 insert effect that names the key, chord, bass note and tuning from audio or MIDI.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "swtdr34mz-afk/Konsequent-37": {
   "repo": "swtdr34mz-afk/Konsequent-37",
   "owner": "swtdr34mz-afk",
   "description": "Sub",
   "topics": [],
-  "stars": 2,
+  "stars": 4,
   "license": "MPL-2.0"
  },
  "sunskiefer/BUSTEDXXL": {
@@ -650,7 +690,7 @@
   "owner": "sd88me",
   "description": "Monomodule One: the Monomachine's synth engine as an MPC OS instrument (Gen2; runs your own OS file)",
   "topics": [],
-  "stars": 23,
+  "stars": 24,
   "license": "AGPL-3.0"
  },
  "GreasyCratez/MoodRing": {
@@ -691,6 +731,14 @@
   "description": "MPC Sample addin: Load Kit bank by bank (the KITLOAD page): put a kit's banks onto the banks you choose, keep the rest",
   "topics": [],
   "stars": 1,
+  "license": "MIT"
+ },
+ "jacob-sabella/mpc-addin-usb-audio": {
+  "repo": "jacob-sabella/mpc-addin-usb-audio",
+  "owner": "jacob-sabella",
+  "description": "Makes an Akai MPC standalone a class-compliant USB audio interface on its USB device port: an LD_PRELOAD addin",
+  "topics": [],
+  "stars": 15,
   "license": "MIT"
  },
  "sunskiefer/MS20XXL": {
@@ -738,7 +786,7 @@
   "owner": "molgino",
   "description": "Eight-voice wavetable instrument with two oscillators, WAV import slots, unison, modulation matrix, chorus and delay. Original NOXED design.",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "NOASSERTION"
  },
  "3dthc/OB-XD-MPC": {
@@ -762,7 +810,7 @@
   "owner": "B0ss-M",
   "description": "multi-format player for the mpc",
   "topics": [],
-  "stars": 9,
+  "stars": 10,
   "license": "NOASSERTION"
  },
  "krimple/mpc-vst-ondes": {
@@ -817,14 +865,6 @@
   "topics": [],
   "stars": 6,
   "license": "MPL-2.0"
- },
- "biomassa/mpc-plugins": {
-  "repo": "biomassa/mpc-plugins",
-  "owner": "biomassa",
-  "description": "Plugins for Akai MPC standalone hardware, made with the MPC Plugin SDK",
-  "topics": [],
-  "stars": 0,
-  "license": "MIT"
  },
  "stampman3000-jpg/phase": {
   "repo": "stampman3000-jpg/phase",
@@ -1015,7 +1055,7 @@
   "owner": "swtdr34mz-afk",
   "description": "A 12-voice bi-timbral hybrid polysynth in the manner of the Prophet 12 desktop module, as a VST3 for Windows, the Mac and Linux, an AU for the Mac, an LV2 and a standalone app for Linux and the Mac, and a plugin for Akai MPC hardware. By swtdr34mz.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MPL-2.0"
  },
  "swtdr34mz-afk/PROBLEM-6-VST": {
@@ -1189,6 +1229,25 @@
   "stars": 0,
   "license": "MIT"
  },
+ "jacob-sabella/mpc-vst-stompbox": {
+  "repo": "jacob-sabella/mpc-vst-stompbox",
+  "owner": "jacob-sabella",
+  "description": "A whole guitar rig (guitarix and GxPlugins, 219 models, 40 factory presets) as one VST insert effect for Akai MPC OS standalone devices, with a native screen skin",
+  "topics": [
+   "akai-mpc",
+   "amp-sim",
+   "effects-pedal",
+   "guitar",
+   "guitar-effects",
+   "guitarix",
+   "impulse-response",
+   "mpc",
+   "vst",
+   "vst2"
+  ],
+  "stars": 4,
+  "license": "GPL-3.0"
+ },
  "stampman3000-jpg/mpc-stream": {
   "repo": "stampman3000-jpg/mpc-stream",
   "owner": "stampman3000-jpg",
@@ -1196,6 +1255,14 @@
   "topics": [],
   "stars": 1,
   "license": "MIT"
+ },
+ "sunskiefer/STROBE": {
+  "repo": "sunskiefer/STROBE",
+  "owner": "sunskiefer",
+  "description": "STROBE:  hex-spiral sequencer for Akai Force / MPC OS, by L'Cronx.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "lightlikemusic/studio424": {
   "repo": "lightlikemusic/studio424",
@@ -1299,6 +1366,14 @@
   "stars": 2,
   "license": "MIT"
  },
+ "jacob-sabella/mpc-vst-tuner": {
+  "repo": "jacob-sabella/mpc-vst-tuner",
+  "owner": "jacob-sabella",
+  "description": "A chromatic tuner insert for the Akai MPC that draws its needle straight onto the MPC's screen",
+  "topics": [],
+  "stars": 2,
+  "license": "NOASSERTION"
+ },
  "3dthc/Tuney-MPC": {
   "repo": "3dthc/Tuney-MPC",
   "owner": "3dthc",
@@ -1368,7 +1443,7 @@
    "vst2",
    "vst3"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "GPL-3.0"
  },
  "Luminous-Works/mpc-vst-vulcan-rotary": {

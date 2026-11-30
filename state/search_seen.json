@@ -1,13 +1,13 @@
 {
  "sd88me/sd88me.github.io": {
-  "pushed": "2026-11-29T10:37:04Z",
+  "pushed": "2026-11-30T03:58:51Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "open-mpc/open-mpc.github.io": {
-  "pushed": "2026-11-29T10:37:01Z",
+  "pushed": "2026-11-30T03:58:54Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "open-mpc/mpc-vst-plugins": {
   "pushed": "2026-11-19T04:21:30Z",
@@ -15,9 +15,9 @@
   "checked": "2026-11-19"
  },
  "mpcplugins/mpcplugins.github.io": {
-  "pushed": "2026-11-29T11:37:11Z",
+  "pushed": "2026-11-29T11:47:33Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "PotentialBreakfast/mpc-tools": {
   "pushed": "2026-11-19T00:37:58Z",
@@ -45,9 +45,9 @@
   "checked": "2026-11-29"
  },
  "sd88me/sd88me": {
-  "pushed": "2026-11-28T14:19:20Z",
+  "pushed": "2026-11-29T14:22:41Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "MagicStino/force-openplugin": {
   "pushed": "2026-11-18T20:39:49Z",
@@ -150,9 +150,9 @@
   "checked": "2026-11-19"
  },
  "jacob-sabella/juballer": {
-  "pushed": "2026-11-16T23:45:00Z",
+  "pushed": "2026-11-22T18:20:30Z",
   "plugin": false,
-  "checked": "2026-11-19"
+  "checked": "2026-11-30"
  },
  "Luminous-Works/flat-bridge-play": {
   "pushed": "2026-11-16T19:59:25Z",
@@ -175,19 +175,19 @@
   "checked": "2026-11-19"
  },
  "jacob-sabella/gd-dawkit": {
-  "pushed": "2026-11-16T08:16:51Z",
+  "pushed": "2026-11-23T08:16:23Z",
   "plugin": false,
-  "checked": "2026-11-19"
+  "checked": "2026-11-30"
  },
  "open-mpc/mpc-controllers": {
-  "pushed": "2026-11-29T11:11:40Z",
+  "pushed": "2026-11-30T00:08:18Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "jacob-sabella/gd-dawlings": {
-  "pushed": "2026-11-16T00:17:49Z",
+  "pushed": "2026-11-30T00:17:59Z",
   "plugin": false,
-  "checked": "2026-11-19"
+  "checked": "2026-11-30"
  },
  "molgino/synth-city": {
   "pushed": "2026-11-19T12:00:28Z",
@@ -200,9 +200,9 @@
   "checked": "2026-11-29"
  },
  "jacob-sabella/sockbowl-game": {
-  "pushed": "2026-11-15T23:13:26Z",
+  "pushed": "2026-11-29T23:12:57Z",
   "plugin": false,
-  "checked": "2026-11-19"
+  "checked": "2026-11-30"
  },
  "jacob-sabella/dotfiles": {
   "pushed": "2026-11-15T16:34:47Z",
@@ -230,9 +230,9 @@
   "checked": "2026-11-19"
  },
  "jacob-sabella/sockbowl-questions": {
-  "pushed": "2026-11-15T07:22:58Z",
+  "pushed": "2026-11-29T07:22:54Z",
   "plugin": false,
-  "checked": "2026-11-19"
+  "checked": "2026-11-30"
  },
  "jacob-sabella/fretscope": {
   "pushed": "2026-11-15T03:02:44Z",
@@ -240,9 +240,9 @@
   "checked": "2026-11-19"
  },
  "jacob-sabella/sockbowl-ng": {
-  "pushed": "2026-11-15T02:33:07Z",
+  "pushed": "2026-11-29T09:03:58Z",
   "plugin": false,
-  "checked": "2026-11-19"
+  "checked": "2026-11-30"
  },
  "gmorb/nor-studio": {
   "pushed": "2026-11-15T02:28:41Z",
@@ -330,9 +330,9 @@
   "checked": "2026-11-19"
  },
  "sd88me/MPC-ForceLink": {
-  "pushed": "2026-11-29T10:41:35Z",
+  "pushed": "2026-11-29T23:53:47Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "dreamstaticsounds/Qlink-Layout-Converter": {
   "pushed": "2026-11-06T11:14:05Z",
@@ -755,9 +755,9 @@
   "checked": "2026-11-20"
  },
  "molgino/synthcity-core": {
-  "pushed": "2026-11-26T12:36:49Z",
+  "pushed": "2026-11-29T22:37:47Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "Luminous-Works/mpc-HexaSlot-Studio": {
   "pushed": "2026-11-19T13:03:30Z",
@@ -1455,9 +1455,9 @@
   "checked": "2026-11-20"
  },
  "Devko/STRATA": {
-  "pushed": "2026-11-29T11:31:01Z",
+  "pushed": "2026-11-29T14:42:22Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "sd88me/mpc-vst-clementineXT": {
   "pushed": "2026-11-29T10:07:17Z",
@@ -1470,9 +1470,9 @@
   "checked": "2026-11-29"
  },
  "open-mpc/mpc-compat-tests": {
-  "pushed": "2026-11-29T02:30:45Z",
+  "pushed": "2026-11-29T23:41:35Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "Luminous-Works/mpc-vst-syzygy": {
   "pushed": "2026-11-29T00:22:16Z",
@@ -2860,79 +2860,79 @@
   "checked": "2026-11-29"
  },
  "swtdr34mz-afk/DRUMFRUIT": {
-  "pushed": "2026-11-29T11:35:34Z",
+  "pushed": "2026-11-30T05:29:08Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/ULIS-DMNA": {
-  "pushed": "2026-11-29T11:34:28Z",
+  "pushed": "2026-11-30T05:07:56Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/FIKH-ST": {
-  "pushed": "2026-11-29T11:34:25Z",
+  "pushed": "2026-11-30T05:25:10Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/HARTERMIST": {
-  "pushed": "2026-11-29T11:34:01Z",
+  "pushed": "2026-11-30T04:08:53Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/GALA_SH-1T": {
-  "pushed": "2026-11-29T11:33:58Z",
+  "pushed": "2026-11-30T04:19:51Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/SOLARIUM-23A": {
-  "pushed": "2026-11-29T11:33:55Z",
+  "pushed": "2026-11-30T05:46:22Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/NIQUE-D0": {
-  "pushed": "2026-11-29T11:33:51Z",
+  "pushed": "2026-11-30T04:36:06Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/swtdr34mz-afk.github.io": {
-  "pushed": "2026-11-29T11:39:58Z",
+  "pushed": "2026-11-30T04:57:14Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/SCHULTZ": {
-  "pushed": "2026-11-29T11:32:20Z",
+  "pushed": "2026-11-30T05:07:13Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/BR41NROD": {
-  "pushed": "2026-11-29T10:56:12Z",
+  "pushed": "2026-11-29T19:17:43Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/SWTD.audio": {
-  "pushed": "2026-11-29T10:28:50Z",
+  "pushed": "2026-11-29T19:20:34Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/V0LN4": {
-  "pushed": "2026-11-29T10:02:37Z",
+  "pushed": "2026-11-30T05:29:24Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/DR34MLESS": {
-  "pushed": "2026-11-29T09:20:58Z",
+  "pushed": "2026-11-30T04:49:49Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/MF-FRANZB-R": {
-  "pushed": "2026-11-29T08:41:30Z",
+  "pushed": "2026-11-30T05:29:12Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/SUPERLOVA": {
-  "pushed": "2026-11-29T08:31:02Z",
+  "pushed": "2026-11-30T04:55:09Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/W1R3D": {
   "pushed": "2026-11-29T08:27:51Z",
@@ -2940,9 +2940,9 @@
   "checked": "2026-11-29"
  },
  "swtdr34mz-afk/JD-NEIN": {
-  "pushed": "2026-11-28T23:54:35Z",
+  "pushed": "2026-11-30T05:40:12Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/PROBLEM-6-VST": {
   "pushed": "2026-11-28T22:12:03Z",
@@ -3020,9 +3020,9 @@
   "checked": "2026-11-29"
  },
  "swtdr34mz-afk/FIKH-S": {
-  "pushed": "2026-11-28T07:29:14Z",
+  "pushed": "2026-11-29T13:24:40Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  "swtdr34mz-afk/COLLAPSE": {
   "pushed": "2026-11-28T07:29:08Z",
@@ -4243,5 +4243,595 @@
   "pushed": "2026-11-25T10:40:00Z",
   "plugin": false,
   "checked": "2026-11-29"
+ },
+ "tkleisas/michanisma": {
+  "pushed": "2026-11-30T05:50:33Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/0MN1": {
+  "pushed": "2026-11-30T05:49:03Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/T0X1C": {
+  "pushed": "2026-11-30T05:29:22Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/SYNC0P": {
+  "pushed": "2026-11-30T05:29:20Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/SL1D3": {
+  "pushed": "2026-11-30T05:29:18Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/R3W1ND": {
+  "pushed": "2026-11-30T05:29:16Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/HEXENKESSEL": {
+  "pushed": "2026-11-30T05:29:10Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/DAMPF": {
+  "pushed": "2026-11-30T05:29:05Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/SCHALL-RAUM": {
+  "pushed": "2026-11-30T05:17:05Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/UNFASSBAR-M": {
+  "pushed": "2026-11-30T05:15:22Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Paula-s-Revenge": {
+  "pushed": "2026-11-30T04:43:24Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/TORTE-S-N": {
+  "pushed": "2026-11-30T03:42:23Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/PILSNER-23": {
+  "pushed": "2026-11-30T02:42:22Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/P0RT4L": {
+  "pushed": "2026-11-30T02:28:07Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/HD-0815": {
+  "pushed": "2026-11-30T02:26:18Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Twisted-Home": {
+  "pushed": "2026-11-30T01:42:26Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Crafty-Synth": {
+  "pushed": "2026-11-30T01:00:25Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "sunskiefer/miniatureMAKER": {
+  "pushed": "2026-11-29T23:39:04Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "miathedev/metzler.systems": {
+  "pushed": "2026-11-29T22:05:00Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "swtdr34mz-afk/SUPER-GEMEIN": {
+  "pushed": "2026-11-29T20:57:01Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sunskiefer/STROBE": {
+  "pushed": "2026-11-29T20:05:11Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "eldontyrellcorp/mpc-plugin-felis": {
+  "pushed": "2026-11-29T13:35:02Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "biomassa/godoist": {
+  "pushed": "2026-11-29T07:18:40Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "miathedev/ubuntu-cloud-images-lvm": {
+  "pushed": "2026-11-26T19:31:05Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "iwazowsky/tile-composer-releases": {
+  "pushed": "2026-11-25T13:11:59Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "jacob-sabella/mpc-vst-stompbox": {
+  "pushed": "2026-11-25T03:03:36Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "jacob-sabella/mpc-vst-keyscope": {
+  "pushed": "2026-11-25T02:32:47Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "jacob-sabella/mpc-vst-tuner": {
+  "pushed": "2026-11-25T02:32:44Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "jacob-sabella/mpc-addin-sample-rack": {
+  "pushed": "2026-11-25T00:51:59Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "krimple/mpc-addin-rate-bridge": {
+  "pushed": "2026-11-24T22:41:29Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "biomassa/tui-wave": {
+  "pushed": "2026-11-24T15:51:17Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Twisted-MPC-Breaks": {
+  "pushed": "2026-11-23T22:48:48Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Twisted-PolyEnd-Tracker": {
+  "pushed": "2026-11-23T22:33:22Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "jacob-sabella/mpc-vst-nam": {
+  "pushed": "2026-11-23T10:20:42Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/FM1-Chord": {
+  "pushed": "2026-11-22T23:56:57Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/mpcairlink": {
+  "pushed": "2026-11-21T04:55:29Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "Adison-Negron/Change": {
+  "pushed": "2026-11-18T16:10:37Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "jacob-sabella/mpc-addin-commander": {
+  "pushed": "2026-11-16T03:53:52Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "jacob-sabella/mpc-vst-chordsmith": {
+  "pushed": "2026-11-16T03:53:44Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "jacob-sabella/mpc-addin-sample-scalemode": {
+  "pushed": "2026-11-15T21:42:15Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "jacob-sabella/mpc-addin-remote": {
+  "pushed": "2026-11-15T03:01:28Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Twisted-Breaks": {
+  "pushed": "2026-11-14T08:33:50Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "miathedev/miathedev": {
+  "pushed": "2026-11-13T20:40:54Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "biomassa/dingus": {
+  "pushed": "2026-11-13T17:00:55Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "jacob-sabella/mpc-addin-usb-audio": {
+  "pushed": "2026-11-13T00:04:51Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "jacob-sabella/mpc-addin-gateway": {
+  "pushed": "2026-11-13T00:04:45Z",
+  "plugin": true,
+  "checked": "2026-11-30"
+ },
+ "biomassa/mded": {
+  "pushed": "2026-11-12T08:41:42Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/TMProxy": {
+  "pushed": "2026-11-09T01:47:00Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Paulas-Revenge-Amiga-Port": {
+  "pushed": "2026-11-01T19:05:50Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Expenses-App": {
+  "pushed": "2026-10-30T20:38:16Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Twisted-ST": {
+  "pushed": "2026-10-30T10:07:06Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/DREADNOUGHT": {
+  "pushed": "2026-10-28T01:05:10Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Twisted-Timestretch": {
+  "pushed": "2026-10-27T21:42:33Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Super-Massive": {
+  "pushed": "2026-10-24T11:22:27Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/TwistedGenetics-Hoover-": {
+  "pushed": "2026-10-24T10:22:52Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/TwistedGenetics-EraCrush": {
+  "pushed": "2026-10-24T09:30:17Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Dread-Bass": {
+  "pushed": "2026-10-23T22:48:08Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/TwistedGenetics-Vektor": {
+  "pushed": "2026-10-23T22:31:16Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Lo-fi-90s-pad-oscillator": {
+  "pushed": "2026-10-21T23:27:59Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Rollers_Bass": {
+  "pushed": "2026-10-21T22:49:51Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Formant_Mutator-": {
+  "pushed": "2026-10-21T22:38:41Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Vector_Synth": {
+  "pushed": "2026-10-20T19:00:46Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "biomassa/scopolamine": {
+  "pushed": "2026-10-20T14:28:06Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Modbap-Osiris-Fork": {
+  "pushed": "2026-10-19T22:31:01Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "biomassa/linnstrument-max": {
+  "pushed": "2026-10-16T21:32:41Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "kuhlenbergtv/SeleneOrbit.": {
+  "pushed": "2026-10-16T15:16:52Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "TwistedGenetics/Break-Chopper": {
+  "pushed": "2026-10-13T08:13:41Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/android-otel-demo-app-to-devrel-demo": {
+  "pushed": "2026-10-03T21:25:44Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/ios-otel-demo-app-to-devrel-demo": {
+  "pushed": "2026-09-30T15:03:12Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "biomassa/obsidian-icloud-drive-sync": {
+  "pushed": "2026-09-30T14:15:25Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "biomassa/hando": {
+  "pushed": "2026-09-27T20:26:13Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "Adison-Negron/TimelineMaker": {
+  "pushed": "2026-09-27T19:36:40Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "biomassa/linnkit": {
+  "pushed": "2026-09-26T16:45:43Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "biomassa/launchpad": {
+  "pushed": "2026-09-19T14:21:57Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "biomassa/mft-tui": {
+  "pushed": "2026-09-19T01:41:12Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/ytbackend": {
+  "pushed": "2026-09-11T14:58:14Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/tmplay": {
+  "pushed": "2026-09-05T13:50:07Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/tplay": {
+  "pushed": "2026-09-05T13:46:04Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "biomassa/biomassa.github.io": {
+  "pushed": "2026-09-04T22:39:42Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/yt-relay": {
+  "pushed": "2026-08-19T17:23:53Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "biomassa/iObsi": {
+  "pushed": "2026-08-18T07:18:37Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/producerscenter": {
+  "pushed": "2026-06-12T16:33:12Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/trec": {
+  "pushed": "2026-05-23T22:09:57Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "biomassa/max-m4l-stuff": {
+  "pushed": "2026-04-25T18:30:59Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/pydantic-code-reviewer": {
+  "pushed": "2026-04-08T21:51:56Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/rimple-default-collector": {
+  "pushed": "2026-02-17T21:25:29Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/claude-agent-telemetry-experiment": {
+  "pushed": "2026-02-04T21:47:30Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/open-ai-experiments": {
+  "pushed": "2026-01-16T15:46:34Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/microservices-demo-app": {
+  "pushed": "2026-01-14T14:35:59Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/full-stack-up-fetch-spa-with-otel": {
+  "pushed": "2026-01-09T15:00:57Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/react-native-devrel-demo": {
+  "pushed": "2026-01-02T16:07:52Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/YTDAudio": {
+  "pushed": "2025-12-27T09:52:17Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "iwazowsky/life-explorer": {
+  "pushed": "2025-12-15T15:36:11Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/hny-otel-web-sdk-local": {
+  "pushed": "2025-12-12T13:03:47Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/sttm.github.io": {
+  "pushed": "2025-12-11T03:03:54Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/looper_v1": {
+  "pushed": "2025-11-30T05:41:21Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/otel-collector-with-ottl-filter-processor": {
+  "pushed": "2025-11-27T17:51:58Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/AIChess": {
+  "pushed": "2025-11-19T12:56:15Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "Adison-Negron/OCR_img2pdf": {
+  "pushed": "2025-10-18T17:06:51Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/telegram_bot": {
+  "pushed": "2025-10-14T00:08:10Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/nextjs-vercel-otel-experiment": {
+  "pushed": "2025-09-30T15:34:33Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/NewLoop": {
+  "pushed": "2025-09-09T15:00:18Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/looper": {
+  "pushed": "2025-08-28T15:41:58Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/honeycomb-fullstack-react-node-sample": {
+  "pushed": "2025-08-13T18:51:29Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/honeycomb-winston-logs-example": {
+  "pushed": "2025-07-08T19:42:37Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "sttm/test": {
+  "pushed": "2025-06-28T21:58:34Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/GSJugOtelSample": {
+  "pushed": "2025-04-28T20:22:53Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/loadgen-playwright": {
+  "pushed": "2025-04-28T13:27:25Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/hfo-with-different-spas": {
+  "pushed": "2025-04-03T14:24:14Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/honeycomb-custom-frontend-umd-build": {
+  "pushed": "2025-02-25T18:53:02Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "Adison-Negron/DistroHaven": {
+  "pushed": "2025-01-22T18:41:10Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/honeycomb-fullstack-nextjs-demo": {
+  "pushed": "2025-01-16T22:43:07Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/hc-demo-nextjs": {
+  "pushed": "2025-01-07T18:45:16Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "Adison-Negron/Imagine": {
+  "pushed": "2024-12-12T20:13:32Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "Adison-Negron/Axel-Negron": {
+  "pushed": "2024-11-09T15:13:59Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/nextjs-logging-demo": {
+  "pushed": "2024-10-03T02:55:22Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "krimple/msw-testing-demo": {
+  "pushed": "2024-09-20T16:20:18Z",
+  "plugin": false,
+  "checked": "2026-11-30"
+ },
+ "Adison-Negron/Sendto": {
+  "pushed": "2024-08-21T01:30:07Z",
+  "plugin": false,
+  "checked": "2026-11-30"
  }
 }
