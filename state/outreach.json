@@ -253,7 +253,9 @@
    "plugins": [
     "rack-95",
     "felis",
-    "terrarium"
+    "terrarium",
+    "anvil",
+    "noema"
    ],
    "since": "2026-11-29"
   },
@@ -472,6 +474,7 @@
   "air3": "2026-11-19",
   "alpha": "baseline",
   "amgr": "2026-11-24",
+  "anvil": "2026-12-01",
   "argevox-geraet": "2026-11-26",
   "ashy-to-classy": "2026-11-22",
   "beat-and-dungeon": "2026-11-26",
@@ -596,6 +599,7 @@
   "nepenthe": "2026-11-23",
   "nitro": "2026-11-19",
   "nodalred2x": "baseline",
+  "noema": "2026-12-01",
   "noxed-acidline": "2026-11-19",
   "noxed-mpc-overwitch": "2026-11-19",
   "noxed-mpc-overwitch-send": "2026-11-19",

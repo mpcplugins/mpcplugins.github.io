@@ -98,6 +98,14 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
+ "eldontyrellcorp/mpc-plugin-anvil": {
+  "repo": "eldontyrellcorp/mpc-plugin-anvil",
+  "owner": "eldontyrellcorp",
+  "description": "The repository contains the code for my freely available MPC plugin Anvil, an analogue-style percussion synthesizer",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
  "billbiggah-sudo/top-10-boards-mpc": {
   "repo": "billbiggah-sudo/top-10-boards-mpc",
   "owner": "billbiggah-sudo",
@@ -451,7 +459,7 @@
   "owner": "swtdr34mz-afk",
   "description": "ASMR",
   "topics": [],
-  "stars": 13,
+  "stars": 14,
   "license": "MPL-2.0"
  },
  "sunskiefer/InterzoneXXL": {
@@ -761,6 +769,14 @@
   "repo": "sd88me/mpc-vst-nodalred2x",
   "owner": "sd88me",
   "description": "A Clavia Nord Lead 2x emulation that runs as a plugin instrument on Akai MPC Gen2 standalone devices (MPC Live III and other aarch64 MPCs), with a full touchscreen editor and Q-Link control.",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
+ "eldontyrellcorp/mpc-plugin-noema": {
+  "repo": "eldontyrellcorp/mpc-plugin-noema",
+  "owner": "eldontyrellcorp",
+  "description": "The repository contains the code for my freely available MPC plugin Noema, an eight-voice analogue-style polysynth",
   "topics": [],
   "stars": 0,
   "license": "GPL-3.0"
