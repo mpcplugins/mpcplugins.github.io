@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -252,7 +252,8 @@
   "eldontyrellcorp": {
    "plugins": [
     "rack-95",
-    "felis"
+    "felis",
+    "terrarium"
    ],
    "since": "2026-11-29"
   },
@@ -310,7 +311,8 @@
    "plugins": [
     "lx-800",
     "binaural-echo",
-    "sculpt"
+    "sculpt",
+    "linear"
    ],
    "since": "2026-11-19"
   },
@@ -545,6 +547,7 @@
   "king-sp-1200": "2026-11-26",
   "liminal-amp": "baseline",
   "liminal-hz": "2026-11-27",
+  "linear": "2026-12-01",
   "looper": "baseline",
   "lucky-dip": "baseline",
   "lufest": "baseline",
@@ -662,6 +665,7 @@
   "surgexxl": "baseline",
   "syn-303": "baseline",
   "tapedelay2": "2026-11-19",
+  "terrarium": "2026-12-01",
   "tidal-verb": "baseline",
   "toucheq-8": "2026-11-21",
   "tovinyl4": "2026-11-19",

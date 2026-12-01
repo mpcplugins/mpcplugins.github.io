@@ -640,5 +640,11 @@
  },
  "TwistedGenetics/Twisted-MPC-Breaks": {
   "found": "2026-11-30"
+ },
+ "eldontyrellcorp/mpc-plugin-terrarium": {
+  "found": "2026-12-01"
+ },
+ "lightlikemusic/linear": {
+  "found": "2026-12-01"
  }
 }
