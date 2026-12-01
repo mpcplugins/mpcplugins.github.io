@@ -141,6 +141,14 @@
             "description": "King EX65 by The Disk King: Inspired by the Akai EX65D digital delay (1987). Delay time RANGE (2, 8, 32, 128, 512 ms) x MULTI (x0.5 to x2) = 1 to 1024 ms, FEED BACK, RATE and WIDTH modulation (chorus, flanger, doubling, tape wobble), DELAY LEVEL, HOLD (loops the echoes forever), INPUT light, EFFECT in/out with the echoes ringing out. Part of The King Rack: six free 80s half-rack effects. Find it in a track's Insert Effects.",
             "about": "",
             "source_url": "https://github.com/mpcplugins/community-plugins/tree/main/king-ex65"
+        },
+        "expansion-manager": {
+            "maker": "The Disk King",
+            "kind": "instrument",
+            "style": "utility",
+            "description": "Expansion Manager by The Disk King: install MPC expansion packs (.xpn) right on your MPC, no computer needed. Pick the drive, see free space, track what is installed where, uninstall to start faster. The green GET / DOWNLOAD EXPANSIONS tab gets free expansions from The Disk King with their cover photos.",
+            "about": "",
+            "source_url": "https://github.com/mpcplugins/community-plugins/tree/main/expansion-manager"
         }
     },
     "featured": [
