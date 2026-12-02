@@ -148,7 +148,7 @@
   {
    "repo": "stampman3000-jpg/mpc-clip-bridge",
    "name": "MPC Clip Bridge",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "why": [
     "risky functions: internet, web server",
     "installer does: remounts system read-write"
@@ -412,11 +412,27 @@
    ]
   },
   {
+   "repo": "hed0rah/skywave-mpc",
+   "name": "skywave",
+   "version": "0.6.3",
+   "why": [
+    "risky functions: internet"
+   ]
+  },
+  {
    "repo": "sunskiefer/SurgeXXL",
    "name": "SurgeXXL",
    "version": "0.2.0",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
+   "repo": "stampman3000-jpg/trackboy",
+   "name": "TrackBoy",
+   "version": "1.0.1",
+   "why": [
+    "risky functions: internet, loads code"
    ]
   },
   {

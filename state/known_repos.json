@@ -151,7 +151,7 @@
   "owner": "open-mpc",
   "description": "VK: Yuri's hybrid. An analogue chain - saw, pulse or sub, a state variable filter and one envelope - running into a digital wrecking stage of fold, crush and downsampling, with a thirty-two step octave grid driving it.",
   "topics": [],
-  "stars": 228,
+  "stars": 230,
   "license": "NOASSERTION"
  },
  "lightlikemusic/binaural-echo": {
@@ -262,7 +262,7 @@
   "owner": "sd88me",
   "description": "Dexed (DX7) native VST2 plugin port for Akai MPC OS / Force",
   "topics": [],
-  "stars": 10,
+  "stars": 11,
   "license": "GPL-3.0"
  },
  "sunskiefer/DINXXL": {
@@ -321,6 +321,14 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
+ "swtdr34mz-afk/HYDRATE": {
+  "repo": "swtdr34mz-afk/HYDRATE",
+  "owner": "swtdr34mz-afk",
+  "description": "ASMR",
+  "topics": [],
+  "stars": 14,
+  "license": "MPL-2.0"
+ },
  "Luminous-Works/mpc-vst-Dust-87": {
   "repo": "Luminous-Works/mpc-vst-Dust-87",
   "owner": "Luminous-Works",
@@ -361,14 +369,6 @@
   "stars": 2,
   "license": "MIT"
  },
- "Luminous-Works/mpc-vst-f4-phantom": {
-  "repo": "Luminous-Works/mpc-vst-f4-phantom",
-  "owner": "Luminous-Works",
-  "description": "F4 Phantom: an 8-voice subtractive synth for Akai MPC with stereo chorus and a rotary gate (Lumina Aerospace)",
-  "topics": [],
-  "stars": 2,
-  "license": "MIT"
- },
  "swtdr34mz-afk/FAKE5": {
   "repo": "swtdr34mz-afk/FAKE5",
   "owner": "swtdr34mz-afk",
@@ -376,6 +376,14 @@
   "topics": [],
   "stars": 5,
   "license": "MPL-2.0"
+ },
+ "Luminous-Works/mpc-vst-f4-phantom": {
+  "repo": "Luminous-Works/mpc-vst-f4-phantom",
+  "owner": "Luminous-Works",
+  "description": "F4 Phantom: an 8-voice subtractive synth for Akai MPC with stereo chorus and a rotary gate (Lumina Aerospace)",
+  "topics": [],
+  "stars": 2,
+  "license": "MIT"
  },
  "eldontyrellcorp/mpc-plugin-felis": {
   "repo": "eldontyrellcorp/mpc-plugin-felis",
@@ -454,13 +462,19 @@
   "stars": 0,
   "license": null
  },
- "swtdr34mz-afk/HYDRATE": {
-  "repo": "swtdr34mz-afk/HYDRATE",
-  "owner": "swtdr34mz-afk",
-  "description": "ASMR",
-  "topics": [],
-  "stars": 14,
-  "license": "MPL-2.0"
+ "Holla-Back-Entertainment/hs-mpc-free": {
+  "repo": "Holla-Back-Entertainment/hs-mpc-free",
+  "owner": "Holla-Back-Entertainment",
+  "description": "Tube channel strip: tube drive, high-pass, opto compressor and four-band EQ with order switch.",
+  "topics": [
+   "akai-mpc",
+   "audio-effects",
+   "mpc",
+   "mpc-sample",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "sunskiefer/InterzoneXXL": {
   "repo": "sunskiefer/InterzoneXXL",
@@ -874,14 +888,6 @@
   "stars": 3,
   "license": "NOASSERTION"
  },
- "swtdr34mz-afk/PEEK": {
-  "repo": "swtdr34mz-afk/PEEK",
-  "owner": "swtdr34mz-afk",
-  "description": "SUM 41",
-  "topics": [],
-  "stars": 8,
-  "license": "MPL-2.0"
- },
  "stampman3000-jpg/phase": {
   "repo": "stampman3000-jpg/phase",
   "owner": "stampman3000-jpg",
@@ -913,6 +919,22 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "swtdr34mz-afk/PEEK": {
+  "repo": "swtdr34mz-afk/PEEK",
+  "owner": "swtdr34mz-afk",
+  "description": "SUM 41",
+  "topics": [],
+  "stars": 8,
+  "license": "MPL-2.0"
+ },
+ "justinknight93/pitchsnap": {
+  "repo": "justinknight93/pitchsnap",
+  "owner": "justinknight93",
+  "description": "A vocal tune knob effect for the MPC Sample.",
+  "topics": [],
+  "stars": 2,
+  "license": null
  },
  "timomacquis/piToniC-MPC": {
   "repo": "timomacquis/piToniC-MPC",
@@ -1483,7 +1505,7 @@
   "owner": "CLVRK3",
   "description": "The Vital spectral-warping wavetable synth engine, running as a plugin on MPC standalone, built with the MPC Plugin SDK. It runs Vital's real engine, not a copy of it: the same oscillators, warps, filters, envelopes, LFOs, modulation matrix and effects. It plays .vital patches. Vital's GUI is not included because the MPC has no plugin windows. Inst",
   "topics": [],
-  "stars": 7,
+  "stars": 8,
   "license": "GPL-3.0"
  },
  "asearan/Wavelight": {
