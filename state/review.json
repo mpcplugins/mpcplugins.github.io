@@ -18,6 +18,14 @@
    ]
   },
   {
+   "repo": "tonyalonsotech/CTRL-Manager",
+   "name": "CTRL Manager",
+   "version": "1.6.0",
+   "why": [
+    "risky functions: loads code, runs programs"
+   ]
+  },
+  {
    "repo": "sd88me/mpc-vst-daemon",
    "name": "Daemon",
    "version": "1.0.1",
@@ -378,11 +386,21 @@
    ]
   },
   {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "Plugin Manager G2",
+   "version": "1.1.0",
+   "why": [
+    "risky functions: loads code, runs programs, web server",
+    "same plugin ID as open-mpc-plugin-manager-g2 (maybe a copy)"
+   ]
+  },
+  {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager G2",
    "version": "2.2.0",
    "why": [
-    "risky functions: internet, loads code, runs programs, web server"
+    "risky functions: internet, loads code, runs programs, web server",
+    "same plugin ID as plugin-manager-g2 (maybe a copy)"
    ]
   },
   {

@@ -64,18 +64,22 @@
   "Forge-Audio": "2026-11-19",
   "GreasyCratez": "2026-11-29",
   "GreasySavage": "2026-11-21",
+  "Guizmoh": "2026-12-03",
   "HEADDRUMZ": "2026-11-27",
   "Holla-Back-Entertainment": "2026-12-02",
   "Lewinator56": "baseline",
   "Luminous-Works": "baseline",
+  "MELTDOWN-PLUGINS": "2026-12-03",
   "MagicStino": "baseline",
   "PotentialBreakfast": "baseline",
   "RAS-G": "2026-11-21",
+  "Saiasan": "2026-12-03",
   "SamplingHigh": "baseline",
   "ShoveD01": "2026-11-29",
   "Shrekage2024": "baseline",
   "SoundBot": "2026-11-26",
   "Sunghyun23": "2026-11-19",
+  "SureEel": "2026-12-03",
   "Tinythingz": "baseline",
   "TwistedGenetics": "2026-11-29",
   "Yan-1977": "baseline",
@@ -86,13 +90,16 @@
   "biloo77-cell": "2026-11-23",
   "biomassa": "2026-11-29",
   "burgerbarn": "baseline",
+  "chighja": "2026-12-03",
   "djokenzi": "baseline",
   "dnkkit": "baseline",
   "dollaman04-lgtm": "2026-11-29",
+  "dominikglaser": "2026-12-03",
   "dreamstaticsounds": "baseline",
   "drj-io": "baseline",
   "eldontyrellcorp": "baseline",
   "elizmita": "baseline",
+  "ericscorpse": "2026-12-03",
   "fastgbeats-cmd": "2026-11-21",
   "frere12": "baseline",
   "fullbann": "baseline",
@@ -101,6 +108,7 @@
   "jacob-sabella": "baseline",
   "jamiefaye": "2026-11-21",
   "jasonnicklaus1980-coder": "2026-11-26",
+  "jnehring": "2026-12-03",
   "justinknight93": "2026-12-02",
   "karmadealer": "2026-12-03",
   "keebz": "2026-11-19",
@@ -131,6 +139,7 @@
   "saustin2010": "baseline",
   "sd88me": "baseline",
   "shhQuiet": "2026-11-19",
+  "somogyimarketing-ux": "2026-12-03",
   "stampman3000-jpg": "baseline",
   "sttm": "2026-11-21",
   "sunskiefer": "baseline",
@@ -138,7 +147,9 @@
   "timomacquis": "baseline",
   "tkleisas": "2026-11-29",
   "tonyalonsotech": "baseline",
+  "unauthorised-service": "2026-12-03",
   "vulnerablecodes": "baseline",
+  "xdma": "2026-12-03",
   "ymn27nhnwd-hue": "2026-11-26",
   "zay2001-beatsbylonza": "baseline"
  },
@@ -227,6 +238,12 @@
    ],
    "since": "2026-11-21"
   },
+  "Saiasan": {
+   "plugins": [
+    "samplepanzer"
+   ],
+   "since": "2026-12-03"
+  },
   "SoundBot": {
    "plugins": [
     "fet-compressor"
@@ -263,6 +280,14 @@
    ],
    "since": "2026-11-29"
   },
+  "ericscorpse": {
+   "plugins": [
+    "corpsegnawer",
+    "corpsewraith",
+    "vk"
+   ],
+   "since": "2026-12-03"
+  },
   "fastgbeats-cmd": {
    "plugins": [
     "fast-g-bitcrusher"
@@ -277,7 +302,8 @@
   },
   "gonziWeb": {
    "plugins": [
-    "beat-and-dungeon"
+    "beat-and-dungeon",
+    "monolith"
    ],
    "since": "2026-11-26"
   },
@@ -444,6 +470,12 @@
    ],
    "since": "2026-11-19"
   },
+  "somogyimarketing-ux": {
+   "plugins": [
+    "lyrics"
+   ],
+   "since": "2026-12-03"
+  },
   "stampman3000-jpg": {
    "plugins": [
     "op3000",
@@ -505,6 +537,8 @@
   "clementine-xt": "baseline",
   "cluster": "2026-11-19",
   "console7channel": "2026-11-19",
+  "corpsegnawer": "2026-12-03",
+  "corpsewraith": "2026-12-03",
   "costello-reverb": "2026-11-23",
   "crate-digger": "2026-11-24",
   "csxxl": "baseline",
@@ -575,6 +609,7 @@
   "lx-800": "2026-11-19",
   "lxrxxl-bazzline": "baseline",
   "lxrxxl-zynth": "baseline",
+  "lyrics": "2026-12-03",
   "machinemodule": "2026-11-19",
   "machinemodule-tap": "2026-11-19",
   "matrixverb": "2026-11-19",
@@ -587,6 +622,7 @@
   "molgino-noxed-acidline": "2026-11-23",
   "molgino-noxed-prism-wave": "2026-11-23",
   "mono-101": "2026-11-20",
+  "monolith": "2026-12-03",
   "monomodule-fx": "2026-11-19",
   "monomodule-one": "2026-11-19",
   "monoslide": "baseline",
@@ -670,6 +706,7 @@
   "revvy85": "2026-11-26",
   "rmxxxl": "baseline",
   "room": "baseline",
+  "samplepanzer": "2026-12-03",
   "sampler": "2026-11-19",
   "scatterloom": "2026-11-19",
   "scratchivision": "baseline",
@@ -704,6 +741,7 @@
   "verbity2": "2026-11-19",
   "vhs-vibes": "baseline",
   "vintage-military-radio": "baseline",
+  "vk": "2026-12-03",
   "voltage": "2026-11-19",
   "voxboy": "2026-11-21",
   "voxman": "2026-11-21",

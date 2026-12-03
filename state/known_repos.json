@@ -233,6 +233,22 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "ericscorpse/corpsesoniq-corpsegnawer": {
+  "repo": "ericscorpse/corpsesoniq-corpsegnawer",
+  "owner": "ericscorpse",
+  "description": "Hard-clipping distortion plugin for Akai MPC standalone.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "ericscorpse/corpsesoniq-corpsewraith": {
+  "repo": "ericscorpse/corpsesoniq-corpsewraith",
+  "owner": "ericscorpse",
+  "description": "Pitch shifter and delay plugin for Akai MPC standalone.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "TwistedGenetics/Crafty-Synth": {
   "repo": "TwistedGenetics/Crafty-Synth",
   "owner": "TwistedGenetics",
@@ -248,6 +264,14 @@
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
+ },
+ "tonyalonsotech/CTRL-MixBus": {
+  "repo": "tonyalonsotech/CTRL-MixBus",
+  "owner": "tonyalonsotech",
+  "description": "Professional stereo mixing and processing effect for Akai MPC",
+  "topics": [],
+  "stars": 0,
+  "license": "AGPL-3.0"
  },
  "sd88me/mpc-vst-daemon": {
   "repo": "sd88me/mpc-vst-daemon",
@@ -280,6 +304,14 @@
   "topics": [],
   "stars": 1,
   "license": null
+ },
+ "jnehring/mpc-plugins": {
+  "repo": "jnehring/mpc-plugins",
+  "owner": "jnehring",
+  "description": "Open-source plugins by Jan Nehring for two platforms:",
+  "topics": [],
+  "stars": 1,
+  "license": "MIT"
  },
  "jamiefaye/mpc-deluge": {
   "repo": "jamiefaye/mpc-deluge",
@@ -321,6 +353,29 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
+ "chighja/druid-mpc": {
+  "repo": "chighja/druid-mpc",
+  "owner": "chighja",
+  "description": "A Prophet-5-style polyphonic synthesizer for Akai MPC standalone (MPC OS 3.10.1+, External Plugin Support), by BIG1990. An original design in that tradition, not an emulation of any specific instrument.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "xdma/DigitaktBridge": {
+  "repo": "xdma/DigitaktBridge",
+  "owner": "xdma",
+  "description": "DT Track: Elektron Digitakt tracks over USB (Overbridge) on the Akai MPC Live III, each with its own MPC effects. Syntakt, Digitone and Analog Heat support coming.",
+  "topics": [
+   "akai-mpc",
+   "digitakt",
+   "elektron",
+   "mpc-live-3",
+   "overbridge",
+   "vst"
+  ],
+  "stars": 2,
+  "license": "GPL-3.0"
+ },
  "swtdr34mz-afk/HYDRATE": {
   "repo": "swtdr34mz-afk/HYDRATE",
   "owner": "swtdr34mz-afk",
@@ -344,6 +399,14 @@
   "topics": [],
   "stars": 1,
   "license": "MIT"
+ },
+ "SureEel/plug-in-collection": {
+  "repo": "SureEel/plug-in-collection",
+  "owner": "SureEel",
+  "description": "a collection of vibe-coded effects that i wanted and thought someone else might too.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "petzoospain/EnvFollowerFX": {
   "repo": "petzoospain/EnvFollowerFX",
@@ -392,6 +455,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "unauthorised-service/freedrum": {
+  "repo": "unauthorised-service/freedrum",
+  "owner": "unauthorised-service",
+  "description": "MPC vst2 drum accompaniment jamming buddy",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "3dthc/fretty-mpc": {
   "repo": "3dthc/fretty-mpc",
@@ -620,6 +691,22 @@
   "stars": 2,
   "license": "NOASSERTION"
  },
+ "somogyimarketing-ux/mpc-lyrics-viewer": {
+  "repo": "somogyimarketing-ux/mpc-lyrics-viewer",
+  "owner": "somogyimarketing-ux",
+  "description": "Lyrics: shows lyrics, chord charts and notes from .txt files on the Akai MPC touch screen (VST2 effect, MIT)",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
+ "fullbann/mpc-vst-m-one": {
+  "repo": "fullbann/mpc-vst-m-one",
+  "owner": "fullbann",
+  "description": "A Korg M1-style ROM workstation for MPC OS standalone devices (Akai Force, MPC One/Live/X/Key on Gen1; MPC XL, Live III on Gen2): 100 programs, 100 combinations, the M1's 33 effects, quick-edit knobs, a Library of SysEx banks.",
+  "topics": [],
+  "stars": 4,
+  "license": "GPL-3.0"
+ },
  "MagicStino/Magic-Tape-Echo": {
   "repo": "MagicStino/Magic-Tape-Echo",
   "owner": "MagicStino",
@@ -683,6 +770,22 @@
   "stars": 0,
   "license": "MIT"
  },
+ "dominikglaser/millstone-mpc": {
+  "repo": "dominikglaser/millstone-mpc",
+  "owner": "dominikglaser",
+  "description": "Millstone: an 8-voice hybrid synth for Akai MPC standalone hardware. Three Mutable Instruments Plaits oscillators per voice (or Elements), a 24 dB ladder filter, Tides, two LFOs, Euclidean clocks, a patch bay, phaser, chorus, tape echo and reverb, with 750 presets.",
+  "topics": [
+   "akai-mpc",
+   "audio-plugin",
+   "mpc",
+   "mutable-instruments",
+   "plaits",
+   "synthesizer",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "michaelmenesescs/mpc-sequencers": {
   "repo": "michaelmenesescs/mpc-sequencers",
   "owner": "michaelmenesescs",
@@ -706,6 +809,14 @@
   "topics": [],
   "stars": 1,
   "license": "AGPL-3.0"
+ },
+ "gonziWeb/gonzi-audio-mpc-plugins": {
+  "repo": "gonziWeb/gonzi-audio-mpc-plugins",
+  "owner": "gonziWeb",
+  "description": "Open-source instrument and effect plugins for Akai MPC standalone, by Gonzi Audio. They are built with inMusic's official MPC Plugin SDK and install the official way: copy a folder into VST2 Plugins. No root access and no firmware change.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "sd88me/mpc-vst-monomodule": {
   "repo": "sd88me/mpc-vst-monomodule",
@@ -880,6 +991,14 @@
   "stars": 2,
   "license": "GPL-3.0"
  },
+ "dnkkit/OsTirusMPC": {
+  "repo": "dnkkit/OsTirusMPC",
+  "owner": "dnkkit",
+  "description": "Virus TI Snow emulation for MPC standalone by Pryonix",
+  "topics": [],
+  "stars": 2,
+  "license": "GPL-3.0"
+ },
  "sd88me/mpc-vst-OTT": {
   "repo": "sd88me/mpc-vst-OTT",
   "owner": "sd88me",
@@ -887,6 +1006,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "chighja/overtime-mpc": {
+  "repo": "chighja/overtime-mpc",
+  "owner": "chighja",
+  "description": "An 8-voice analog-style polysynth for the Akai MPC in the tradition of the Oberheim OB-Xa. Original design: it is not an emulation or sample copy of any hardware. Black panel, blue pinstripes and walnut cheeks echo the original's look.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "3dthc/OxZygen": {
   "repo": "3dthc/OxZygen",
@@ -959,6 +1086,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "chighja/pluto-mpc": {
+  "repo": "chighja/pluto-mpc",
+  "owner": "chighja",
+  "description": "A Jupiter-8-style polyphonic synthesizer for Akai MPC standalone (MPC OS 3.10.1+, External Plugin Support), by BIG1990. Not an emulation of any specific instrument; the name and sound are original.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "Adison-Negron/Poli-Plugins": {
   "repo": "Adison-Negron/Poli-Plugins",
@@ -1217,6 +1352,14 @@
   "stars": 6,
   "license": "GPL-3.0"
  },
+ "Saiasan/SamplePanzer": {
+  "repo": "Saiasan/SamplePanzer",
+  "owner": "Saiasan",
+  "description": "SamplePanzer is an instrument plugin for the Akai MPC in standalone mode (MPC OS 3.10.1 or later). It plays sound libraries in the SampleTank 2 format (.sti, .sth, .stw, .stip files), such as the SampleTank 2 libraries, Sonic Synth, Miroslav Philharmonik, OmniSynth 2 and others built in that format.",
+  "topics": [],
+  "stars": 1,
+  "license": "GPL-3.0"
+ },
  "shhQuiet/ScatterloomMPC": {
   "repo": "shhQuiet/ScatterloomMPC",
   "owner": "shhQuiet",
@@ -1334,6 +1477,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "Guizmoh/SUBKRUSHER-MPC": {
+  "repo": "Guizmoh/SUBKRUSHER-MPC",
+  "owner": "Guizmoh",
+  "description": "SUBKRUSHER - mono bass designer plugin for Akai MPC (808, sub, reese, wobble)",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "Devko/SubWerk": {
   "repo": "Devko/SubWerk",
   "owner": "Devko",
@@ -1387,6 +1538,14 @@
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
+ },
+ "MELTDOWN-PLUGINS/Thorium": {
+  "repo": "MELTDOWN-PLUGINS/Thorium",
+  "owner": "MELTDOWN-PLUGINS",
+  "description": "Additional MPC functionality! A midi (re)triggerable for fast en precise ducking development and control",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "MagicStino/TinyFreaky": {
   "repo": "MagicStino/TinyFreaky",
@@ -1491,6 +1650,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "ericscorpse/corpsesoniq-vk": {
+  "repo": "ericscorpse/corpsesoniq-vk",
+  "owner": "ericscorpse",
+  "description": "Hybrid synth plugin for Akai MPC standalone, with a 32-step octave grid.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "stampman3000-jpg/voxman": {
   "repo": "stampman3000-jpg/voxman",
