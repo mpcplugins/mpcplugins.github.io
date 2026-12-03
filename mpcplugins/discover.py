@@ -94,12 +94,52 @@ def ranked_candidates(known_owners, log=print):
         for r, info in hits.items():
             found.setdefault(r, info)
             rank[r] = min(rank.get(r, 9), 1 if q in STRONG else 2)
+    for base in SWEEPS:
+        for field, days in (("created", SWEEP_CREATED_DAYS), ("pushed", SWEEP_PUSHED_DAYS)):
+            for r, info in date_sweep(base, field, days, log=log).items():
+                found.setdefault(r, info)
+                rank[r] = min(rank.get(r, 9), 2)
     for r, info in owner_sweep(known_owners, log=log).items():
         found.setdefault(r, info)
         rank[r] = 0
     keep = [r for r, i in found.items() if not i.get("fork") and not i.get("archived")]
     keep.sort(key=lambda r: (rank[r], -(_ts(found[r].get("pushed")))))
     return [(r, found[r]) for r in keep]
+
+
+# DATE SWEEPS: "mpc" appears in ~18,000 repo names and GitHub only returns the first 1,000 hits of any search,
+# so new plugins with plain names (e.g. NoireNext/mpc-folder-sync) never showed up. Searching one date window at a
+# time (split smaller whenever a window has more than 1,000 hits) reaches every repo. Every hit still has to pass the
+# release check (an MPC build in its downloads), and search_seen.json means each repo is only checked again when it changes.
+SWEEPS = ["mpc in:name,description", "akai in:name,description"]
+SWEEP_CREATED_DAYS = 120      # new repos from the last ~4 months
+SWEEP_PUSHED_DAYS = 10        # older repos that were updated lately (a first MPC build can come later)
+
+
+def _count(query):
+    from urllib.parse import quote
+    status, data, _ = fetch_json("https://api.github.com/search/repositories?q=%s&per_page=1" % quote(query))
+    return (data or {}).get("total_count", 0) if status == 200 else 0
+
+
+def date_sweep(base, field, days, log=print):
+    """Every repo matching `base` whose `field` (created / pushed) is in the last `days` days, split into windows under 1,000 hits."""
+    import datetime, os
+    pause = 2.2 if os.environ.get("GITHUB_TOKEN") else 6.5
+    end = datetime.date.today(); start = end - datetime.timedelta(days=days); pool = {}
+    windows = [(start, end)]
+    while windows:
+        a, b = windows.pop()
+        q = "%s %s:%s..%s" % (base, field, a.isoformat(), b.isoformat())
+        n = _count(q); time.sleep(pause)
+        if n > 1000 and (b - a).days >= 1:
+            mid = a + (b - a) // 2
+            windows += [(a, mid), (mid + datetime.timedelta(days=1), b)]
+            continue
+        if n:
+            pool.update(search_repos(q, max_pages=10))
+    log("  sweep %-40s %-8s last %3d days: %4d repos" % (base, field, days, len(pool)))
+    return pool
 
 
 def _ts(iso):
