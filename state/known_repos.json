@@ -111,7 +111,7 @@
   "owner": "billbiggah-sudo",
   "description": "Ten mastering chains for Akai MPC One Gen 1, MPC OS 3.10.1+, standalone. Each board from the Top 10 Boards mastering presets is one stereo VST2 effect plugin: load it on the mix bus or Main Output and the whole 4-stage chain runs in one insert.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "ymn27nhnwd-hue/argevox-geraet": {
@@ -326,7 +326,7 @@
   "owner": "swtdr34mz-afk",
   "description": "ASMR",
   "topics": [],
-  "stars": 14,
+  "stars": 15,
   "license": "MPL-2.0"
  },
  "Luminous-Works/mpc-vst-Dust-87": {
@@ -545,7 +545,7 @@
   "owner": "swtdr34mz-afk",
   "description": "Sub",
   "topics": [],
-  "stars": 6,
+  "stars": 5,
   "license": "MPL-2.0"
  },
  "sunskiefer/BUSTEDXXL": {
@@ -778,6 +778,14 @@
   "topics": [],
   "stars": 3,
   "license": "GPL-3.0"
+ },
+ "karmadealer/Nebula_drone-machine_MPC": {
+  "repo": "karmadealer/Nebula_drone-machine_MPC",
+  "owner": "karmadealer",
+  "description": "Nebula drone machine - VST plugin for Akai MPC",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "sd88me/mpc-vst-nodalred2x": {
   "repo": "sd88me/mpc-vst-nodalred2x",
@@ -1144,6 +1152,14 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
+ "stampman3000-jpg/mpc-recorder": {
+  "repo": "stampman3000-jpg/mpc-recorder",
+  "owner": "stampman3000-jpg",
+  "description": "Recorder streams the Akai MPC master bus to a 24-bit stereo WAV, as an insert effect.",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
  "swtdr34mz-afk/REEVES": {
   "repo": "swtdr34mz-afk/REEVES",
   "owner": "swtdr34mz-afk",
@@ -1404,6 +1420,14 @@
   "stars": 2,
   "license": "GPL-3.0"
  },
+ "mansj/triphase-chorus": {
+  "repo": "mansj/triphase-chorus",
+  "owner": "mansj",
+  "description": "A circuit model of the Kawai SX-240 \"Ensemble\", the triple-phase bucket-brigade chorus on the SX-240's ST-17 board. It runs as an insert effect on Akai MPC standalones (including the MPC Key 37) and as a desktop plugin: VST3, Audio Unit and VST2 on the Mac, VST3 and VST2 on Windows, all with an SX-240 style panel.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "3dthc/Tropix": {
   "repo": "3dthc/Tropix",
   "owner": "3dthc",
@@ -1537,7 +1561,7 @@
   "owner": "eldontyrellcorp",
   "description": "The repository contains the code for my freely available XP-80 emulator for the MPC",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sunskiefer/XXL-Strips": {
@@ -1547,5 +1571,13 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "sunskiefer/ZYNTH2": {
+  "repo": "sunskiefer/ZYNTH2",
+  "owner": "sunskiefer",
+  "description": "Second release of ZYNTH by L'Cronx a synthesis based on weird voices!!! ",
+  "topics": [],
+  "stars": 1,
+  "license": "NOASSERTION"
  }
 }

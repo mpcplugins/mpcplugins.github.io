@@ -102,6 +102,7 @@
   "jamiefaye": "2026-11-21",
   "jasonnicklaus1980-coder": "2026-11-26",
   "justinknight93": "2026-12-02",
+  "karmadealer": "2026-12-03",
   "keebz": "2026-11-19",
   "krimple": "2026-11-27",
   "kuhlenbergtv": "2026-11-29",
@@ -109,6 +110,7 @@
   "lichthaus": "baseline",
   "lightlikemusic": "baseline",
   "macdigi": "baseline",
+  "mansj": "2026-12-03",
   "mcardonaserrano": "baseline",
   "miathedev": "2026-11-26",
   "michaelmenesescs": "2026-11-27",
@@ -291,6 +293,12 @@
    ],
    "since": "2026-11-21"
   },
+  "karmadealer": {
+   "plugins": [
+    "nebula"
+   ],
+   "since": "2026-12-03"
+  },
   "keebz": {
    "plugins": [
     "z950"
@@ -319,6 +327,12 @@
     "linear"
    ],
    "since": "2026-11-19"
+  },
+  "mansj": {
+   "plugins": [
+    "triphase-chorus"
+   ],
+   "since": "2026-12-03"
   },
   "miathedev": {
    "plugins": [
@@ -437,7 +451,8 @@
     "twenty-fx",
     "voxboy",
     "voxman",
-    "mpc-clip-bridge"
+    "mpc-clip-bridge",
+    "recorder"
    ],
    "since": "2026-11-21"
   },
@@ -598,6 +613,7 @@
   "ms20xxl": "2026-11-22",
   "ms2kr": "baseline",
   "nam": "baseline",
+  "nebula": "2026-12-03",
   "nepenthe": "2026-11-23",
   "nitro": "2026-11-19",
   "nodalred2x": "baseline",
@@ -646,6 +662,7 @@
   "pulse": "2026-11-19",
   "punch": "2026-11-19",
   "rack-95": "2026-11-29",
+  "recorder": "2026-12-03",
   "reel-to-real": "2026-11-23",
   "remix16": "2026-11-24",
   "remixxxl": "2026-11-19",
@@ -677,6 +694,7 @@
   "tovinyl4": "2026-11-19",
   "tributary": "baseline",
   "trifecta-workstation": "2026-11-21",
+  "triphase-chorus": "2026-12-03",
   "twenty": "2026-11-21",
   "twenty-fx": "2026-11-21",
   "undertow": "baseline",
