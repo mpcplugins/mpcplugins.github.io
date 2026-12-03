@@ -127,7 +127,7 @@
   "owner": "swtdr34mz-afk",
   "description": "sb need a MUSE VST?",
   "topics": [],
-  "stars": 4,
+  "stars": 5,
   "license": "MPL-2.0"
  },
  "Luminous-Works/mpc-vst-audity-78": {
@@ -151,7 +151,7 @@
   "owner": "open-mpc",
   "description": "VK: Yuri's hybrid. An analogue chain - saw, pulse or sub, a state variable filter and one envelope - running into a digital wrecking stage of fold, crush and downsampling, with a thirty-two step octave grid driving it.",
   "topics": [],
-  "stars": 230,
+  "stars": 231,
   "license": "NOASSERTION"
  },
  "lightlikemusic/binaural-echo": {
@@ -473,7 +473,7 @@
    "mpc-sample",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sunskiefer/InterzoneXXL": {
@@ -1149,7 +1149,7 @@
   "owner": "swtdr34mz-afk",
   "description": "REV 8 & 16",
   "topics": [],
-  "stars": 5,
+  "stars": 6,
   "license": "MPL-2.0"
  },
  "sunskiefer/reMixXXL": {
@@ -1531,14 +1531,6 @@
   "topics": [],
   "stars": 0,
   "license": "GPL-3.0"
- },
- "kuhlenbergtv/Zen-Plus": {
-  "repo": "kuhlenbergtv/Zen-Plus",
-  "owner": "kuhlenbergtv",
-  "description": "Zen+ — AC3 Technologies MPC synthesizer plugin",
-  "topics": [],
-  "stars": 0,
-  "license": "NOASSERTION"
  },
  "eldontyrellcorp/mpc-plugin-xp08": {
   "repo": "eldontyrellcorp/mpc-plugin-xp08",

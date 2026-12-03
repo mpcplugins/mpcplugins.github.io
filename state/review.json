@@ -2,6 +2,14 @@
  "note": "Found by our search but NOT live, with the reason. To publish one anyway, add its repo to overrides.json add_repos.",
  "plugins": [
   {
+   "repo": "kuhlenbergtv/AC3-Play-MPC",
+   "name": "AC3 Play",
+   "version": "1.0.0",
+   "why": [
+    "risky functions: internet, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
    "repo": "sd88me/mpc-vst-cratedigger",
    "name": "Crate Digger",
    "version": "2.2.1",
@@ -148,7 +156,7 @@
   {
    "repo": "stampman3000-jpg/mpc-clip-bridge",
    "name": "MPC Clip Bridge",
-   "version": "1.0.1",
+   "version": "1.1.0",
    "why": [
     "risky functions: internet, web server",
     "installer does: remounts system read-write"
@@ -306,7 +314,7 @@
   {
    "repo": "timomacquis/piClideaN-MPC",
    "name": "piClideaN",
-   "version": "1.4.1",
+   "version": "1.4.2",
    "why": [
     "same plugin ID as piclidean-mpc (maybe a copy)"
    ]
@@ -413,6 +421,14 @@
   },
   {
    "repo": "hed0rah/skywave-mpc",
+   "name": "Skywave",
+   "version": "0.7.2",
+   "why": [
+    "risky functions: internet"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
    "name": "skywave",
    "version": "0.6.3",
    "why": [
@@ -475,6 +491,22 @@
    "version": "0.3.1",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
+   "repo": "kuhlenbergtv/Xen-Plus-MPC",
+   "name": "xenology",
+   "version": "1.2.9",
+   "why": [
+    "same plugin ID as kuhlenbergtv-xenology (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "kuhlenbergtv/Zen-Plus",
+   "name": "xenology",
+   "version": "1.2.9",
+   "why": [
+    "same plugin ID as xenology (maybe a copy)"
    ]
   }
  ]
