@@ -146,8 +146,8 @@
         var c = el('a', 'bg-[#111] rounded-2xl border border-white/10 flex flex-col shadow-lg p-3 md:p-4 hover:border-[#ea861a] transition-colors');
         if (idOk(p.id)) c.href = 'p/' + p.id + '/';
         if (p.featured) c.appendChild(el('div', 'rounded-lg px-3 py-1 mb-2 text-[10px] font-black uppercase tracking-widest text-center bg-[#ea861a] text-white', '★ Featured'));
-        var st = p.tier === 'verified' ? ['✓ Tested & working', 'bg-green-700 text-white']
-            : p.tier === 'experimental' ? ['⚠ Beta / unfinished', 'bg-red-600 text-white']
+        var st = tierOf(p) === 'verified' ? ['✓ Tested & working', 'bg-green-700 text-white']
+            : tierOf(p) === 'experimental' ? ['⚠ Beta / unfinished', 'bg-red-600 text-white']
             : ['Not yet tested', 'bg-amber-400 text-[#4b3621]'];
         c.appendChild(el('div', 'rounded-lg px-3 py-1 mb-3 text-[10px] font-black uppercase tracking-widest text-center ' + st[1], st[0]));
         var tags = el('div', 'flex flex-wrap gap-2 mb-3');
@@ -232,10 +232,13 @@
         paintViews();
     }
 
+    // the list now says status (tested / untested / beta); older lists said tier (verified / listed / experimental)
+    function tierOf(p) { return p.tier || ({ tested: 'verified', untested: 'listed', beta: 'experimental' })[p.status] || (p.working ? 'verified' : 'listed'); }
+
     function render() {
         var q = state.q.toLowerCase().trim(), untested = state.view === 'untested';
         var list = all.filter(function (p) {
-            var tested = p.tier === 'verified';
+            var tested = tierOf(p) === 'verified';
             if (untested ? tested : !tested) return false;
             // hand-picked Featured plugins (MPC Plugins Manager first) stay at the top of every type and sound filter
             var pinned = p.featured && !q;
@@ -295,7 +298,7 @@
             'List updated ' + new Date(cat.generated).toLocaleString() + '  ·  ' + (cat.working || 0) + ' verified working';
         var uniq = function (f) { return all.map(f).filter(function (v, i, a) { return v && a.indexOf(v) === i; }).sort(); };
         var snd = document.getElementById('f-sound');
-        uniq(function (p) { return p.tier === 'verified' && p.style !== 'other' ? p.style : null; }).forEach(function (v) {
+        uniq(function (p) { return tierOf(p) === 'verified' && p.style !== 'other' ? p.style : null; }).forEach(function (v) {
             var o = el('option', null, styleLabel(v)); o.value = v; snd.appendChild(o);
         });
         readUrl(); syncInputs();
