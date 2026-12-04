@@ -146,6 +146,14 @@
   "stars": 3,
   "license": "MIT"
  },
+ "Guizmoh/SUBKRUSHER-MPC": {
+  "repo": "Guizmoh/SUBKRUSHER-MPC",
+  "owner": "Guizmoh",
+  "description": "SUBKRUSHER - mono bass designer plugin for Akai MPC (808, sub, reese, wobble)",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "open-mpc/mpc-vst-plugins": {
   "repo": "open-mpc/mpc-vst-plugins",
   "owner": "open-mpc",
@@ -448,6 +456,14 @@
   "stars": 2,
   "license": "MIT"
  },
+ "zay2001-beatsbylonza/FEED-ME": {
+  "repo": "zay2001-beatsbylonza/FEED-ME",
+  "owner": "zay2001-beatsbylonza",
+  "description": "A 7-voice, 3-oscillator warp synth that runs right on your MPC. Feed it up to 5 samples (WAV, AIFF, MP3, FLAC) and it chops them into an unrecognizable loop that stays locked to the MPC's tempo. By BeatsbyLonza.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "eldontyrellcorp/mpc-plugin-felis": {
   "repo": "eldontyrellcorp/mpc-plugin-felis",
   "owner": "eldontyrellcorp",
@@ -632,7 +648,7 @@
   "owner": "lightlikemusic",
   "description": "A layered polysynth in the spirit of 80s linear synthesis. Each note stacks a short attack (breath, mallet, pluck, bell and more, or your own WAVs) on a filtered analog-style body and a shimmering digital loop, then Lo-Fi grit, chorus and six reverb types. 64 presets in 8 banks and a dot-matrix disp",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sunskiefer/Loop-SaboteurXXL": {
@@ -715,6 +731,14 @@
   "stars": 0,
   "license": null
  },
+ "sunskiefer/MAKINA": {
+  "repo": "sunskiefer/MAKINA",
+  "owner": "sunskiefer",
+  "description": "Elektron Drumchine custom 21 voices in a functional 16voice groovebox.",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
  "sunskiefer/MANTRA": {
   "repo": "sunskiefer/MANTRA",
   "owner": "sunskiefer",
@@ -751,6 +775,14 @@
   "repo": "lichthaus/mpc-vst-mem-purge",
   "owner": "lichthaus",
   "description": "Mem Purge: frees the RAM the Akai MPC app (MPC OS 3.10.1, Gen2) loses to old plugin skin images. VST2 for MPC standalone.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "chighja/microklone-mpc": {
+  "repo": "chighja/microklone-mpc",
+  "owner": "chighja",
+  "description": "A compact 16-voice synth for the MPC, inspired by the classic small-keyboard \"analog-modelling + digital waves\" style. Original design: it is not an emulation or sample copy of any hardware, and its patches are original.",
   "topics": [],
   "stars": 0,
   "license": "MIT"
@@ -841,6 +873,14 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
+ },
+ "jbrisbin/mpc-guitar": {
+  "repo": "jbrisbin/mpc-guitar",
+  "owner": "jbrisbin",
+  "description": "MPC Guitar OSS Pedal Plugin",
+  "topics": [],
+  "stars": 1,
+  "license": "Apache-2.0"
  },
  "sttm/mpc-looper": {
   "repo": "sttm/mpc-looper",
@@ -1410,6 +1450,14 @@
   "stars": 3,
   "license": "MIT"
  },
+ "chighja/sprocket-mpc": {
+  "repo": "chighja/sprocket-mpc",
+  "owner": "chighja",
+  "description": "A three-oscillator, ladder-filter synth for Akai MPC standalone (MPC OS 3.10.1+), with a Mono / Poly switch.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "sunskiefer/SQ8LMPC": {
   "repo": "sunskiefer/SQ8LMPC",
   "owner": "sunskiefer",
@@ -1442,7 +1490,7 @@
    "vst",
    "vst2"
   ],
-  "stars": 4,
+  "stars": 5,
   "license": "GPL-3.0"
  },
  "stampman3000-jpg/mpc-stream": {
@@ -1458,7 +1506,7 @@
   "owner": "sunskiefer",
   "description": "STROBE:  hex-spiral sequencer for Akai Force / MPC OS, by L'Cronx.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "NOASSERTION"
  },
  "lightlikemusic/studio424": {
@@ -1476,14 +1524,6 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
- },
- "Guizmoh/SUBKRUSHER-MPC": {
-  "repo": "Guizmoh/SUBKRUSHER-MPC",
-  "owner": "Guizmoh",
-  "description": "SUBKRUSHER - mono bass designer plugin for Akai MPC (808, sub, reese, wobble)",
-  "topics": [],
-  "stars": 0,
-  "license": null
  },
  "Devko/SubWerk": {
   "repo": "Devko/SubWerk",
@@ -1539,12 +1579,39 @@
   "stars": 1,
   "license": "NOASSERTION"
  },
+ "xdma/third-planet": {
+  "repo": "xdma/third-planet",
+  "owner": "xdma",
+  "description": "Third Planet: a generative Berlin School instrument for Akai MPC standalone, a port of NACHTFAHRT (FM-1)",
+  "topics": [
+   "akai",
+   "ambient",
+   "audio-plugin",
+   "berlin-school",
+   "generative-music",
+   "mpc",
+   "mpc-live",
+   "synthesizer",
+   "vst",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "GPL-3.0"
+ },
  "MELTDOWN-PLUGINS/Thorium": {
   "repo": "MELTDOWN-PLUGINS/Thorium",
   "owner": "MELTDOWN-PLUGINS",
   "description": "Additional MPC functionality! A midi (re)triggerable for fast en precise ducking development and control",
   "topics": [],
   "stars": 0,
+  "license": "MIT"
+ },
+ "fullbann/tidal-verb": {
+  "repo": "fullbann/tidal-verb",
+  "owner": "fullbann",
+  "description": "vst2 reverb",
+  "topics": [],
+  "stars": 1,
   "license": "MIT"
  },
  "MagicStino/TinyFreaky": {
@@ -1571,6 +1638,14 @@
   "stars": 3,
   "license": "MPL-2.0"
  },
+ "DjRcreator/TribeA": {
+  "repo": "DjRcreator/TribeA",
+  "owner": "DjRcreator",
+  "description": "TribeA by Rcreator: dual-part groovebox synth (VST2) for MPC standalone",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "stampman3000-jpg/mpc-tributary": {
   "repo": "stampman3000-jpg/mpc-tributary",
   "owner": "stampman3000-jpg",
@@ -1584,7 +1659,7 @@
   "owner": "mansj",
   "description": "A circuit model of the Kawai SX-240 \"Ensemble\", the triple-phase bucket-brigade chorus on the SX-240's ST-17 board. It runs as an insert effect on Akai MPC standalones (including the MPC Key 37) and as a desktop plugin: VST3, Audio Unit and VST2 on the Mac, VST3 and VST2 on Windows, all with an SX-240 style panel.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "3dthc/Tropix": {
@@ -1626,6 +1701,14 @@
   "topics": [],
   "stars": 0,
   "license": null
+ },
+ "fullbann/undertow": {
+  "repo": "fullbann/undertow",
+  "owner": "fullbann",
+  "description": "vst2 delay",
+  "topics": [],
+  "stars": 1,
+  "license": "MIT"
  },
  "sunskiefer/VARIANT": {
   "repo": "sunskiefer/VARIANT",

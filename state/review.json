@@ -12,7 +12,7 @@
   {
    "repo": "sd88me/mpc-vst-cratedigger",
    "name": "Crate Digger",
-   "version": "2.2.2",
+   "version": "2.2.3",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
    ]
@@ -379,28 +379,18 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager App",
-   "version": "2.3.0",
+   "version": "2.3.1",
    "why": [
     "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
    ]
   },
   {
-   "repo": "open-mpc/mpc-vst-plugins",
-   "name": "Plugin Manager G2",
-   "version": "1.1.0",
-   "why": [
-    "risky functions: loads code, runs programs, web server",
-    "same plugin ID as open-mpc-plugin-manager-g2 (maybe a copy)"
-   ]
-  },
-  {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager G2",
-   "version": "2.2.0",
+   "version": "2.3.1",
    "why": [
-    "risky functions: internet, loads code, runs programs, web server",
-    "same plugin ID as plugin-manager-g2 (maybe a copy)"
+    "risky functions: internet, loads code, runs programs, web server"
    ]
   },
   {
@@ -462,7 +452,7 @@
   {
    "repo": "stampman3000-jpg/trackboy",
    "name": "TrackBoy",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "why": [
     "risky functions: internet, loads code"
    ]
