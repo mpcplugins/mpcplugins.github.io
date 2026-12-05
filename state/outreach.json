@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -292,7 +292,8 @@
    "plugins": [
     "corpsegnawer",
     "corpsewraith",
-    "vk"
+    "vk",
+    "eps16-plus"
    ],
    "since": "2026-12-03"
   },
@@ -577,6 +578,7 @@
   "dub-force-siren": "baseline",
   "early-reflections": "baseline",
   "effectforce": "2026-11-19",
+  "eps16-plus": "2026-12-05",
   "eq-artist": "baseline",
   "esque80": "baseline",
   "euclid": "baseline",

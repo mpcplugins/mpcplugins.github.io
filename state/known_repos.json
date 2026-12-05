@@ -159,7 +159,7 @@
   "owner": "open-mpc",
   "description": "VK: Yuri's hybrid. An analogue chain - saw, pulse or sub, a state variable filter and one envelope - running into a digital wrecking stage of fold, crush and downsampling, with a thirty-two step octave grid driving it.",
   "topics": [],
-  "stars": 231,
+  "stars": 234,
   "license": "NOASSERTION"
  },
  "lightlikemusic/binaural-echo": {
@@ -424,6 +424,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "ericscorpse/corpsesoniq-eps16-plus": {
+  "repo": "ericscorpse/corpsesoniq-eps16-plus",
+  "owner": "ericscorpse",
+  "description": "An Ensoniq EPS-16 Plus running inside an Akai MPC standalone. Not a sample player that sounds like one — the whole machine: a 68000 executing Ensoniq's real operating system out of the real boot EPROMs, the ES5505 OTIS playing the voices, the ES5510 ESP doing the effects, the DUART, the WD1772 floppy controller and the SCSI port.",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
  "lichthaus/mpc-vst-esque80": {
   "repo": "lichthaus/mpc-vst-esque80",
   "owner": "lichthaus",
@@ -560,7 +568,7 @@
    "mpc-sample",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "sunskiefer/InterzoneXXL": {
@@ -600,7 +608,7 @@
   "owner": "sd88me",
   "description": "A faithful, circuit-modelled and hardware-profiled six-voice Juno emulation for Akai MPC OS standalone devices. The DSP is Ultramaster KR-106 by Karl LaRocca:",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "GPL-3.0"
  },
  "eldontyrellcorp/mpc-plugin-ju08": {
@@ -712,7 +720,7 @@
   "owner": "somogyimarketing-ux",
   "description": "Lyrics: shows lyrics, chord charts and notes from .txt files on the Akai MPC touch screen (VST2 effect, MIT)",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "NOASSERTION"
  },
  "fullbann/mpc-vst-m-one": {
@@ -736,7 +744,7 @@
   "owner": "sunskiefer",
   "description": "Elektron Drumchine custom 21 voices in a functional 16voice groovebox.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "GPL-3.0"
  },
  "sunskiefer/MANTRA": {
@@ -1506,7 +1514,7 @@
   "owner": "sunskiefer",
   "description": "STROBE:  hex-spiral sequencer for Akai Force / MPC OS, by L'Cronx.",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "NOASSERTION"
  },
  "lightlikemusic/studio424": {
@@ -1715,7 +1723,7 @@
   "owner": "sunskiefer",
   "description": "Dual generative 8-step MIDI sequencer for Akai Force / MPC OS (VST2, ARMv7). Two random, self-mutating sequences with a bit pattern per step, corrupt, 16 scales, chain mode and a pattern buffer, driving other tracks over MIDI.",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "NOASSERTION"
  },
  "sd88me/mpc-vst-vavra": {
@@ -1763,7 +1771,7 @@
    "vst2",
    "vst3"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "GPL-3.0"
  },
  "Luminous-Works/mpc-vst-vulcan-rotary": {
@@ -1821,6 +1829,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "zay2001-beatsbylonza/Zay-o-Nator": {
+  "repo": "zay2001-beatsbylonza/Zay-o-Nator",
+  "owner": "zay2001-beatsbylonza",
+  "description": "Backlit vintage VU needles (classic cream or noir black), green/yellow/red LED peak meters and a spectrum that lights up with your beat.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "sunskiefer/ZYNTH2": {
   "repo": "sunskiefer/ZYNTH2",

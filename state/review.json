@@ -12,7 +12,7 @@
   {
    "repo": "sd88me/mpc-vst-cratedigger",
    "name": "Crate Digger",
-   "version": "2.2.3",
+   "version": "2.2.4",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
    ]
@@ -63,6 +63,14 @@
    "version": "0.2.0",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs"
+   ]
+  },
+  {
+   "repo": "zay2001-beatsbylonza/GPP-Link",
+   "name": "GPP Link",
+   "version": "1.2.0",
+   "why": [
+    "risky functions: internet"
    ]
   },
   {
@@ -501,18 +509,18 @@
   },
   {
    "repo": "kuhlenbergtv/Xen-Plus-MPC",
-   "name": "xenology",
-   "version": "1.2.9",
+   "name": "xen plus",
+   "version": "1.2.11",
    "why": [
-    "same plugin ID as kuhlenbergtv-xenology (maybe a copy)"
+    "same plugin ID as kuhlenbergtv-xen-plus (maybe a copy)"
    ]
   },
   {
    "repo": "kuhlenbergtv/Zen-Plus",
-   "name": "xenology",
-   "version": "1.2.9",
+   "name": "xen plus",
+   "version": "1.2.11",
    "why": [
-    "same plugin ID as xenology (maybe a copy)"
+    "same plugin ID as xen-plus (maybe a copy)"
    ]
   }
  ]
