@@ -154,12 +154,24 @@
   "stars": 0,
   "license": null
  },
+ "GreasyCratez/Bathhouse": {
+  "repo": "GreasyCratez/Bathhouse",
+  "owner": "GreasyCratez",
+  "description": "Pitch-shifting bucket-brigade delay for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
+ },
  "open-mpc/mpc-vst-plugins": {
   "repo": "open-mpc/mpc-vst-plugins",
   "owner": "open-mpc",
   "description": "VK: Yuri's hybrid. An analogue chain - saw, pulse or sub, a state variable filter and one envelope - running into a digital wrecking stage of fold, crush and downsampling, with a thirty-two step octave grid driving it.",
   "topics": [],
-  "stars": 234,
+  "stars": 236,
   "license": "NOASSERTION"
  },
  "lightlikemusic/binaural-echo": {
@@ -190,7 +202,7 @@
    "vst2",
    "vst3"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "GPL-3.0"
  },
  "anthonytheinventor/chimera-mpc": {
@@ -198,6 +210,18 @@
   "owner": "anthonytheinventor",
   "description": "CHIMERA's physical-model voice (Jameson Hodge, MIT) as an Akai MPC plugin",
   "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/ChipCore": {
+  "repo": "GreasyCratez/ChipCore",
+  "owner": "GreasyCratez",
+  "description": "Chiptune instrument for Akai MPC standalone: console-style sound chips, tracker and keygen pages. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 0,
   "license": "MIT"
  },
@@ -273,6 +297,14 @@
   "stars": 1,
   "license": "NOASSERTION"
  },
+ "tonyalonsotech/CTRL-Brick": {
+  "repo": "tonyalonsotech/CTRL-Brick",
+  "owner": "tonyalonsotech",
+  "description": "Maximum loudness. Zero unwanted distortion. CTRL Brick pushes your sound to the limit while preserving its clarity and character.",
+  "topics": [],
+  "stars": 0,
+  "license": "AGPL-3.0"
+ },
  "tonyalonsotech/CTRL-MixBus": {
   "repo": "tonyalonsotech/CTRL-MixBus",
   "owner": "tonyalonsotech",
@@ -321,6 +353,18 @@
   "stars": 1,
   "license": "MIT"
  },
+ "GreasyCratez/DownBad": {
+  "repo": "GreasyCratez/DownBad",
+  "owner": "GreasyCratez",
+  "description": "Wet channel plus micro-looper multi-effect for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
+ },
  "jamiefaye/mpc-deluge": {
   "repo": "jamiefaye/mpc-deluge",
   "owner": "jamiefaye",
@@ -328,6 +372,14 @@
   "topics": [],
   "stars": 2,
   "license": "GPL-3.0"
+ },
+ "kuhlenbergtv/Drift-MPC": {
+  "repo": "kuhlenbergtv/Drift-MPC",
+  "owner": "kuhlenbergtv",
+  "description": "DRIFT — AC3 Technologies pad instrument for MPC (256 presets, 8 categories, AC3 rendered pool)",
+  "topics": [],
+  "stars": 0,
+  "license": null
  },
  "biomassa/mpc-plugins": {
   "repo": "biomassa/mpc-plugins",
@@ -367,7 +419,15 @@
   "description": "A Prophet-5-style polyphonic synthesizer for Akai MPC standalone (MPC OS 3.10.1+, External Plugin Support), by BIG1990. An original design in that tradition, not an emulation of any specific instrument.",
   "topics": [],
   "stars": 0,
-  "license": "MIT"
+  "license": "NOASSERTION"
+ },
+ "sd88me/mpc-vst-pedalrack": {
+  "repo": "sd88me/mpc-vst-pedalrack",
+  "owner": "sd88me",
+  "description": "Circuit-modelled analog effects pedals as native MPC plugins",
+  "topics": [],
+  "stars": 0,
+  "license": "AGPL-3.0"
  },
  "xdma/DigitaktBridge": {
   "repo": "xdma/DigitaktBridge",
@@ -383,6 +443,18 @@
   ],
   "stars": 2,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/DualBank": {
+  "repo": "GreasyCratez/DualBank",
+  "owner": "GreasyCratez",
+  "description": "Dual analog-style filter bank for Akai MPC standalone, with a sidechain send companion. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
  },
  "swtdr34mz-afk/HYDRATE": {
   "repo": "swtdr34mz-afk/HYDRATE",
@@ -423,6 +495,14 @@
   "topics": [],
   "stars": 0,
   "license": "MIT"
+ },
+ "eldontyrellcorp/mpc-plugin-envoy": {
+  "repo": "eldontyrellcorp/mpc-plugin-envoy",
+  "owner": "eldontyrellcorp",
+  "description": "The repository contains the code for my freely available MPC plugin Envoy, a monophonic analogue-style synthesizer with an arpeggiator and a 64-step sequencer",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
  },
  "ericscorpse/corpsesoniq-eps16-plus": {
   "repo": "ericscorpse/corpsesoniq-eps16-plus",
@@ -480,6 +560,26 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "sunskiefer/FM1EXXL": {
+  "repo": "sunskiefer/FM1EXXL",
+  "owner": "sunskiefer",
+  "description": "FM1 has a VCV RACK2 emu open source. Now we can run FM1 firmware's inside the force!!",
+  "topics": [],
+  "stars": 3,
+  "license": "GPL-3.0"
+ },
+ "GreasyCratez/FoundAndLost": {
+  "repo": "GreasyCratez/FoundAndLost",
+  "owner": "GreasyCratez",
+  "description": "Two-channel multi-effect for Akai MPC standalone: twelve modes, series or parallel, circuit-bent page. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
+ },
  "unauthorised-service/freedrum": {
   "repo": "unauthorised-service/freedrum",
   "owner": "unauthorised-service",
@@ -514,7 +614,7 @@
    "vibraphone",
    "vst-plugin"
   ],
-  "stars": 19,
+  "stars": 20,
   "license": "GPL-3.0"
  },
  "sunskiefer/GAIAXXL": {
@@ -524,6 +624,18 @@
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
+ },
+ "GreasyCratez/GenLoss": {
+  "repo": "GreasyCratez/GenLoss",
+  "owner": "GreasyCratez",
+  "description": "Tape machine effect for Akai MPC standalone: wow, flutter, saturation, tape failures. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
  },
  "lightlikemusic/grainbloom": {
   "repo": "lightlikemusic/grainbloom",
@@ -539,6 +651,18 @@
   "description": "The repository contains the code for my freely available MPC plugin Grainology",
   "topics": [],
   "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Grit": {
+  "repo": "GreasyCratez/Grit",
+  "owner": "GreasyCratez",
+  "description": "Discoloration sampler instrument for Akai MPC standalone, with the Grit In recording insert. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
   "license": "MIT"
  },
  "Devko/GrooveWerk": {
@@ -571,12 +695,32 @@
   "stars": 2,
   "license": "MIT"
  },
+ "GreasyCratez/HyperNova": {
+  "repo": "GreasyCratez/HyperNova",
+  "owner": "GreasyCratez",
+  "description": "Analogue-modelling polysynth for Akai MPC standalone; loads factory sounds from your own EPROM images. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "sunskiefer/InterzoneXXL": {
   "repo": "sunskiefer/InterzoneXXL",
   "owner": "sunskiefer",
   "description": "InterzoneXXL 0.1.0, milestone 1 (the voice), is built and tested offline but hasn’t been on the Force yet. It is a separate project from PlateauXXL, with the same build, limiter, Panic and Q-Link handling. Everything shows on the device as InterzoneXXL by ANDREALPHEUS.",
   "topics": [],
   "stars": 1,
+  "license": "GPL-3.0"
+ },
+ "eldontyrellcorp/mpc-plugin-isotope": {
+  "repo": "eldontyrellcorp/mpc-plugin-isotope",
+  "owner": "eldontyrellcorp",
+  "description": "The repository contains the code for my freely available MPC plugin Isotope, a paraphonic semi-modular analogue-style synthesizer",
+  "topics": [],
+  "stars": 0,
   "license": "GPL-3.0"
  },
  "miathedev/mpc-vst-jamclock": {
@@ -618,6 +762,14 @@
   "topics": [],
   "stars": 0,
   "license": "MIT"
+ },
+ "sd88me/mpc-vst-jupe6": {
+  "repo": "sd88me/mpc-vst-jupe6",
+  "owner": "sd88me",
+  "description": "Jupe-6: a six-voice analog polysynth circuit-modelled on the Roland Jupiter-6. For Akai MPC (VST2, SDK folder format). Not affiliated with Roland.",
+  "topics": [],
+  "stars": 0,
+  "license": "AGPL-3.0"
  },
  "sd88me/mpc-vst-jv880": {
   "repo": "sd88me/mpc-vst-jv880",
@@ -666,6 +818,18 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Loopsy": {
+  "repo": "GreasyCratez/Loopsy",
+  "owner": "GreasyCratez",
+  "description": "Modifier looper for Akai MPC standalone: undo layers, modifiers, tape ageing, circuit-bent page. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
  },
  "sd88me/mpc-vst-luckydip": {
   "repo": "sd88me/mpc-vst-luckydip",
@@ -871,7 +1035,7 @@
   "owner": "GreasyCratez",
   "description": "MoodRing: wet channel and micro-looper insert effect for standalone Akai MPCs",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sd88me/mpc-vst-morpho-PE": {
@@ -895,7 +1059,7 @@
   "owner": "sttm",
   "description": "Four-loop live looper for MPC Standalone: beat/bar-quantized recording up to 32 bars, overdub, host tempo sync, pitch-preserving Warp, undo and separate WAV exports. Gen1/Gen2 builds; MPC OS 3.10.1+.",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "MIT"
  },
  "poloq-instruments/mpc-vst-plaits": {
@@ -938,6 +1102,38 @@
   "stars": 3,
   "license": "GPL-3.0"
  },
+ "eldontyrellcorp/mpc-plugin-multitones": {
+  "repo": "eldontyrellcorp/mpc-plugin-multitones",
+  "owner": "eldontyrellcorp",
+  "description": "The repository contains the code for my freely available MPC plugin MultiTones, nine Mini-Tone and Mini-Vision synth engines",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
+ "GreasyCratez/Murmur": {
+  "repo": "GreasyCratez/Murmur",
+  "owner": "GreasyCratez",
+  "description": "Granular sample instrument for Akai MPC standalone with touch pads and a cloud page. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/MurmurFX": {
+  "repo": "GreasyCratez/MurmurFX",
+  "owner": "GreasyCratez",
+  "description": "Granular effect for Akai MPC standalone: freeze, clouds, tempo sync. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
+ },
  "karmadealer/Nebula_drone-machine_MPC": {
   "repo": "karmadealer/Nebula_drone-machine_MPC",
   "owner": "karmadealer",
@@ -945,6 +1141,18 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
+ },
+ "GreasyCratez/Netherworld": {
+  "repo": "GreasyCratez/Netherworld",
+  "owner": "GreasyCratez",
+  "description": "Dual-channel reverb for Akai MPC standalone: dark tape/shimmer/freeze and hall/plate/spring. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
  },
  "sd88me/mpc-vst-nodalred2x": {
   "repo": "sd88me/mpc-vst-nodalred2x",
@@ -961,6 +1169,14 @@
   "topics": [],
   "stars": 0,
   "license": "GPL-3.0"
+ },
+ "sunskiefer/NOTES": {
+  "repo": "sunskiefer/NOTES",
+  "owner": "sunskiefer",
+  "description": "Inspired on NDLR, MIDI-only chord, drone, pad and motif generator with patterns, rhythms, a chord sequencer and a mod matrix.",
+  "topics": [],
+  "stars": 1,
+  "license": "NOASSERTION"
  },
  "3dthc/mpc-addin-nova-audio": {
   "repo": "3dthc/mpc-addin-nova-audio",
@@ -1001,6 +1217,18 @@
   "topics": [],
   "stars": 4,
   "license": "NOASSERTION"
+ },
+ "GreasyCratez/OldHabits": {
+  "repo": "GreasyCratez/OldHabits",
+  "owner": "GreasyCratez",
+  "description": "Echo with a 3 minute always-recording tape memory for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "B0ss-M/MrHighMan": {
   "repo": "B0ss-M/MrHighMan",
@@ -1327,6 +1555,18 @@
   "stars": 2,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/QuadBank": {
+  "repo": "GreasyCratez/QuadBank",
+  "owner": "GreasyCratez",
+  "description": "Four-bank analog-style filter for Akai MPC standalone, with sidechain. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
+ },
  "eldontyrellcorp/mpc-plugin-rack95": {
   "repo": "eldontyrellcorp/mpc-plugin-rack95",
   "owner": "eldontyrellcorp",
@@ -1334,6 +1574,18 @@
   "topics": [],
   "stars": 0,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/RainDropletz": {
+  "repo": "GreasyCratez/RainDropletz",
+  "owner": "GreasyCratez",
+  "description": "Pitch-shifting delay and reverb for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
  },
  "stampman3000-jpg/mpc-recorder": {
   "repo": "stampman3000-jpg/mpc-recorder",
@@ -1350,6 +1602,18 @@
   "topics": [],
   "stars": 6,
   "license": "MPL-2.0"
+ },
+ "GreasyCratez/Relapse": {
+  "repo": "GreasyCratez/Relapse",
+  "owner": "GreasyCratez",
+  "description": "Bucket-brigade delay for Akai MPC standalone with 1, 2 or 4 chips, regen and a circuit-bent page. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "sunskiefer/reMixXXL": {
   "repo": "sunskiefer/reMixXXL",
@@ -1375,6 +1639,18 @@
   "stars": 1,
   "license": "AGPL-3.0"
  },
+ "GreasyCratez/Revolver": {
+  "repo": "GreasyCratez/Revolver",
+  "owner": "GreasyCratez",
+  "description": "Four-voice analog/digital hybrid polysynth for Akai MPC standalone, with a 4 x 16 step sequencer. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "lichthaus/mpc-vst-revvy85": {
   "repo": "lichthaus/mpc-vst-revvy85",
   "owner": "lichthaus",
@@ -1399,6 +1675,18 @@
   ],
   "stars": 6,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/RodentDrive": {
+  "repo": "GreasyCratez/RodentDrive",
+  "owner": "GreasyCratez",
+  "description": "Op-amp distortion for Akai MPC standalone, modelled stage by stage, with drum-friendly extras. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
  },
  "Saiasan/SamplePanzer": {
   "repo": "Saiasan/SamplePanzer",
@@ -1450,6 +1738,20 @@
   "stars": 1,
   "license": "MIT"
  },
+ "stampman3000-jpg/sidboy": {
+  "repo": "stampman3000-jpg/sidboy",
+  "owner": "stampman3000-jpg",
+  "description": "Sidboy: an original three-voice SID synth plugin for Akai MPC (reSID, GPL-3.0)",
+  "topics": [
+   "akai-mpc",
+   "mpc",
+   "sid",
+   "synthesizer",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
  "3dthc/Sonix": {
   "repo": "3dthc/Sonix",
   "owner": "3dthc",
@@ -1500,6 +1802,18 @@
   ],
   "stars": 5,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Strain": {
+  "repo": "GreasyCratez/Strain",
+  "owner": "GreasyCratez",
+  "description": "Paulstretch-style spectral time-stretch sample instrument for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "stampman3000-jpg/mpc-stream": {
   "repo": "stampman3000-jpg/mpc-stream",
@@ -1578,6 +1892,18 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/TheLostHertz": {
+  "repo": "GreasyCratez/TheLostHertz",
+  "owner": "GreasyCratez",
+  "description": "Data-loss effect for Akai MPC standalone: spectral loss, packets, Opus codec stage. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
  },
  "sunskiefer/Tone3000MPC": {
   "repo": "sunskiefer/Tone3000MPC",
@@ -1702,6 +2028,18 @@
   "stars": 0,
   "license": "AGPL-3.0"
  },
+ "GreasyCratez/Twinz": {
+  "repo": "GreasyCratez/Twinz",
+  "owner": "GreasyCratez",
+  "description": "Two-channel overdrive with treble booster for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "TwistedGenetics/Twisted-Block": {
   "repo": "TwistedGenetics/Twisted-Block",
   "owner": "TwistedGenetics",
@@ -1717,6 +2055,14 @@
   "topics": [],
   "stars": 1,
   "license": "MIT"
+ },
+ "anthonytheinventor/unreel-mpc": {
+  "repo": "anthonytheinventor/unreel-mpc",
+  "owner": "anthonytheinventor",
+  "description": "UNREEL: a tape machine model for Akai MPC hardware, ported from CHOW Tape Model (GPL-3.0)",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
  },
  "sunskiefer/VARIANT": {
   "repo": "sunskiefer/VARIANT",
@@ -1741,6 +2087,18 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Vinylz": {
+  "repo": "GreasyCratez/Vinylz",
+  "owner": "GreasyCratez",
+  "description": "Bucket-brigade vibrato and chorus for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "ericscorpse/corpsesoniq-vk": {
   "repo": "ericscorpse/corpsesoniq-vk",
@@ -1787,13 +2145,21 @@
   "owner": "CLVRK3",
   "description": "The Vital spectral-warping wavetable synth engine, running as a plugin on MPC standalone, built with the MPC Plugin SDK. It runs Vital's real engine, not a copy of it: the same oscillators, warps, filters, envelopes, LFOs, modulation matrix and effects. It plays .vital patches. Vital's GUI is not included because the MPC has no plugin windows. Inst",
   "topics": [],
-  "stars": 8,
+  "stars": 9,
   "license": "GPL-3.0"
  },
  "asearan/Wavelight": {
   "repo": "asearan/Wavelight",
   "owner": "asearan",
   "description": "Stereo master tuning insert. Shifts a finished mix from A4 440 Hz to 444 Hz and keeps the tempo.",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
+ "CRTTek/wolfpak": {
+  "repo": "CRTTek/wolfpak",
+  "owner": "CRTTek",
+  "description": "Wolfpak by CRTTek: a free wolf-pack synthesizer (VST3, standalone, Akai MPC). Downloads.",
   "topics": [],
   "stars": 0,
   "license": null
