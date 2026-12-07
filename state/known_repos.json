@@ -15,6 +15,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "kuhlenbergtv/AC3-Gen-1-Bundle": {
+  "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
+  "owner": "kuhlenbergtv",
+  "description": "AC3 Gen 1 Bundle by AC3 Technologies — the complete first-generation MPC plugin lineup in one download",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "sunskiefer/EMU": {
   "repo": "sunskiefer/EMU",
   "owner": "sunskiefer",
@@ -171,7 +179,7 @@
   "owner": "open-mpc",
   "description": "VK: Yuri's hybrid. An analogue chain - saw, pulse or sub, a state variable filter and one envelope - running into a digital wrecking stage of fold, crush and downsampling, with a thirty-two step octave grid driving it.",
   "topics": [],
-  "stars": 236,
+  "stars": 237,
   "license": "NOASSERTION"
  },
  "lightlikemusic/binaural-echo": {
@@ -326,7 +334,7 @@
   "owner": "sd88me",
   "description": "Dexed (DX7) native VST2 plugin port for Akai MPC OS / Force",
   "topics": [],
-  "stars": 11,
+  "stars": 12,
   "license": "GPL-3.0"
  },
  "sunskiefer/DINXXL": {
@@ -344,6 +352,14 @@
   "topics": [],
   "stars": 1,
   "license": null
+ },
+ "sd88me/mpc-vst-pedalrack": {
+  "repo": "sd88me/mpc-vst-pedalrack",
+  "owner": "sd88me",
+  "description": "A circuit-modelled sync-oscillator pedal after the Moog MF-107 FreqBox (Lemus nodal method): a VCO hard-synced and frequency-modulated by your playing, its pitch and level following your dynamics, triangle to pulse.",
+  "topics": [],
+  "stars": 0,
+  "license": "AGPL-3.0"
  },
  "jnehring/mpc-plugins": {
   "repo": "jnehring/mpc-plugins",
@@ -420,14 +436,6 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
- },
- "sd88me/mpc-vst-pedalrack": {
-  "repo": "sd88me/mpc-vst-pedalrack",
-  "owner": "sd88me",
-  "description": "Circuit-modelled analog effects pedals as native MPC plugins",
-  "topics": [],
-  "stars": 0,
-  "license": "AGPL-3.0"
  },
  "xdma/DigitaktBridge": {
   "repo": "xdma/DigitaktBridge",
@@ -533,7 +541,7 @@
   "owner": "swtdr34mz-afk",
   "description": "A 5-voice (or 10-voice) polysynth in the manner of the Sequential Take 5, as a VST3 for Windows and the Mac, an AU for the Mac, a standalone app and a plugin for Akai MPC hardware. By swtdr34mz. Its sound is its own: two oscillators with the Take 5's continuous SHAPE (sine → saw → square → narrow pulse), linear FM 2>1, a 4-pole ladder low-pass with",
   "topics": [],
-  "stars": 5,
+  "stars": 6,
   "license": "MPL-2.0"
  },
  "Luminous-Works/mpc-vst-f4-phantom": {
@@ -565,7 +573,7 @@
   "owner": "sunskiefer",
   "description": "FM1 has a VCV RACK2 emu open source. Now we can run FM1 firmware's inside the force!!",
   "topics": [],
-  "stars": 3,
+  "stars": 5,
   "license": "GPL-3.0"
  },
  "GreasyCratez/FoundAndLost": {
@@ -681,6 +689,14 @@
   "stars": 0,
   "license": null
  },
+ "GreasyCratez/HiddenMessagez": {
+  "repo": "GreasyCratez/HiddenMessagez",
+  "owner": "GreasyCratez",
+  "description": "Chaotic reverser: plays the last chunk of your audio backwards, over and over, with random chunk lengths, pitch jumps, skips and forward chunks.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "Holla-Back-Entertainment/hs-mpc-free": {
   "repo": "Holla-Back-Entertainment/hs-mpc-free",
   "owner": "Holla-Back-Entertainment",
@@ -704,7 +720,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sunskiefer/InterzoneXXL": {
@@ -1017,7 +1033,7 @@
  "gonziWeb/gonzi-audio-mpc-plugins": {
   "repo": "gonziWeb/gonzi-audio-mpc-plugins",
   "owner": "gonziWeb",
-  "description": "Open-source instrument and effect plugins for Akai MPC standalone, by Gonzi Audio. They are built with inMusic's official MPC Plugin SDK and install the official way: copy a folder into VST2 Plugins. No root access and no firmware change.",
+  "description": "Acid bass line synth with its own 16-step sequencer (8 patterns, note / tie / rest grid, accent, slide), an Open303 diode-ladder engine (via X0X) with analog saturation, Rodent / Orange circuit-modelled pedals, a random line generator, an oscilloscope and a tempo ping-pong delay. See-through plastic skin in five colours.",
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
@@ -1027,7 +1043,7 @@
   "owner": "sd88me",
   "description": "Monomodule One: the Monomachine's synth engine as an MPC OS instrument (Gen2; runs your own OS file)",
   "topics": [],
-  "stars": 24,
+  "stars": 25,
   "license": "AGPL-3.0"
  },
  "GreasyCratez/MoodRing": {
@@ -1113,7 +1129,7 @@
  "GreasyCratez/Murmur": {
   "repo": "GreasyCratez/Murmur",
   "owner": "GreasyCratez",
-  "description": "Granular sample instrument for Akai MPC standalone with touch pads and a cloud page. VST2, MPC OS 3.10.1+.",
+  "description": "Granular sample instrument for Akai MPC standalone with a touch strip and a cloud pad. VST2, MPC OS 3.10.1+.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -1125,7 +1141,7 @@
  "GreasyCratez/MurmurFX": {
   "repo": "GreasyCratez/MurmurFX",
   "owner": "GreasyCratez",
-  "description": "Granular effect for Akai MPC standalone: freeze, clouds, tempo sync. VST2, MPC OS 3.10.1+.",
+  "description": "Granular effect for Akai MPC standalone: freeze, clouds, tempo sync, a touch strip that reaches back in time. VST2, MPC OS 3.10.1+.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -1152,6 +1168,14 @@
    "vst2"
   ],
   "stars": 1,
+  "license": "MIT"
+ },
+ "GreasyCratez/NightTerrorz": {
+  "repo": "GreasyCratez/NightTerrorz",
+  "owner": "GreasyCratez",
+  "description": "Constellation delay: one stereo delay line with up to four taps in even, dotted or golden-ratio patterns that drift slowly like stars, a dark loop filter, allpass smear on the repeats and tempo sync.",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "sd88me/mpc-vst-nodalred2x": {
@@ -1330,14 +1354,6 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
- },
- "swtdr34mz-afk/PEEK": {
-  "repo": "swtdr34mz-afk/PEEK",
-  "owner": "swtdr34mz-afk",
-  "description": "SUM 41",
-  "topics": [],
-  "stars": 8,
-  "license": "MPL-2.0"
  },
  "justinknight93/pitchsnap": {
   "repo": "justinknight93/pitchsnap",
@@ -1595,6 +1611,14 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
+ "ericscorpse/corpsesoniq-red-deth-reverb": {
+  "repo": "ericscorpse/corpsesoniq-red-deth-reverb",
+  "owner": "ericscorpse",
+  "description": "A reverb that will not hold still, for Akai MPC standalone. By Corpsesoniq.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "swtdr34mz-afk/REEVES": {
   "repo": "swtdr34mz-afk/REEVES",
   "owner": "swtdr34mz-afk",
@@ -1622,6 +1646,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "stampman3000-jpg/mpc-resonator": {
+  "repo": "stampman3000-jpg/mpc-resonator",
+  "owner": "stampman3000-jpg",
+  "description": "Resonator: physical-modelling + FM instrument for MPC",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "asearan/Retrolooper-One-MPC-Force": {
   "repo": "asearan/Retrolooper-One-MPC-Force",
@@ -1655,6 +1687,14 @@
   "repo": "lichthaus/mpc-vst-revvy85",
   "owner": "lichthaus",
   "description": "Revvy85: REV7-style 1985 digital reverb for Akai MPC Gen2, emulated hardware running your own V1.0 EPROM (not included)",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Riftz": {
+  "repo": "GreasyCratez/Riftz",
+  "owner": "GreasyCratez",
+  "description": "Time-hole effect: a 2 second capture read back by eight grains.",
   "topics": [],
   "stars": 0,
   "license": "MIT"
@@ -1752,6 +1792,14 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/Skullcrushz": {
+  "repo": "GreasyCratez/Skullcrushz",
+  "owner": "GreasyCratez",
+  "description": "Three-flavour distortion: Club soft clip, Blade hard clip or Hammer wavefolder, 2x oversampled.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "3dthc/Sonix": {
   "repo": "3dthc/Sonix",
   "owner": "3dthc",
@@ -1847,6 +1895,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/Stutterz": {
+  "repo": "GreasyCratez/Stutterz",
+  "owner": "GreasyCratez",
+  "description": "Glitch and freeze sampler: it repeats or sustains what you play, with octaves, texture, errors and a circuit-bent page.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "Devko/SubWerk": {
   "repo": "Devko/SubWerk",
   "owner": "Devko",
@@ -1885,6 +1941,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Tapewormz": {
+  "repo": "GreasyCratez/Tapewormz",
+  "owner": "GreasyCratez",
+  "description": "Tape machine with something living in it: six faces of dysfunction (Warble, Flutter, Dropout, Chewed, Drag, Possessed), Abuse, Speed, Age, Saturate and a Collar that holds the faces back.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "eldontyrellcorp/mpc-plugin-terrarium": {
   "repo": "eldontyrellcorp/mpc-plugin-terrarium",
   "owner": "eldontyrellcorp",
@@ -1902,7 +1966,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "sunskiefer/Tone3000MPC": {
@@ -1954,6 +2018,14 @@
   "description": "TinyFreaky by MagicStino — eight-voice synthesizer for Akai Force and MPC via OpenPlugin, Windows/macOS/Linux VST3 and macOS Audio Unit. See OpenPlugin for supported MPC versions.",
   "topics": [],
   "stars": 1,
+  "license": "MIT"
+ },
+ "GreasyCratez/TireFirez": {
+  "repo": "GreasyCratez/TireFirez",
+  "owner": "GreasyCratez",
+  "description": "Pitch shifter set on fire: a delay-line shifter with Shift, Nightmare (clean, swarm, glitch, sub rumble), Smolder feedback, Stink lo-fi and Mix.",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "GreasyCratez/TouchEQ-8": {
@@ -2061,7 +2133,7 @@
   "owner": "anthonytheinventor",
   "description": "UNREEL: a tape machine model for Akai MPC hardware, ported from CHOW Tape Model (GPL-3.0)",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "GPL-3.0"
  },
  "sunskiefer/VARIANT": {
@@ -2145,7 +2217,7 @@
   "owner": "CLVRK3",
   "description": "The Vital spectral-warping wavetable synth engine, running as a plugin on MPC standalone, built with the MPC Plugin SDK. It runs Vital's real engine, not a copy of it: the same oscillators, warps, filters, envelopes, LFOs, modulation matrix and effects. It plays .vital patches. Vital's GUI is not included because the MPC has no plugin windows. Inst",
   "topics": [],
-  "stars": 9,
+  "stars": 11,
   "license": "GPL-3.0"
  },
  "asearan/Wavelight": {
@@ -2155,6 +2227,14 @@
   "topics": [],
   "stars": 0,
   "license": null
+ },
+ "GreasyCratez/Weepz": {
+  "repo": "GreasyCratez/Weepz",
+  "owner": "GreasyCratez",
+  "description": "Multi-voice chorus that cries: 2, 4 or 6 voices with Rate, Depth, Sorrow (the voices sag flat), Wobble, Spread, Tone and Mix.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "CRTTek/wolfpak": {
   "repo": "CRTTek/wolfpak",

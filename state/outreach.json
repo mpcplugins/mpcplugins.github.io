@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -245,7 +245,15 @@
     "strain",
     "the-lost-hertz",
     "twinz",
-    "vinylz"
+    "vinylz",
+    "hidden-messagez",
+    "night-terrorz",
+    "riftz",
+    "skullcrushz",
+    "stutterz",
+    "tapewormz",
+    "tire-firez",
+    "weepz"
    ],
    "since": "2026-11-29"
   },
@@ -319,7 +327,8 @@
     "corpsegnawer",
     "corpsewraith",
     "vk",
-    "eps16-plus"
+    "eps16-plus",
+    "red-deth-reverb"
    ],
    "since": "2026-12-03"
   },
@@ -338,7 +347,8 @@
   "gonziWeb": {
    "plugins": [
     "beat-and-dungeon",
-    "monolith"
+    "monolith",
+    "plastic-acid"
    ],
    "since": "2026-11-26"
   },
@@ -494,7 +504,8 @@
     "crate-digger",
     "mpc-skipback",
     "acid-303",
-    "jupe-6"
+    "jupe-6",
+    "sd88me-jupe-6"
    ],
    "since": "2026-11-19"
   },
@@ -543,7 +554,8 @@
     "variant",
     "strobe",
     "fm1exxl",
-    "notes"
+    "notes",
+    "zynth2"
    ],
    "since": "2026-11-19"
   },
@@ -645,6 +657,7 @@
   "grid": "2026-11-19",
   "grit-in": "2026-12-06",
   "hall": "baseline",
+  "hidden-messagez": "2026-12-07",
   "hybrid-phatt": "2026-11-21",
   "infinity2": "2026-11-19",
   "isotope": "2026-12-06",
@@ -721,6 +734,7 @@
   "nebula": "2026-12-03",
   "nepenthe": "2026-11-23",
   "netherworld": "2026-12-06",
+  "night-terrorz": "2026-12-07",
   "nitro": "2026-11-19",
   "nodalred2x": "baseline",
   "noema": "2026-12-01",
@@ -745,6 +759,7 @@
   "phone": "2026-11-19",
   "pimorph": "2026-11-29",
   "pitchdelay": "2026-11-19",
+  "plastic-acid": "2026-12-07",
   "plate": "baseline",
   "plugin-manager-app": "2026-11-24",
   "plugin-manager-g2": "2026-11-19",
@@ -773,6 +788,7 @@
   "rack-95": "2026-11-29",
   "raindropletz": "2026-12-06",
   "recorder": "2026-12-03",
+  "red-deth-reverb": "2026-12-07",
   "reel-to-real": "2026-11-23",
   "relapse": "2026-12-06",
   "remix16": "2026-11-24",
@@ -780,6 +796,7 @@
   "rev-246": "2026-11-23",
   "revolver": "2026-12-06",
   "revvy85": "2026-11-26",
+  "riftz": "2026-12-07",
   "rmxxxl": "baseline",
   "rodent-drive": "2026-12-06",
   "room": "baseline",
@@ -788,9 +805,11 @@
   "scatterloom": "2026-11-19",
   "scratchivision": "baseline",
   "sculpt": "2026-11-25",
+  "sd88me-jupe-6": "2026-12-07",
   "setbfree-organ": "baseline",
   "shhhhh": "2026-11-26",
   "sidboy": "2026-12-06",
+  "skullcrushz": "2026-12-07",
   "spring": "2026-11-19",
   "sq8lmpc": "baseline",
   "steprunner-8": "baseline",
@@ -800,13 +819,16 @@
   "strobe": "2026-11-30",
   "studio424": "baseline",
   "sturm-tp": "baseline",
+  "stutterz": "2026-12-07",
   "subforce": "baseline",
   "surgexxl": "baseline",
   "syn-303": "baseline",
   "tapedelay2": "2026-11-19",
+  "tapewormz": "2026-12-07",
   "terrarium": "2026-12-01",
   "the-lost-hertz": "2026-12-06",
   "tidal-verb": "baseline",
+  "tire-firez": "2026-12-07",
   "toucheq-8": "2026-11-21",
   "tovinyl4": "2026-11-19",
   "tribea": "2026-12-04",
@@ -831,6 +853,7 @@
   "voxman": "2026-11-21",
   "warm-front-compressor": "2026-11-23",
   "warpline": "baseline",
+  "weepz": "2026-12-07",
   "welle": "baseline",
   "wreck": "baseline",
   "xenia": "baseline",
@@ -840,6 +863,7 @@
   "xxl-strip-master": "2026-11-19",
   "z950": "2026-11-19",
   "zacidlowpass": "2026-11-19",
-  "zlowpass2": "2026-11-19"
+  "zlowpass2": "2026-11-19",
+  "zynth2": "2026-12-07"
  }
 }
