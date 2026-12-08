@@ -63,6 +63,14 @@
   "stars": 2,
   "license": "AGPL-3.0"
  },
+ "alittlesound/akaiplugins": {
+  "repo": "alittlesound/akaiplugins",
+  "owner": "alittlesound",
+  "description": "Texture effect with twelve LFOs",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "sunskiefer/ALPHA": {
   "repo": "sunskiefer/ALPHA",
   "owner": "sunskiefer",
@@ -959,6 +967,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "ModConcepts/Mates": {
+  "repo": "ModConcepts/Mates",
+  "owner": "ModConcepts",
+  "description": "Mates — a Eurorack-inspired instrument for the MPC and a love-letter to Mutable Instruments, built with Akai's MPC Plugin SDK (MPC OS 3.10.1 or later).",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "sd88me/mpc-vst-maze": {
   "repo": "sd88me/mpc-vst-maze",
   "owner": "sd88me",
@@ -1544,7 +1560,7 @@
   "owner": "swtdr34mz-afk",
   "description": "A 12-voice bi-timbral hybrid polysynth in the manner of the Prophet 12 desktop module, as a VST3 for Windows, the Mac and Linux, an AU for the Mac, an LV2 and a standalone app for Linux and the Mac, and a plugin for Akai MPC hardware. By swtdr34mz.",
   "topics": [],
-  "stars": 3,
+  "stars": 4,
   "license": "MPL-2.0"
  },
  "swtdr34mz-afk/PROBLEM-6-VST": {
@@ -1552,7 +1568,7 @@
   "owner": "swtdr34mz-afk",
   "description": "P6",
   "topics": [],
-  "stars": 4,
+  "stars": 5,
   "license": "MPL-2.0"
  },
  "sd88me/mpc-vst-profit8": {

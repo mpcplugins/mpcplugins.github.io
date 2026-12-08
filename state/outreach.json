@@ -73,6 +73,7 @@
   "Luminous-Works": "baseline",
   "MELTDOWN-PLUGINS": "2026-12-03",
   "MagicStino": "baseline",
+  "ModConcepts": "2026-12-08",
   "PotentialBreakfast": "baseline",
   "RAS-G": "2026-11-21",
   "Saiasan": "2026-12-03",
@@ -85,6 +86,7 @@
   "Tinythingz": "baseline",
   "TwistedGenetics": "2026-11-29",
   "Yan-1977": "baseline",
+  "alittlesound": "2026-12-08",
   "anthonytheinventor": "baseline",
   "asearan": "baseline",
   "baktagurk": "2026-11-29",
@@ -273,6 +275,12 @@
    ],
    "since": "2026-12-08"
   },
+  "ModConcepts": {
+   "plugins": [
+    "mates"
+   ],
+   "since": "2026-12-08"
+  },
   "PotentialBreakfast": {
    "plugins": [
     "potentialcrates",
@@ -303,6 +311,16 @@
     "jamiro"
    ],
    "since": "2026-11-23"
+  },
+  "alittlesound": {
+   "plugins": [
+    "alloy",
+    "droplets",
+    "halo",
+    "knots",
+    "mist"
+   ],
+   "since": "2026-12-08"
   },
   "anthonytheinventor": {
    "plugins": [
@@ -515,7 +533,8 @@
     "mpc-skipback",
     "acid-303",
     "jupe-6",
-    "sd88me-jupe-6"
+    "sd88me-jupe-6",
+    "jade"
    ],
    "since": "2026-11-19"
   },
@@ -594,6 +613,7 @@
   "acid": "baseline",
   "acid-303": "2026-11-30",
   "air3": "2026-11-19",
+  "alloy": "2026-12-08",
   "alpha": "baseline",
   "amgr": "2026-11-24",
   "anvil": "2026-12-01",
@@ -634,6 +654,7 @@
   "downbad": "2026-12-06",
   "downrush": "2026-11-21",
   "drips": "baseline",
+  "droplets": "2026-12-08",
   "drumsampler": "2026-11-19",
   "drwave": "2026-11-19",
   "dsynth": "2026-11-19",
@@ -668,10 +689,12 @@
   "grid": "2026-11-19",
   "grit-in": "2026-12-06",
   "hall": "baseline",
+  "halo": "2026-12-08",
   "hidden-messagez": "2026-12-07",
   "hybrid-phatt": "2026-11-21",
   "infinity2": "2026-11-19",
   "isotope": "2026-12-06",
+  "jade": "2026-12-08",
   "jamclock": "2026-11-26",
   "jamiro": "2026-11-23",
   "jc303-mpc": "baseline",
@@ -688,6 +711,7 @@
   "king-ex85": "2026-11-25",
   "king-ex90": "2026-11-24",
   "king-sp-1200": "2026-11-26",
+  "knots": "2026-12-08",
   "liminal-amp": "baseline",
   "liminal-hz": "2026-11-27",
   "linear": "2026-12-01",
@@ -702,11 +726,13 @@
   "lyrics": "2026-12-03",
   "machinemodule": "2026-11-19",
   "machinemodule-tap": "2026-11-19",
+  "mates": "2026-12-08",
   "matrixverb": "2026-11-19",
   "md-glitch": "2026-11-29",
   "mem-purge": "2026-11-29",
   "meowsynth": "baseline",
   "midi-transport": "2026-11-24",
+  "mist": "2026-12-08",
   "mjx-mpc-twister": "2026-11-21",
   "model-72": "baseline",
   "molgino-noxed-acidline": "2026-11-23",
