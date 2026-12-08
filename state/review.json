@@ -84,6 +84,14 @@
    ]
   },
   {
+   "repo": "Bombest-Audio/op1-fx",
+   "name": "Fm",
+   "version": "0.6.0",
+   "why": [
+    "same plugin ID as op1-suite (maybe a copy)"
+   ]
+  },
+  {
    "repo": "sunskiefer/FM1EXXL",
    "name": "FM1EXXL engines",
    "version": "0.2.1",
@@ -273,6 +281,14 @@
    ]
   },
   {
+   "repo": "Forge-Audio/mpc-radio",
+   "name": "MPC Radio",
+   "version": "1.0.0",
+   "why": [
+    "risky functions: internet"
+   ]
+  },
+  {
    "repo": "open-mpc/mpc-vst-plugins",
    "name": "mpc radio",
    "version": "1.0.0",
@@ -371,6 +387,14 @@
    ]
   },
   {
+   "repo": "Bombest-Audio/op1-fx",
+   "name": "OP1 Suite",
+   "version": "0.6.0",
+   "why": [
+    "same plugin ID as fm (maybe a copy)"
+   ]
+  },
+  {
    "repo": "MagicStino/force-openplugin",
    "name": "OpenPlugin Manager",
    "version": "0.9.0",
@@ -381,6 +405,14 @@
   },
   {
    "repo": "open-mpc/mpc-vst-plugins",
+   "name": "osc to midi",
+   "version": "2.5.0",
+   "why": [
+    "risky functions: web server"
+   ]
+  },
+  {
+   "repo": "RAS-G/OSC-to-MIDI-for-MPC",
    "name": "osc to midi",
    "version": "2.5.0",
    "why": [

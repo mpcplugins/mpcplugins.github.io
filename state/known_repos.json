@@ -39,6 +39,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "Tinythingz/The-8bit-Schmitter": {
+  "repo": "Tinythingz/The-8bit-Schmitter",
+  "owner": "Tinythingz",
+  "description": "Complex drone synth - based on COSM Chips: 2x NAND gates, 1x 4093 Ocillator, 1x twin-555 timer, 2x 4017 shiftregisters",
+  "topics": [],
+  "stars": 5,
+  "license": "MIT"
+ },
  "sd88me/mpc-vst-TR-MPC": {
   "repo": "sd88me/mpc-vst-TR-MPC",
   "owner": "sd88me",
@@ -237,6 +245,25 @@
   "stars": 0,
   "license": "MIT"
  },
+ "JPalmtrees/chimera-voice-mpc": {
+  "repo": "JPalmtrees/chimera-voice-mpc",
+  "owner": "JPalmtrees",
+  "description": "Standalone physical-modeling vocal synthesizer for Akai MPC hardware, featuring live lyrics, animated vocal-tract articulation and optimized ARM audio processing.",
+  "topics": [
+   "akai-mpc",
+   "arm",
+   "audio-dsp",
+   "cpp",
+   "embedded-linux",
+   "physical-modeling",
+   "real-time",
+   "rust",
+   "speech-synthesis",
+   "vst2"
+  ],
+  "stars": 2,
+  "license": "NOASSERTION"
+ },
  "GreasyCratez/ChipCore": {
   "repo": "GreasyCratez/ChipCore",
   "owner": "GreasyCratez",
@@ -288,6 +315,14 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
+ },
+ "Bombest-Audio/op1-fx": {
+  "repo": "Bombest-Audio/op1-fx",
+  "owner": "Bombest-Audio",
+  "description": "New take on the OP-1 voltage for MPC.",
+  "topics": [],
+  "stars": 1,
+  "license": "GPL-3.0"
  },
  "ericscorpse/corpsesoniq-corpsegnawer": {
   "repo": "ericscorpse/corpsesoniq-corpsegnawer",
@@ -582,6 +617,14 @@
   "description": "F4 Phantom: an 8-voice subtractive synth for Akai MPC with stereo chorus and a rotary gate (Lumina Aerospace)",
   "topics": [],
   "stars": 2,
+  "license": "MIT"
+ },
+ "fastgbeats-cmd/FASTG-BITCRUSHER": {
+  "repo": "fastgbeats-cmd/FASTG-BITCRUSHER",
+  "owner": "fastgbeats-cmd",
+  "description": "FAST G BITCRUSHER Free audio plugin for Akai MPC 3.10.1 Created by FAST G STUDIOS",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "zay2001-beatsbylonza/FEED-ME": {
@@ -927,6 +970,14 @@
   "stars": 1,
   "license": "NOASSERTION"
  },
+ "drj-io/SlowOps.MPC.LufsVu": {
+  "repo": "drj-io/SlowOps.MPC.LufsVu",
+  "owner": "drj-io",
+  "description": "Analog VU meters, EBU R 128 loudness and a true-peak limiter: an insert effect for Akai MPC standalone (MPC OS 3.10.1+). Version 1.0.1. Called \"VU Meter\" before 1.0.",
+  "topics": [],
+  "stars": 1,
+  "license": "MIT"
+ },
  "lightlikemusic/lx-800": {
   "repo": "lightlikemusic/lx-800",
   "owner": "lightlikemusic",
@@ -1110,6 +1161,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "mjasikowski/mjx-mpc-twister": {
+  "repo": "mjasikowski/mjx-mpc-twister",
+  "owner": "mjasikowski",
+  "description": "Standalone MIDI Fighter Twister integration for the Akai MPC Live III",
+  "topics": [],
+  "stars": 1,
+  "license": "MIT"
+ },
  "michaelmenesescs/mpc-sequencers": {
   "repo": "michaelmenesescs/mpc-sequencers",
   "owner": "michaelmenesescs",
@@ -1204,6 +1263,14 @@
   "description": "Makes an Akai MPC standalone a class-compliant USB audio interface on its USB device port: an LD_PRELOAD addin",
   "topics": [],
   "stars": 15,
+  "license": "MIT"
+ },
+ "noahsoconnor/mpseejay": {
+  "repo": "noahsoconnor/mpseejay",
+  "owner": "noahsoconnor",
+  "description": "Two DJ decks for MPC standalone (Open MPC plugin): play into an external DJ mixer, one deck per output, with sync, cues, loops and lit pads.",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "sunskiefer/MS20XXL": {
@@ -1450,6 +1517,14 @@
   "topics": [],
   "stars": 0,
   "license": null
+ },
+ "frere12/padstep-16-mpc": {
+  "repo": "frere12/padstep-16-mpc",
+  "owner": "frere12",
+  "description": "A step sequencer VST 2 plugin for Akai MPC One G2",
+  "topics": [],
+  "stars": 1,
+  "license": "NOASSERTION"
  },
  "stampman3000-jpg/phase": {
   "repo": "stampman3000-jpg/phase",
@@ -1904,6 +1979,21 @@
   "stars": 0,
   "license": "MIT"
  },
+ "SamplingHigh/mpc-vst-setbfree": {
+  "repo": "SamplingHigh/mpc-vst-setbfree",
+  "owner": "SamplingHigh",
+  "description": "setBfree tonewheel organ port for Akai MPC OS and Force",
+  "topics": [
+   "akai-mpc",
+   "force",
+   "gplv2",
+   "organ",
+   "setbfree",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "GPL-2.0"
+ },
  "gmorb/mpc-vst-sfizz": {
   "repo": "gmorb/mpc-vst-sfizz",
   "owner": "gmorb",
@@ -1944,6 +2034,14 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
+ "uncertainblume/mpc-sightreading": {
+  "repo": "uncertainblume/mpc-sightreading",
+  "owner": "uncertainblume",
+  "description": "sight reading trainer built for mpc 3.10.1+",
+  "topics": [],
+  "stars": 2,
+  "license": "MIT"
+ },
  "esazhin/sixteen04": {
   "repo": "esazhin/sixteen04",
   "owner": "esazhin",
@@ -1951,6 +2049,14 @@
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
+ },
+ "jaysonfaya/skratcha": {
+  "repo": "jaysonfaya/skratcha",
+  "owner": "jaysonfaya",
+  "description": "Two scratch turntables with a battle crossfader, drive browser and a scratch teacher, for MPC standalone (official MPC Plugin SDK). See plugin/README.md (German user guide).",
+  "topics": [],
+  "stars": 0,
+  "license": null
  },
  "GreasyCratez/Skullcrushz": {
   "repo": "GreasyCratez/Skullcrushz",
@@ -2099,6 +2205,14 @@
    "vst2"
   ],
   "stars": 1,
+  "license": "MIT"
+ },
+ "dreamstaticsounds/sysex-bandit": {
+  "repo": "dreamstaticsounds/sysex-bandit",
+  "owner": "dreamstaticsounds",
+  "description": "Sysex Bandit is an MPC/Force plugin that can speak sysex with your hardware.",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "Luminous-Works/mpc-vst-syzygy": {
@@ -2451,6 +2565,14 @@
   "topics": [],
   "stars": 0,
   "license": "GPL-3.0"
+ },
+ "keebz/Z950": {
+  "repo": "keebz/Z950",
+  "owner": "keebz",
+  "description": "Live Akai S-series style time stretch and pitch shift with an S950 filter, a CD-deck cue/scrub and a looper with adjustable sample rate. Insert effect for Akai MPC.",
+  "topics": [],
+  "stars": 5,
+  "license": "NOASSERTION"
  },
  "zay2001-beatsbylonza/Zay-o-Nator": {
   "repo": "zay2001-beatsbylonza/Zay-o-Nator",
