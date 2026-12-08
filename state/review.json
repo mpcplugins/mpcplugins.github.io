@@ -577,6 +577,14 @@
    ]
   },
   {
+   "repo": "uncertainblume/SurgeXXL",
+   "name": "surgexxl",
+   "version": "0.3.4",
+   "why": [
+    "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
    "repo": "stampman3000-jpg/trackboy",
    "name": "TrackBoy",
    "version": "1.1.1",

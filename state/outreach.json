@@ -60,6 +60,7 @@
   "Bombest-Audio": "baseline",
   "CLVRK3": "baseline",
   "CRTTek": "2026-12-06",
+  "Cmackg": "2026-12-08",
   "Devko": "baseline",
   "DjRcreator": "2026-12-04",
   "Eurikon": "baseline",
@@ -83,6 +84,7 @@
   "SoundBot": "2026-11-26",
   "Sunghyun23": "2026-11-19",
   "SureEel": "2026-12-03",
+  "TeddyK76": "2026-12-08",
   "Tinythingz": "baseline",
   "TwistedGenetics": "2026-11-29",
   "Yan-1977": "baseline",
@@ -114,10 +116,13 @@
   "jamiefaye": "2026-11-21",
   "jasonnicklaus1980-coder": "2026-11-26",
   "jbrisbin": "2026-12-04",
+  "jessisGAWD": "2026-12-08",
   "jnehring": "2026-12-03",
+  "jsmith13": "2026-12-08",
   "justinknight93": "2026-12-02",
   "karmadealer": "2026-12-03",
   "keebz": "2026-11-19",
+  "keremimo": "2026-12-08",
   "krimple": "2026-11-27",
   "kuhlenbergtv": "2026-11-29",
   "leonardoMirabal": "baseline",
@@ -137,6 +142,7 @@
   "nachtaktiv303": "baseline",
   "no3z": "baseline",
   "noahsoconnor": "2026-11-21",
+  "old-dov": "2026-12-08",
   "open-mpc": "baseline",
   "padbangers": "baseline",
   "petzoospain": "2026-11-29",
@@ -207,6 +213,13 @@
     "voltage"
    ],
    "since": "2026-11-19"
+  },
+  "Cmackg": {
+   "plugins": [
+    "melodist",
+    "multi-band-compressor"
+   ],
+   "since": "2026-12-08"
   },
   "Devko": {
    "plugins": [
@@ -391,6 +404,12 @@
     "downrush"
    ],
    "since": "2026-11-21"
+  },
+  "jessisGAWD": {
+   "plugins": [
+    "gawd-sample"
+   ],
+   "since": "2026-12-08"
   },
   "karmadealer": {
    "plugins": [
@@ -681,6 +700,7 @@
   "galactic2": "2026-11-19",
   "galactic3": "2026-11-19",
   "galacticvibe": "2026-11-19",
+  "gawd-sample": "2026-12-08",
   "genloss": "2026-12-06",
   "geonkick-mpc": "2026-11-23",
   "glass-spheres": "baseline",
@@ -729,6 +749,7 @@
   "mates": "2026-12-08",
   "matrixverb": "2026-11-19",
   "md-glitch": "2026-11-29",
+  "melodist": "2026-12-08",
   "mem-purge": "2026-11-29",
   "meowsynth": "baseline",
   "midi-transport": "2026-11-24",
@@ -764,6 +785,7 @@
   "mpseejay": "2026-11-21",
   "ms20xxl": "2026-11-22",
   "ms2kr": "baseline",
+  "multi-band-compressor": "2026-12-08",
   "multitones": "2026-12-06",
   "murmur": "2026-12-06",
   "murmur-fx": "2026-12-06",

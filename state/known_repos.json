@@ -146,6 +146,14 @@
   "stars": 5,
   "license": "MPL-2.0"
  },
+ "old-dov/audiofeel-mpc-plugins": {
+  "repo": "old-dov/audiofeel-mpc-plugins",
+  "owner": "old-dov",
+  "description": "Fourteen free synthesized instruments for Akai MPC standalone and VST2 on Windows",
+  "topics": [],
+  "stars": 1,
+  "license": "MIT"
+ },
  "Luminous-Works/mpc-vst-audity-78": {
   "repo": "Luminous-Works/mpc-vst-audity-78",
   "owner": "Luminous-Works",
@@ -296,6 +304,14 @@
   "topics": [],
   "stars": 0,
   "license": "MIT"
+ },
+ "biloo77-cell/mpc-vst-costello-reverb": {
+  "repo": "biloo77-cell/mpc-vst-costello-reverb",
+  "owner": "biloo77-cell",
+  "description": "Costello Reverb (AudioKit/Soundpipe revsc) ported to Akai MPC OS as a VST2 insert effect",
+  "topics": [],
+  "stars": 0,
+  "license": "LGPL-2.1"
  },
  "TwistedGenetics/Crafty-Synth": {
   "repo": "TwistedGenetics/Crafty-Synth",
@@ -584,6 +600,14 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "SoundBot/mpc-fet-compressor": {
+  "repo": "SoundBot/mpc-fet-compressor",
+  "owner": "SoundBot",
+  "description": "A classic FET-style peak compressor for MPC standalone. It's fast, punchy and a bit dirty when pushed, and it has a backlit analog VU meter whose needle swings with the gain reduction, like the hardware. It comes with a variety of presets for vocals, drums, bass, guitar, keys, synths and the mix bus, so you can start from a sound that already fits.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "sunskiefer/FM1EXXL": {
   "repo": "sunskiefer/FM1EXXL",
   "owner": "sunskiefer",
@@ -648,6 +672,14 @@
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
+ },
+ "jessisGAWD/GAWD-Sample-HD": {
+  "repo": "jessisGAWD/GAWD-Sample-HD",
+  "owner": "jessisGAWD",
+  "description": "A free standalone sampling plugin for Akai MPC. Developed by FIGUEROA. LOAD. CHOP. CREATE.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "GreasyCratez/GenLoss": {
   "repo": "GreasyCratez/GenLoss",
@@ -827,6 +859,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "HEADDRUMZ/HEADDRUMZ-KNOCK": {
+  "repo": "HEADDRUMZ/HEADDRUMZ-KNOCK",
+  "owner": "HEADDRUMZ",
+  "description": "Free drum impact effect for kicks and 808s on MPC XL Standalone.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "swtdr34mz-afk/Konsequent-37": {
   "repo": "swtdr34mz-afk/Konsequent-37",
   "owner": "swtdr34mz-afk",
@@ -991,6 +1031,38 @@
   "stars": 0,
   "license": "MIT"
  },
+ "keremimo/mpc-vst-melodee-chip": {
+  "repo": "keremimo/mpc-vst-melodee-chip",
+  "owner": "keremimo",
+  "description": "Melodee Chip: a chip voice synth plug-in for Melodee on the MPC Sample and for MPC OS devices (Open MPC)",
+  "topics": [],
+  "stars": 1,
+  "license": "AGPL-3.0"
+ },
+ "keremimo/mpc-vst-melodee-pd": {
+  "repo": "keremimo/mpc-vst-melodee-pd",
+  "owner": "keremimo",
+  "description": "Melodee PD: a phase distortion synth plug-in for Melodee on the MPC Sample and for MPC OS devices (Open MPC)",
+  "topics": [],
+  "stars": 3,
+  "license": "AGPL-3.0"
+ },
+ "keremimo/mpc-vst-melodee-poly": {
+  "repo": "keremimo/mpc-vst-melodee-poly",
+  "owner": "keremimo",
+  "description": "Melodee Poly: a two-oscillator polysynth plug-in for Melodee on the MPC Sample and for MPC OS devices (Open MPC)",
+  "topics": [],
+  "stars": 2,
+  "license": "AGPL-3.0"
+ },
+ "Cmackg/melodist-mpc": {
+  "repo": "Cmackg/melodist-mpc",
+  "owner": "Cmackg",
+  "description": "Melodies from chords, for Akai MPC standalone hardware (MPC OS 3.10.1 or later; 64-bit and 32-bit MPCs in one folder). Pick a chord on the pads and Melodist plays a melody over it, in time with the sequencer; pick another and the same melody follows the new chord. Or set a progression of up to 8 bars and let it play both. Generate new phrases, vary",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "lichthaus/mpc-vst-mem-purge": {
   "repo": "lichthaus/mpc-vst-mem-purge",
   "owner": "lichthaus",
@@ -1150,6 +1222,14 @@
   "stars": 3,
   "license": "GPL-3.0"
  },
+ "Cmackg/multi-band-compressor-mpc": {
+  "repo": "Cmackg/multi-band-compressor-mpc",
+  "owner": "Cmackg",
+  "description": "Multi Band Compressor for the MPC",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "eldontyrellcorp/mpc-plugin-multitones": {
   "repo": "eldontyrellcorp/mpc-plugin-multitones",
   "owner": "eldontyrellcorp",
@@ -1189,6 +1269,14 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
+ },
+ "biloo77-cell/mpc-vst-nepenthe": {
+  "repo": "biloo77-cell/mpc-vst-nepenthe",
+  "owner": "biloo77-cell",
+  "description": "Nepenthe velvet-noise reverb (Amalgamated Signals) ported to Akai MPC OS as a VST2 insert effect",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
  },
  "GreasyCratez/Netherworld": {
   "repo": "GreasyCratez/Netherworld",
@@ -1354,6 +1442,14 @@
   "topics": [],
   "stars": 3,
   "license": "NOASSERTION"
+ },
+ "RAS-G/Pad-Looper": {
+  "repo": "RAS-G/Pad-Looper",
+  "owner": "RAS-G",
+  "description": "Le reste des réglages de TEXTURE : - Speed de 200× plus lent à 10× plus vite, Pitch ±48 demi-tons, Jitter, filtres HPF/LPF résonants, LFO, Auto Level et Tex Level avec maximiseur ; - jusqu'à 4 boucles texturées à la fois, chacune avec sa couleur et ses réglages. - Export WAV (24 bits) des boucles et des textures, rechargeables dans la MPC, avec cho",
+  "topics": [],
+  "stars": 0,
+  "license": null
  },
  "stampman3000-jpg/phase": {
   "repo": "stampman3000-jpg/phase",
@@ -1695,6 +1791,14 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "biloo77-cell/mpc-vst-rev246": {
+  "repo": "biloo77-cell/mpc-vst-rev246",
+  "owner": "biloo77-cell",
+  "description": "REV-246 (tehguitarist's vintage digital reverb) ported to Akai MPC OS as a VST2 insert effect",
+  "topics": [],
+  "stars": 0,
+  "license": "AGPL-3.0"
+ },
  "sd88me/mpc-vst-reverbicon224": {
   "repo": "sd88me/mpc-vst-reverbicon224",
   "owner": "sd88me",
@@ -1767,6 +1871,14 @@
   ],
   "stars": 1,
   "license": "MIT"
+ },
+ "jsmith13/mpc-salamander-kit": {
+  "repo": "jsmith13/mpc-salamander-kit",
+  "owner": "jsmith13",
+  "description": "Humanized acoustic drum instrument for Akai MPC standalone, built with the inMusic SDK and Salamander samples.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "Saiasan/SamplePanzer": {
   "repo": "Saiasan/SamplePanzer",
@@ -1854,6 +1966,14 @@
   "description": "Sonix is a ROMpler instrument for standalone Akai MPC devices, featuring a diverse collection of sounds including pianos, keys, pads, strings, brass, choirs, basses, leads, and synths. Built with redistributable sound libraries, it brings a versatile range of melodic sounds to your MPC.",
   "topics": [],
   "stars": 3,
+  "license": "MIT"
+ },
+ "elizmita/davis-spectral-sidechain": {
+  "repo": "elizmita/davis-spectral-sidechain",
+  "owner": "elizmita",
+  "description": "One-band sidechain dynamic EQ for Akai MPC standalone (VST2, MPC OS 3.x). Put SEND on any source (kick, snare, vocal...) and RECEIVE on any track (bass, pads, samples...): it makes room only at the chosen frequency and only while the source plays. SC peak finder, live curve, output spectrum, 32-bit float audio.",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "chighja/sprocket-mpc": {
@@ -2322,6 +2442,14 @@
   "description": "Master colour processor: drive, two-band shelving EQ, HF compressor, stereo image, transformer, VU.",
   "topics": [],
   "stars": 1,
+  "license": "GPL-3.0"
+ },
+ "TeddyK76/Z-Series-FX-Open": {
+  "repo": "TeddyK76/Z-Series-FX-Open",
+  "owner": "TeddyK76",
+  "description": "A four-unit effects rack from 454 effects, 125 of them boutique pedals, with 324 factory chains.",
+  "topics": [],
+  "stars": 0,
   "license": "GPL-3.0"
  },
  "zay2001-beatsbylonza/Zay-o-Nator": {
