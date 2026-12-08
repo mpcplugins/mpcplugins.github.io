@@ -507,6 +507,17 @@ def install_page():
   <span class="feature-tag">MPC OS 3.10.1 &middot; Step by step</span>
   <h1 class="text-4xl md:text-7xl font-black tracking-tighter leading-none mt-5 mb-4">HOW TO INSTALL <span class="text-[#ea861a]">MPC PLUGINS</span></h1>
   <p class="text-lg font-medium opacity-80 mb-10">The complete guide to installing and loading free plugins on your Akai MPC or Force with MPC OS 3.10.1: switch plugins on, pick the right download, copy it over, and play it on a track.</p>
+  <div id="start-here" class="bg-white/70 border-2 border-[#ea861a] rounded-2xl p-5 md:p-8 shadow-lg mb-12">
+    <p class="text-xs font-black uppercase tracking-[0.3em] text-[#ea861a] mb-2">New to plugins? Start here</p>
+    <h2 class="text-2xl md:text-4xl font-black tracking-tight leading-none mb-4">MPC STARTER KIT</h2>
+    <iframe src="https://www.youtube-nocookie.com/embed/p2ImGOqcJsM" title="MPC Starter Kit by The Disk King" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" style="width:100%%;aspect-ratio:16/9;border:0;border-radius:12px"></iframe>
+    <p class="text-sm font-medium opacity-80 mt-4">Copy everything in it to the top of any drive, restart the MPC, open <b>Setup MPC</b>, tap <b>SET UP THIS MPC</b>. Installs MPC Plugins Manager, Expansion Manager and MPC Plugin Scanner.</p>
+    <div class="flex flex-wrap gap-3 mt-5">
+      <a href="https://github.com/mpcplugins/mpc-starter-kit/releases/latest/download/Setup-MPC-Starter.zip" class="inline-flex h-[52px] items-center bg-[#ea861a] text-white hover:bg-[#4b3621] px-6 rounded-xl font-black text-sm uppercase tracking-widest shadow-lg">&#11015; Get the Starter Kit</a>
+      <a href="https://github.com/mpcplugins/mpc-starter-kit" class="inline-flex h-[52px] items-center border-2 border-[#4b3621] text-[#4b3621] bg-white/60 hover:bg-[#4b3621] hover:text-white px-6 rounded-xl font-black text-sm uppercase tracking-widest">On GitHub</a>
+    </div>
+    <p class="text-[11px] opacity-60 mt-4">Plugin support is an experimental Akai feature. Save your work and back up your drive first. Use at your own risk: The Disk King is not responsible in any way for any damage or loss.</p>
+  </div>
   %s
   <div class="flex flex-wrap gap-3 mt-12">
     <a href="/" class="inline-flex h-[52px] items-center bg-green-700 text-white hover:bg-green-800 px-6 rounded-xl font-black text-sm uppercase tracking-widest shadow-lg">&#10003; Browse tested plugins</a>
