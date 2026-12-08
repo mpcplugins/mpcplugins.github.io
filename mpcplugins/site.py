@@ -70,6 +70,13 @@ body {{ font-family: 'Inter', sans-serif; }}
 .tag-dark {{ background: #4b3621; }} .tag-blue {{ background: #3b82f6; }} .tag-green {{ background: #15803d; }} .tag-gray {{ background: #9ca3af; }}
 html {{ -webkit-text-size-adjust: 100%; }} body {{ overflow-x: hidden; overflow-wrap: anywhere; }} #views {{ scrollbar-width: none; }} #views::-webkit-scrollbar {{ display: none; }} @media (max-width: 640px) {{ .clamp {{ -webkit-line-clamp: 3; }} }}
 .notes {{ white-space: pre-wrap; word-break: break-word; }}
+.featured-card {{ background: rgba(240, 234, 221, 0.85); backdrop-filter: blur(20px); border: 1px solid rgba(75, 54, 33, 0.1); }}
+.glow-orange {{ box-shadow: 0 0 50px rgba(234, 134, 26, 0.25); }}
+.yt-lite {{ position: relative; width: 100%; aspect-ratio: 16/9; background: #000; cursor: pointer; }}
+.yt-lite img, .yt-lite iframe {{ position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }}
+.yt-play {{ position: absolute; top: 50%; left: 50%; width: 68px; height: 48px; transform: translate(-50%, -50%); background: #ea861a; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,.4); transition: transform .2s; }}
+.yt-play::after {{ content: ''; position: absolute; top: 50%; left: 54%; transform: translate(-50%, -50%); border-style: solid; border-width: 10px 0 10px 17px; border-color: transparent transparent transparent #fff; }}
+.yt-lite:hover .yt-play {{ transform: translate(-50%, -50%) scale(1.08); }}
 </style>
 </head>
 <body class="bg-[#f5f5dc] text-[#4b3621] min-h-screen selection:bg-[#ea861a] selection:text-white">
@@ -507,16 +514,31 @@ def install_page():
   <span class="feature-tag">MPC OS 3.10.1 &middot; Step by step</span>
   <h1 class="text-4xl md:text-7xl font-black tracking-tighter leading-none mt-5 mb-4">HOW TO INSTALL <span class="text-[#ea861a]">MPC PLUGINS</span></h1>
   <p class="text-lg font-medium opacity-80 mb-10">The complete guide to installing and loading free plugins on your Akai MPC or Force with MPC OS 3.10.1: switch plugins on, pick the right download, copy it over, and play it on a track.</p>
-  <div id="start-here" class="bg-white/70 border-2 border-[#ea861a] rounded-2xl p-5 md:p-8 shadow-lg mb-12">
-    <p class="text-xs font-black uppercase tracking-[0.3em] text-[#ea861a] mb-2">New to plugins? Start here</p>
-    <h2 class="text-2xl md:text-4xl font-black tracking-tight leading-none mb-4">MPC STARTER KIT</h2>
-    <iframe src="https://www.youtube-nocookie.com/embed/p2ImGOqcJsM" title="MPC Starter Kit by The Disk King" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy" style="width:100%%;aspect-ratio:16/9;border:0;border-radius:12px"></iframe>
-    <p class="text-sm font-medium opacity-80 mt-4">Copy everything in it to the top of any drive, restart the MPC, open <b>Setup MPC</b>, tap <b>SET UP THIS MPC</b>. Installs MPC Plugins Manager, Expansion Manager and MPC Plugin Scanner.</p>
-    <div class="flex flex-wrap gap-3 mt-5">
-      <a href="https://github.com/mpcplugins/mpc-starter-kit/releases/latest/download/Setup-MPC-Starter.zip" class="inline-flex h-[52px] items-center bg-[#ea861a] text-white hover:bg-[#4b3621] px-6 rounded-xl font-black text-sm uppercase tracking-widest shadow-lg gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg> Get the Starter Kit</a>
-      <a href="https://github.com/mpcplugins/mpc-starter-kit" class="inline-flex h-[52px] items-center border-2 border-[#4b3621] text-[#4b3621] bg-white/60 hover:bg-[#4b3621] hover:text-white px-6 rounded-xl font-black text-sm uppercase tracking-widest">On GitHub</a>
+  <div id="start-here" class="mb-12 featured-card glow-orange border-[#ea861a]/40 bg-white/60 rounded-[1.5rem] overflow-hidden shadow-xl flex flex-col sm:grid sm:grid-cols-2 items-stretch border max-w-2xl mx-auto">
+    <div class="p-5 flex flex-col justify-between gap-3 bg-white/40 text-center sm:text-left">
+      <div>
+        <p class="text-sm md:text-base font-black uppercase tracking-widest text-[#4b3621]">New to plugins? <span class="text-[#ea861a]">Start Here</span></p>
+        <p class="text-[10px] font-black uppercase tracking-[0.3em] text-[#ea861a] mt-3 mb-1">Free &middot; Gen 1 &amp; Gen 2</p>
+        <h3 class="text-3xl md:text-4xl font-black uppercase tracking-tighter text-[#4b3621] mb-3 leading-none italic">MPC <span class="text-[#ea861a]">Starter Kit</span></h3>
+        <ul class="text-[11px] font-black uppercase tracking-widest text-[#4b3621] space-y-1 mb-2">
+          <li><span class="text-[#ea861a]">&#10003;</span> MPC Plugins Manager</li>
+          <li><span class="text-[#ea861a]">&#10003;</span> Expansion Manager</li>
+          <li><span class="text-[#ea861a]">&#10003;</span> MPC Plugin Scanner</li>
+        </ul>
+        <p class="text-[11px] font-bold text-[#4b3621]/70">Needs MPC OS 3.10.1+ with External Plugin Support on.</p>
+      </div>
+      <div class="flex flex-wrap gap-2 justify-center sm:justify-start">
+        <a href="https://github.com/mpcplugins/mpc-starter-kit/releases/latest/download/Setup-MPC-Starter.zip" class="h-[44px] inline-flex items-center px-4 bg-[#ea861a] text-white hover:bg-[#d97706] rounded-xl font-black text-[11px] uppercase tracking-widest shadow-lg gap-2"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg> Download</a>
+        <a href="https://github.com/mpcplugins/mpc-starter-kit" target="_blank" rel="noopener" class="h-[44px] inline-flex items-center px-4 bg-[#4b3621] text-white hover:bg-[#111] rounded-xl font-black text-[11px] uppercase tracking-widest shadow-lg">On GitHub</a>
+      </div>
     </div>
-    <p class="text-[11px] opacity-60 mt-4">Plugin support is an experimental Akai feature. Save your work and back up your drive first. Use at your own risk: The Disk King is not responsible in any way for any damage or loss.</p>
+    <div class="bg-[#0a0a0a] p-4 flex flex-col justify-center gap-2">
+      <p class="text-center text-base md:text-lg font-black uppercase italic tracking-tight text-white leading-none mb-1">One Click <span class="text-[#ea861a]">Plugin Setup</span></p>
+      <div class="border-2 border-[#ea861a]/40 rounded-[1rem] w-full overflow-hidden">
+        <div class="yt-lite" role="button" tabindex="0" aria-label="Play MPC Starter Kit video" onclick="this.onclick=null;this.innerHTML='&lt;iframe src=&quot;https://www.youtube-nocookie.com/embed/p2ImGOqcJsM?autoplay=1&amp;rel=0&quot; allow=&quot;autoplay; encrypted-media; picture-in-picture; fullscreen&quot; allowfullscreen&gt;&lt;/iframe&gt;'"><img src="https://i.ytimg.com/vi/p2ImGOqcJsM/hqdefault.jpg" alt="MPC Starter Kit video" loading="lazy"><span class="yt-play"></span></div>
+      </div>
+      <a href="https://youtu.be/p2ImGOqcJsM" target="_blank" rel="noopener" class="text-[10px] font-extrabold text-[#ea861a] uppercase tracking-widest text-center hover:underline inline-flex items-center justify-center gap-1"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg> Watch on YouTube</a>
+    </div>
   </div>
   %s
   <div class="flex flex-wrap gap-3 mt-12">
