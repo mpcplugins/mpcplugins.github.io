@@ -2,6 +2,32 @@
  "note": "Found by our search but NOT live, with the reason. To publish one anyway, add its repo to overrides.json add_repos.",
  "plugins": [
   {
+   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
+   "name": "A C 3 BASS",
+   "version": "1.3.3",
+   "why": [
+    "risky functions: internet, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
+   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
+   "name": "AC27",
+   "version": "1.4.2",
+   "why": [
+    "failed the file check: needs a newer system library (glibc 2.39) than MPC OS has",
+    "risky functions: internet, runs programs, stops programs, system changes, web server",
+    "download pulled by the safety check"
+   ]
+  },
+  {
+   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
+   "name": "AC3child 670",
+   "version": "1.2.0",
+   "why": [
+    "risky functions: internet, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
    "repo": "sd88me/mpc-vst-cratedigger",
    "name": "Crate Digger",
    "version": "2.2.4",
@@ -104,6 +130,14 @@
    "version": "1.2.0",
    "why": [
     "risky functions: loads code, runs programs"
+   ]
+  },
+  {
+   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
+   "name": "LA 2A",
+   "version": "1.2.0",
+   "why": [
+    "risky functions: internet, runs programs, stops programs, system changes, web server"
    ]
   },
   {
@@ -356,7 +390,7 @@
   {
    "repo": "timomacquis/piClideaN-MPC",
    "name": "piClideaN",
-   "version": "1.4.2",
+   "version": "1.4.3",
    "why": [
     "same plugin ID as piclidean-mpc (maybe a copy)"
    ]
@@ -372,7 +406,7 @@
   {
    "repo": "swtdr34mz-afk/PEEK",
    "name": "PIPAPO",
-   "version": "1.5.10",
+   "version": "1.6.0",
    "why": [
     "same plugin ID as swtdr34mz-afk-pipapo (maybe a copy)"
    ]
@@ -380,7 +414,7 @@
   {
    "repo": "swtdr34mz-afk/PIPAPO",
    "name": "PIPAPO",
-   "version": "1.5.10",
+   "version": "1.6.0",
    "why": [
     "same plugin ID as pipapo (maybe a copy)"
    ]
@@ -441,6 +475,24 @@
    "version": "1.4.0",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
+   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
+   "name": "PQ 1A",
+   "version": "1.2.2",
+   "why": [
+    "risky functions: internet, runs programs, stops programs, system changes, web server",
+    "download pulled by the safety check"
+   ]
+  },
+  {
+   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
+   "name": "Ransom",
+   "version": "2.0.2",
+   "why": [
+    "risky functions: internet, runs programs, stops programs, system changes, web server",
+    "download pulled by the safety check"
    ]
   },
   {
@@ -508,6 +560,15 @@
    ]
   },
   {
+   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
+   "name": "Sunburst Guitar",
+   "version": "1.1.1",
+   "why": [
+    "risky functions: internet, runs programs, stops programs, system changes, web server",
+    "download pulled by the safety check"
+   ]
+  },
+  {
    "repo": "sunskiefer/SurgeXXL",
    "name": "SurgeXXL",
    "version": "0.2.0",
@@ -542,6 +603,14 @@
    ]
   },
   {
+   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
+   "name": "Valhalla",
+   "version": "1.1.11",
+   "why": [
+    "risky functions: internet, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
    "repo": "anthonytheinventor/vhs-vibes",
    "name": "VHS Vibes",
    "version": "1.8.0",
@@ -558,6 +627,24 @@
    ]
   },
   {
+   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
+   "name": "VT Compressor",
+   "version": "1.2.3",
+   "why": [
+    "risky functions: internet, runs programs, stops programs, system changes, web server",
+    "download pulled by the safety check"
+   ]
+  },
+  {
+   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
+   "name": "VT27",
+   "version": "2.0.0",
+   "why": [
+    "risky functions: internet, runs programs, stops programs, system changes, web server",
+    "download pulled by the safety check"
+   ]
+  },
+  {
    "repo": "sd88me/mpc-vst-welle",
    "name": "Welle",
    "version": "0.3.1",
@@ -568,7 +655,7 @@
   {
    "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
    "name": "xen plus",
-   "version": "1.3.0",
+   "version": "1.3.3",
    "why": [
     "same plugin ID as kuhlenbergtv-xen-plus (maybe a copy)"
    ]

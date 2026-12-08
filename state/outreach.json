@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -102,6 +102,7 @@
   "eldontyrellcorp": "baseline",
   "elizmita": "baseline",
   "ericscorpse": "2026-12-03",
+  "esazhin": "2026-12-08",
   "fastgbeats-cmd": "2026-11-21",
   "frere12": "baseline",
   "fullbann": "baseline",
@@ -122,6 +123,7 @@
   "lightlikemusic": "baseline",
   "macdigi": "baseline",
   "mansj": "2026-12-03",
+  "mattaereal": "2026-12-08",
   "mcardonaserrano": "baseline",
   "miathedev": "2026-11-26",
   "michaelmenesescs": "2026-11-27",
@@ -253,7 +255,8 @@
     "stutterz",
     "tapewormz",
     "tire-firez",
-    "weepz"
+    "weepz",
+    "dualbank-2"
    ],
    "since": "2026-11-29"
   },
@@ -262,6 +265,13 @@
     "toucheq-8"
    ],
    "since": "2026-11-21"
+  },
+  "MELTDOWN-PLUGINS": {
+   "plugins": [
+    "thoriumshaper",
+    "thoriumtrigger"
+   ],
+   "since": "2026-12-08"
   },
   "PotentialBreakfast": {
    "plugins": [
@@ -627,6 +637,7 @@
   "drumsampler": "2026-11-19",
   "drwave": "2026-11-19",
   "dsynth": "2026-11-19",
+  "dualbank-2": "2026-12-08",
   "dualbank-sc-send": "2026-12-06",
   "dub-force-siren": "baseline",
   "early-reflections": "baseline",
@@ -827,6 +838,8 @@
   "tapewormz": "2026-12-07",
   "terrarium": "2026-12-01",
   "the-lost-hertz": "2026-12-06",
+  "thoriumshaper": "2026-12-08",
+  "thoriumtrigger": "2026-12-08",
   "tidal-verb": "baseline",
   "tire-firez": "2026-12-07",
   "toucheq-8": "2026-11-21",

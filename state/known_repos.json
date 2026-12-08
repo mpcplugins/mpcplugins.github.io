@@ -179,7 +179,7 @@
   "owner": "open-mpc",
   "description": "VK: Yuri's hybrid. An analogue chain - saw, pulse or sub, a state variable filter and one envelope - running into a digital wrecking stage of fold, crush and downsampling, with a thirty-two step octave grid driving it.",
   "topics": [],
-  "stars": 237,
+  "stars": 238,
   "license": "NOASSERTION"
  },
  "lightlikemusic/binaural-echo": {
@@ -296,6 +296,14 @@
   "topics": [],
   "stars": 0,
   "license": "GPL-3.0"
+ },
+ "Sunghyun23/kimswork": {
+  "repo": "Sunghyun23/kimswork",
+  "owner": "Sunghyun23",
+  "description": "Kim’s Work: musical software and sound libraries for a vintage-inspired workflow.",
+  "topics": [],
+  "stars": 0,
+  "license": null
  },
  "sunskiefer/CSXXL": {
   "repo": "sunskiefer/CSXXL",
@@ -455,7 +463,7 @@
  "GreasyCratez/DualBank": {
   "repo": "GreasyCratez/DualBank",
   "owner": "GreasyCratez",
-  "description": "Dual analog-style filter bank for Akai MPC standalone, with a sidechain send companion. VST2, MPC OS 3.10.1+.",
+  "description": "Sends this track's audio to the sidechain inputs (SC 1-4) of DualBank 2 and QuadBank: trigger, envelope follower, FM and AM.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -573,7 +581,7 @@
   "owner": "sunskiefer",
   "description": "FM1 has a VCV RACK2 emu open source. Now we can run FM1 firmware's inside the force!!",
   "topics": [],
-  "stars": 5,
+  "stars": 6,
   "license": "GPL-3.0"
  },
  "GreasyCratez/FoundAndLost": {
@@ -708,7 +716,7 @@
    "mpc-sample",
    "vst2"
   ],
-  "stars": 2,
+  "stars": 3,
   "license": "MIT"
  },
  "GreasyCratez/HyperNova": {
@@ -735,6 +743,14 @@
   "repo": "eldontyrellcorp/mpc-plugin-isotope",
   "owner": "eldontyrellcorp",
   "description": "The repository contains the code for my freely available MPC plugin Isotope, a paraphonic semi-modular analogue-style synthesizer",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
+ "sd88me/mpc-vst-jade": {
+  "repo": "sd88me/mpc-vst-jade",
+  "owner": "sd88me",
+  "description": "Jade (JD-990 emulation by The Usual Suspects) as a native MPC OS instrument",
   "topics": [],
   "stars": 0,
   "license": "GPL-3.0"
@@ -808,7 +824,7 @@
   "owner": "swtdr34mz-afk",
   "description": "Sub",
   "topics": [],
-  "stars": 5,
+  "stars": 6,
   "license": "MPL-2.0"
  },
  "sunskiefer/BUSTEDXXL": {
@@ -1259,7 +1275,7 @@
   "owner": "B0ss-M",
   "description": "multi-format player for the mpc",
   "topics": [],
-  "stars": 10,
+  "stars": 11,
   "license": "NOASSERTION"
  },
  "krimple/mpc-vst-ondes": {
@@ -1366,7 +1382,7 @@
  "timomacquis/piToniC-MPC": {
   "repo": "timomacquis/piToniC-MPC",
   "owner": "timomacquis",
-  "description": "A Microtonic-inspired drum machine with eight independent percussion voices for MPC OS, with native sequencing, contextual Q-Links, reverb and delay.",
+  "description": "An eight-voice drum synthesizer featuring a collection of Patternarium presets.",
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
@@ -1691,6 +1707,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "mattaereal/awesome-mpc-sample": {
+  "repo": "mattaereal/awesome-mpc-sample",
+  "owner": "mattaereal",
+  "description": "An awesome-inspired repo for the MPC Sample from Akai",
+  "topics": [],
+  "stars": 5,
+  "license": "NOASSERTION"
+ },
  "GreasyCratez/Riftz": {
   "repo": "GreasyCratez/Riftz",
   "owner": "GreasyCratez",
@@ -1791,6 +1815,14 @@
   ],
   "stars": 0,
   "license": "GPL-3.0"
+ },
+ "esazhin/sixteen04": {
+  "repo": "esazhin/sixteen04",
+  "owner": "esazhin",
+  "description": "1601-style 4-page step sequencer with 8 voices, patchbay and FX for standalone Akai MPC (official SDK, MPC OS 3.10.1+), plus a Linux CLAP build",
+  "topics": [],
+  "stars": 1,
+  "license": "NOASSERTION"
  },
  "GreasyCratez/Skullcrushz": {
   "repo": "GreasyCratez/Skullcrushz",
