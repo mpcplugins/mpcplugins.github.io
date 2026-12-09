@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -274,7 +274,10 @@
     "tapewormz",
     "tire-firez",
     "weepz",
-    "dualbank-2"
+    "dualbank-2",
+    "harmonicfet",
+    "puddlez",
+    "springz"
    ],
    "since": "2026-11-29"
   },
@@ -375,6 +378,12 @@
     "red-deth-reverb"
    ],
    "since": "2026-12-03"
+  },
+  "esazhin": {
+   "plugins": [
+    "sixteen04"
+   ],
+   "since": "2026-12-09"
   },
   "fastgbeats-cmd": {
    "plugins": [
@@ -556,7 +565,8 @@
     "acid-303",
     "jupe-6",
     "sd88me-jupe-6",
-    "jade"
+    "jade",
+    "weasel-208"
    ],
    "since": "2026-11-19"
   },
@@ -713,6 +723,7 @@
   "grit-in": "2026-12-06",
   "hall": "baseline",
   "halo": "2026-12-08",
+  "harmonicfet": "2026-12-09",
   "hidden-messagez": "2026-12-07",
   "hybrid-phatt": "2026-11-21",
   "infinity2": "2026-11-19",
@@ -844,6 +855,7 @@
   "profit-08": "baseline",
   "profit-5": "baseline",
   "ps3100xxl": "baseline",
+  "puddlez": "2026-12-09",
   "pulse": "2026-11-19",
   "punch": "2026-11-19",
   "quadbank": "2026-12-06",
@@ -871,8 +883,10 @@
   "setbfree-organ": "baseline",
   "shhhhh": "2026-11-26",
   "sidboy": "2026-12-06",
+  "sixteen04": "2026-12-09",
   "skullcrushz": "2026-12-07",
   "spring": "2026-11-19",
+  "springz": "2026-12-09",
   "sq8lmpc": "baseline",
   "steprunner-8": "baseline",
   "strain": "2026-12-06",
@@ -917,6 +931,7 @@
   "voxman": "2026-11-21",
   "warm-front-compressor": "2026-11-23",
   "warpline": "baseline",
+  "weasel-208": "2026-12-09",
   "weepz": "2026-12-07",
   "welle": "baseline",
   "wreck": "baseline",

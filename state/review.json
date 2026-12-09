@@ -36,6 +36,14 @@
    ]
   },
   {
+   "repo": "jaysonfaya/crate-rippa",
+   "name": "Crate Rippa",
+   "version": "1.0.2",
+   "why": [
+    "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
    "repo": "tonyalonsotech/CTRL-Manager",
    "name": "CTRL Manager",
    "version": "1.6.0",
@@ -81,6 +89,22 @@
    "version": "0.2.0",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs"
+   ]
+  },
+  {
+   "repo": "swtdr34mz-afk/F1VE",
+   "name": "F1VE",
+   "version": "1.8.0",
+   "why": [
+    "same plugin ID as swtdr34mz-afk-f1ve (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "swtdr34mz-afk/FAKE5",
+   "name": "F1VE",
+   "version": "1.8.0",
+   "why": [
+    "same plugin ID as f1ve (maybe a copy)"
    ]
   },
   {
@@ -438,7 +462,7 @@
   {
    "repo": "swtdr34mz-afk/PEEK",
    "name": "PIPAPO",
-   "version": "1.6.0",
+   "version": "1.6.2",
    "why": [
     "same plugin ID as swtdr34mz-afk-pipapo (maybe a copy)"
    ]
@@ -446,7 +470,7 @@
   {
    "repo": "swtdr34mz-afk/PIPAPO",
    "name": "PIPAPO",
-   "version": "1.6.0",
+   "version": "1.6.2",
    "why": [
     "same plugin ID as pipapo (maybe a copy)"
    ]
@@ -703,7 +727,7 @@
   {
    "repo": "kuhlenbergtv/Xen-Plus-MPC",
    "name": "xen plus",
-   "version": "1.3.3",
+   "version": "1.3.4",
    "why": [
     "same plugin ID as xen-plus (maybe a copy)"
    ]
@@ -711,7 +735,7 @@
   {
    "repo": "kuhlenbergtv/Zen-Plus",
    "name": "xen plus",
-   "version": "1.3.3",
+   "version": "1.3.4",
    "why": [
     "same plugin ID as xen-plus (maybe a copy)"
    ]

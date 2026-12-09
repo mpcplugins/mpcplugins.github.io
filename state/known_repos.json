@@ -68,7 +68,7 @@
   "owner": "sd88me",
   "description": "An accurate, circuit-modelled, hardware matched 303 voice for the Akai MPC and Force standalone, as a native VST2 plugin.",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "AGPL-3.0"
  },
  "alittlesound/akaiplugins": {
@@ -195,7 +195,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "open-mpc/mpc-vst-plugins": {
@@ -203,7 +203,7 @@
   "owner": "open-mpc",
   "description": "VK: Yuri's hybrid. An analogue chain - saw, pulse or sub, a state variable filter and one envelope - running into a digital wrecking stage of fold, crush and downsampling, with a thirty-two step octave grid driving it.",
   "topics": [],
-  "stars": 238,
+  "stars": 239,
   "license": "NOASSERTION"
  },
  "lightlikemusic/binaural-echo": {
@@ -305,7 +305,7 @@
   "owner": "sd88me",
   "description": "MPC OS Wavetable Synth plugin modelled on the Waldorf Microwave II/XT: stepped 8-bit wavetables and loads original .syx sound banks.",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "GPL-3.0"
  },
  "MagicStino/Clif-Tape": {
@@ -401,7 +401,7 @@
   "owner": "sd88me",
   "description": "Dexed (DX7) native VST2 plugin port for Akai MPC OS / Force",
   "topics": [],
-  "stars": 12,
+  "stars": 13,
   "license": "GPL-3.0"
  },
  "sunskiefer/DINXXL": {
@@ -493,7 +493,7 @@
   "owner": "sunskiefer",
   "description": "Drone and experimental synth for the Akai Force / MPC (VST2), a 15-module rack modelled on the Solar 42 and based on AmbientModules.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "GPL-3.0"
  },
  "chighja/druid-mpc": {
@@ -536,7 +536,7 @@
   "owner": "swtdr34mz-afk",
   "description": "ASMR",
   "topics": [],
-  "stars": 15,
+  "stars": 16,
   "license": "MPL-2.0"
  },
  "Luminous-Works/mpc-vst-Dust-87": {
@@ -587,6 +587,14 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
+ "drj-io/SlowOps.MPC.EQ.Artist": {
+  "repo": "drj-io/SlowOps.MPC.EQ.Artist",
+  "owner": "drj-io",
+  "description": "An 8-band EQ for the Akai MPC standalone (MPC OS 3.10.1+, insert effect) that you edit two ways, over a live spectrum of the track:",
+  "topics": [],
+  "stars": 2,
+  "license": "MIT"
+ },
  "lichthaus/mpc-vst-esque80": {
   "repo": "lichthaus/mpc-vst-esque80",
   "owner": "lichthaus",
@@ -600,16 +608,8 @@
   "owner": "sd88me",
   "description": "Euclid is an 8-lane Euclidean MIDI sequencer for Akai MPC OS standalone devices",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "MIT"
- },
- "swtdr34mz-afk/FAKE5": {
-  "repo": "swtdr34mz-afk/FAKE5",
-  "owner": "swtdr34mz-afk",
-  "description": "A 5-voice (or 10-voice) polysynth in the manner of the Sequential Take 5, as a VST3 for Windows and the Mac, an AU for the Mac, a standalone app and a plugin for Akai MPC hardware. By swtdr34mz. Its sound is its own: two oscillators with the Take 5's continuous SHAPE (sine → saw → square → narrow pulse), linear FM 2>1, a 4-pole ladder low-pass with",
-  "topics": [],
-  "stars": 6,
-  "license": "MPL-2.0"
  },
  "Luminous-Works/mpc-vst-f4-phantom": {
   "repo": "Luminous-Works/mpc-vst-f4-phantom",
@@ -656,7 +656,7 @@
   "owner": "sunskiefer",
   "description": "FM1 has a VCV RACK2 emu open source. Now we can run FM1 firmware's inside the force!!",
   "topics": [],
-  "stars": 6,
+  "stars": 7,
   "license": "GPL-3.0"
  },
  "GreasyCratez/FoundAndLost": {
@@ -772,6 +772,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/HarmonicFet": {
+  "repo": "GreasyCratez/HarmonicFet",
+  "owner": "GreasyCratez",
+  "description": "Dual harmonic generator: an even (2nd) and an odd (3rd) harmonic circuit blended under the dry signal, with a circuit-bent page.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "TwistedGenetics/Twisted-Helix": {
   "repo": "TwistedGenetics/Twisted-Helix",
   "owner": "TwistedGenetics",
@@ -835,7 +843,7 @@
   "owner": "sd88me",
   "description": "Jade (JD-990 emulation by The Usual Suspects) as a native MPC OS instrument",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "GPL-3.0"
  },
  "miathedev/mpc-vst-jamclock": {
@@ -859,7 +867,7 @@
   "owner": "sd88me",
   "description": "A Roland JP-8000 emulation that runs as a plugin instrument on Akai MPC Gen2 standalone devices. It runs the JP-8000's original firmware on gearmulator's emulation of the synth's chips.",
   "topics": [],
-  "stars": 4,
+  "stars": 6,
   "license": "GPL-3.0"
  },
  "sd88me/mpc-vst-jn106": {
@@ -867,7 +875,7 @@
   "owner": "sd88me",
   "description": "A faithful, circuit-modelled and hardware-profiled six-voice Juno emulation for Akai MPC OS standalone devices. The DSP is Ultramaster KR-106 by Karl LaRocca:",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "GPL-3.0"
  },
  "eldontyrellcorp/mpc-plugin-ju08": {
@@ -883,7 +891,7 @@
   "owner": "sd88me",
   "description": "Jupe-6: a six-voice analog polysynth circuit-modelled on the Roland Jupiter-6. For Akai MPC (VST2, SDK folder format). Not affiliated with Roland.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "AGPL-3.0"
  },
  "sd88me/mpc-vst-jv880": {
@@ -891,7 +899,7 @@
   "owner": "sd88me",
   "description": "JV-880 Emulator VST Plugin for MPC OS",
   "topics": [],
-  "stars": 21,
+  "stars": 22,
   "license": "NOASSERTION"
  },
  "jacob-sabella/mpc-vst-keyscope": {
@@ -939,8 +947,16 @@
   "owner": "sunskiefer",
   "description": "A ported effect for the MPC os. Destructive audio effect plugin (AU/VST3) for spicing up loops, pads, and drum patterns. 8 scene sequencer driving stutter, ratchet, reverse, filter, bit-crush, stretch, and stereo-field manipulation. Options for ratchet, probability, and per-step parameter locking. Other features including modulation",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "GPL-3.0"
+ },
+ "drj-io/SlowOps.MPC.Looper": {
+  "repo": "drj-io/SlowOps.MPC.Looper",
+  "owner": "drj-io",
+  "description": "Looper for MPC",
+  "topics": [],
+  "stars": 7,
+  "license": "MIT"
  },
  "GreasyCratez/Loopsy": {
   "repo": "GreasyCratez/Loopsy",
@@ -951,7 +967,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "sd88me/mpc-vst-luckydip": {
@@ -1047,7 +1063,7 @@
   "owner": "sunskiefer",
   "description": "AUDIO MANGLER MULTIFX",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "NOASSERTION"
  },
  "Devko/MasterWerk": {
@@ -1185,6 +1201,14 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
+ "open-mpc/modularmpc": {
+  "repo": "open-mpc/modularmpc",
+  "owner": "open-mpc",
+  "description": "A community modular synth for Akai MPC standalone: patch cables on the touchscreen, and write your own modules",
+  "topics": [],
+  "stars": 1,
+  "license": "AGPL-3.0"
+ },
  "sd88me/mpc-vst-mono101": {
   "repo": "sd88me/mpc-vst-mono101",
   "owner": "sd88me",
@@ -1222,7 +1246,7 @@
   "owner": "sd88me",
   "description": "A four-voice hybrid evolving synthesizer for Akai MPC OS 3.x standalone devices. It plays the way the DSI Poly Evolver's voice does including its factory sounds and presets.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "NOASSERTION"
  },
  "jbrisbin/mpc-guitar": {
@@ -1286,7 +1310,7 @@
   "owner": "sd88me",
   "description": "The MS2000R analog-modeling synthesizer Emulator running as a VST2 plugin for Akai MPC Gen2 standalone devices. It is not a re-creation of the sound: it runs the synthesizer's own firmware. ",
   "topics": [],
-  "stars": 3,
+  "stars": 4,
   "license": "GPL-3.0"
  },
  "Cmackg/multi-band-compressor-mpc": {
@@ -1475,7 +1499,7 @@
    "virus",
    "vst2"
   ],
-  "stars": 2,
+  "stars": 3,
   "license": "GPL-3.0"
  },
  "dnkkit/OsTirusMPC": {
@@ -1569,7 +1593,7 @@
  "timomacquis/piToniC-MPC": {
   "repo": "timomacquis/piToniC-MPC",
   "owner": "timomacquis",
-  "description": "An eight-voice drum synthesizer featuring a collection of Patternarium presets.",
+  "description": "8-voice drum machine for Akai Force and MPC. Free for noncommercial use.",
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
@@ -1731,7 +1755,7 @@
   "owner": "swtdr34mz-afk",
   "description": "A 12-voice bi-timbral hybrid polysynth in the manner of the Prophet 12 desktop module, as a VST3 for Windows, the Mac and Linux, an AU for the Mac, an LV2 and a standalone app for Linux and the Mac, and a plugin for Akai MPC hardware. By swtdr34mz.",
   "topics": [],
-  "stars": 4,
+  "stars": 5,
   "license": "MPL-2.0"
  },
  "swtdr34mz-afk/PROBLEM-6-VST": {
@@ -1739,7 +1763,7 @@
   "owner": "swtdr34mz-afk",
   "description": "P6",
   "topics": [],
-  "stars": 5,
+  "stars": 10,
   "license": "MPL-2.0"
  },
  "sd88me/mpc-vst-profit8": {
@@ -1765,6 +1789,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Puddlez": {
+  "repo": "GreasyCratez/Puddlez",
+  "owner": "GreasyCratez",
+  "description": "Random-modulation vibrato and chorus with a low-pass gate that opens with your playing.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "MagicStino/pulytek": {
   "repo": "MagicStino/pulytek",
@@ -1839,7 +1871,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sunskiefer/reMixXXL": {
@@ -1971,6 +2003,14 @@
   "stars": 1,
   "license": "MIT"
  },
+ "drj-io/SlowOps.Scratchivision": {
+  "repo": "drj-io/SlowOps.Scratchivision",
+  "owner": "drj-io",
+  "description": "Scratchivision is an MPC plugin (MPC OS 3.10.1+, built for the MPC XL) that turns a turntable with Serato-style control vinyl into a scratch controller for a sample. It is an insert effect: timecode audio goes into the track, the scratched sample comes out.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "lightlikemusic/sculpt": {
   "repo": "lightlikemusic/sculpt",
   "owner": "lightlikemusic",
@@ -2082,6 +2122,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Springz": {
+  "repo": "GreasyCratez/Springz",
+  "owner": "GreasyCratez",
+  "description": "Physically modelled spring reverb: eight tanks, dwell and tone, shake to crash the springs, modulation, and a circuit-bent page of spring abuse.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "chighja/sprocket-mpc": {
   "repo": "chighja/sprocket-mpc",
   "owner": "chighja",
@@ -2134,7 +2186,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "stampman3000-jpg/mpc-stream": {
@@ -2174,7 +2226,7 @@
   "owner": "GreasyCratez",
   "description": "Glitch and freeze sampler: it repeats or sustains what you play, with octaves, texture, errors and a circuit-bent page.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "Devko/SubWerk": {
@@ -2509,6 +2561,14 @@
   "topics": [],
   "stars": 0,
   "license": null
+ },
+ "sd88me/mpc-vst-weasel208": {
+  "repo": "sd88me/mpc-vst-weasel208",
+  "owner": "sd88me",
+  "description": "Weasel-208: circuit-modelled west coast synth voice (after the Buchla 208 Music Easel) as a native Akai MPC plugin",
+  "topics": [],
+  "stars": 3,
+  "license": "AGPL-3.0"
  },
  "GreasyCratez/Weepz": {
   "repo": "GreasyCratez/Weepz",
