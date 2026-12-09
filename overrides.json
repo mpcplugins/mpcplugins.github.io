@@ -3,7 +3,7 @@
         "mpcplugins/mpc-plugins-manager",
         "mpcplugins/community-plugins"
     ],
-    "hide": [],
+    "hide": ["hybrid-phatt", "trifecta-workstation"],
     "yank": [],
     "no_contact": [],
     "aliases": {
