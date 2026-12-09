@@ -113,6 +113,7 @@
   "fullbann": "baseline",
   "gmorb": "baseline",
   "gonziWeb": "2026-11-26",
+  "iridescence-audio": "2026-12-09",
   "jacob-sabella": "baseline",
   "jamiefaye": "2026-11-21",
   "jasonnicklaus1980-coder": "2026-11-26",
@@ -404,6 +405,12 @@
     "plastic-acid"
    ],
    "since": "2026-11-26"
+  },
+  "iridescence-audio": {
+   "plugins": [
+    "loopback"
+   ],
+   "since": "2026-12-09"
   },
   "jacob-sabella": {
    "plugins": [
@@ -749,6 +756,7 @@
   "liminal-amp": "baseline",
   "liminal-hz": "2026-11-27",
   "linear": "2026-12-01",
+  "loopback": "2026-12-09",
   "looper": "baseline",
   "loopsy": "2026-12-06",
   "lucky-dip": "baseline",

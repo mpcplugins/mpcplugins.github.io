@@ -237,6 +237,30 @@
    ]
   },
   {
+   "repo": "open-mpc/modularmpc",
+   "name": "ModularMPC",
+   "version": "0.9.0-beta.3",
+   "why": [
+    "same plugin ID as open-mpc-modularmpc (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/ModularMPC",
+   "name": "ModularMPC",
+   "version": "0.9.0-beta.3",
+   "why": [
+    "same plugin ID as modularmpc (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "modularmpc",
+   "version": "0.9.0",
+   "why": [
+    "same plugin ID as modularmpc (maybe a copy)"
+   ]
+  },
+  {
    "repo": "sunskiefer/MORI",
    "name": "MORI",
    "version": "0.6.4",
@@ -411,6 +435,15 @@
    ]
   },
   {
+   "repo": "iridescence-audio/norms-mpc",
+   "name": "norms",
+   "version": "0.19.4",
+   "why": [
+    "risky functions: loads code, runs programs, web server",
+    "installer does: downloads files"
+   ]
+  },
+  {
    "repo": "Bombest-Audio/op1-fx",
    "name": "OP1 Suite",
    "version": "0.6.0",
@@ -439,6 +472,14 @@
    "repo": "RAS-G/OSC-to-MIDI-for-MPC",
    "name": "osc to midi",
    "version": "2.5.0",
+   "why": [
+    "risky functions: web server"
+   ]
+  },
+  {
+   "repo": "iridescence-audio/norms-mpc",
+   "name": "Pd Patch Host",
+   "version": "0.1.3",
    "why": [
     "risky functions: web server"
    ]

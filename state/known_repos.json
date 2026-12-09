@@ -456,6 +456,14 @@
   "stars": 2,
   "license": "GPL-3.0"
  },
+ "swtdr34mz-afk/DR34MLESS": {
+  "repo": "swtdr34mz-afk/DR34MLESS",
+  "owner": "swtdr34mz-afk",
+  "description": "BLADE IV",
+  "topics": [],
+  "stars": 6,
+  "license": "MPL-2.0"
+ },
  "kuhlenbergtv/Drift-MPC": {
   "repo": "kuhlenbergtv/Drift-MPC",
   "owner": "kuhlenbergtv",
@@ -536,7 +544,7 @@
   "owner": "swtdr34mz-afk",
   "description": "ASMR",
   "topics": [],
-  "stars": 16,
+  "stars": 17,
   "license": "MPL-2.0"
  },
  "Luminous-Works/mpc-vst-Dust-87": {
@@ -656,7 +664,7 @@
   "owner": "sunskiefer",
   "description": "FM1 has a VCV RACK2 emu open source. Now we can run FM1 firmware's inside the force!!",
   "topics": [],
-  "stars": 7,
+  "stars": 8,
   "license": "GPL-3.0"
  },
  "GreasyCratez/FoundAndLost": {
@@ -777,8 +785,16 @@
   "owner": "GreasyCratez",
   "description": "Dual harmonic generator: an even (2nd) and an odd (3rd) harmonic circuit blended under the dry signal, with a circuit-bent page.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
+ },
+ "swtdr34mz-afk/HARTERMIST": {
+  "repo": "swtdr34mz-afk/HARTERMIST",
+  "owner": "swtdr34mz-afk",
+  "description": "ART RTL ZDF",
+  "topics": [],
+  "stars": 5,
+  "license": "MPL-2.0"
  },
  "TwistedGenetics/Twisted-Helix": {
   "repo": "TwistedGenetics/Twisted-Helix",
@@ -948,6 +964,14 @@
   "description": "A ported effect for the MPC os. Destructive audio effect plugin (AU/VST3) for spicing up loops, pads, and drum patterns. 8 scene sequencer driving stutter, ratchet, reverse, filter, bit-crush, stretch, and stereo-field manipulation. Options for ratchet, probability, and per-step parameter locking. Other features including modulation",
   "topics": [],
   "stars": 2,
+  "license": "GPL-3.0"
+ },
+ "iridescence-audio/norms-mpc": {
+  "repo": "iridescence-audio/norms-mpc",
+  "owner": "iridescence-audio",
+  "description": "norns scripts and Organelle-format Pd patches as Akai MPC plugins, plus internal resampling (norms, Pd Patch Host, Loopback)",
+  "topics": [],
+  "stars": 0,
   "license": "GPL-3.0"
  },
  "drj-io/SlowOps.MPC.Looper": {
@@ -1200,14 +1224,6 @@
   "topics": [],
   "stars": 0,
   "license": "GPL-3.0"
- },
- "open-mpc/modularmpc": {
-  "repo": "open-mpc/modularmpc",
-  "owner": "open-mpc",
-  "description": "A community modular synth for Akai MPC standalone: patch cables on the touchscreen, and write your own modules",
-  "topics": [],
-  "stars": 1,
-  "license": "AGPL-3.0"
  },
  "sd88me/mpc-vst-mono101": {
   "repo": "sd88me/mpc-vst-mono101",
@@ -1574,6 +1590,14 @@
   "stars": 0,
   "license": "MPL-2.0"
  },
+ "timomacquis/piMenT-MPC": {
+  "repo": "timomacquis/piMenT-MPC",
+  "owner": "timomacquis",
+  "description": "πMenT, two-oscillator synthesizer for Akai Force / MPC",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "timomacquis/piMorpH-MPC": {
   "repo": "timomacquis/piMorpH-MPC",
   "owner": "timomacquis",
@@ -1594,6 +1618,14 @@
   "repo": "timomacquis/piToniC-MPC",
   "owner": "timomacquis",
   "description": "8-voice drum machine for Akai Force and MPC. Free for noncommercial use.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
+ "timomacquis/piTToresQ-MPC": {
+  "repo": "timomacquis/piTToresQ-MPC",
+  "owner": "timomacquis",
+  "description": "πTToresQ MPC — synthétiseur de percussions et séquenceur pour Akai Force et MPC",
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
@@ -1992,7 +2024,7 @@
   "owner": "Saiasan",
   "description": "SamplePanzer is an instrument plugin for the Akai MPC in standalone mode (MPC OS 3.10.1 or later). It plays sound libraries in the SampleTank 2 format (.sti, .sth, .stw, .stip files), such as the SampleTank 2 libraries, Sonic Synth, Miroslav Philharmonik, OmniSynth 2 and others built in that format.",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "GPL-3.0"
  },
  "shhQuiet/ScatterloomMPC": {
@@ -2002,6 +2034,14 @@
   "topics": [],
   "stars": 1,
   "license": "MIT"
+ },
+ "swtdr34mz-afk/GALA_SH-1T": {
+  "repo": "swtdr34mz-afk/GALA_SH-1T",
+  "owner": "swtdr34mz-afk",
+  "description": "A three-tone virtual analog synth in the spirit of the Roland GAIA SH-01, rebuilt as a modern trance machine: a VST3 for Windows and the Mac, an AU for the Mac and a standalone app. By swtdr34mz.",
+  "topics": [],
+  "stars": 6,
+  "license": "MPL-2.0"
  },
  "drj-io/SlowOps.Scratchivision": {
   "repo": "drj-io/SlowOps.Scratchivision",
@@ -2288,7 +2328,7 @@
   "owner": "eldontyrellcorp",
   "description": "The repository contains the code for my freely available MPC plugin Terrarium, a granular micro-loop effect",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "GPL-3.0"
  },
  "GreasyCratez/TheLostHertz": {
@@ -2617,6 +2657,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "swtdr34mz-afk/YR-1998": {
+  "repo": "swtdr34mz-afk/YR-1998",
+  "owner": "swtdr34mz-afk",
+  "description": "8000 + 888",
+  "topics": [],
+  "stars": 1,
+  "license": "MPL-2.0"
  },
  "TeddyK76/Z-Series-FX-Open": {
   "repo": "TeddyK76/Z-Series-FX-Open",
