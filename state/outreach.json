@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -63,6 +63,7 @@
   "Cmackg": "2026-12-08",
   "Devko": "baseline",
   "DjRcreator": "2026-12-04",
+  "DumaDos": "2026-12-10",
   "Eurikon": "baseline",
   "Forge-Audio": "2026-11-19",
   "GreasyCratez": "2026-11-29",
@@ -165,6 +166,7 @@
   "tonyalonsotech": "baseline",
   "unauthorised-service": "2026-12-03",
   "uncertainblume": "2026-12-08",
+  "veltrea": "2026-12-10",
   "vulnerablecodes": "baseline",
   "xdma": "2026-12-03",
   "ymn27nhnwd-hue": "2026-11-26",
@@ -237,6 +239,12 @@
    ],
    "since": "2026-12-04"
   },
+  "DumaDos": {
+   "plugins": [
+    "noctosynth"
+   ],
+   "since": "2026-12-10"
+  },
   "Forge-Audio": {
    "plugins": [
     "mpc-radio"
@@ -278,7 +286,8 @@
     "dualbank-2",
     "harmonicfet",
     "puddlez",
-    "springz"
+    "springz",
+    "wobblez"
    ],
    "since": "2026-11-29"
   },
@@ -376,7 +385,8 @@
     "corpsewraith",
     "vk",
     "eps16-plus",
-    "red-deth-reverb"
+    "red-deth-reverb",
+    "corpseplicator"
    ],
    "since": "2026-12-03"
   },
@@ -600,7 +610,8 @@
     "voxman",
     "mpc-clip-bridge",
     "recorder",
-    "sidboy"
+    "sidboy",
+    "stampman3000-jpg-phase"
    ],
    "since": "2026-11-21"
   },
@@ -672,6 +683,7 @@
   "cluster": "2026-11-19",
   "console7channel": "2026-11-19",
   "corpsegnawer": "2026-12-03",
+  "corpseplicator": "2026-12-10",
   "corpsewraith": "2026-12-03",
   "costello-reverb": "2026-11-23",
   "crate-digger": "2026-11-24",
@@ -817,6 +829,7 @@
   "netherworld": "2026-12-06",
   "night-terrorz": "2026-12-07",
   "nitro": "2026-11-19",
+  "noctosynth": "2026-12-10",
   "nodalred2x": "baseline",
   "noema": "2026-12-01",
   "notes": "2026-12-06",
@@ -896,6 +909,7 @@
   "spring": "2026-11-19",
   "springz": "2026-12-09",
   "sq8lmpc": "baseline",
+  "stampman3000-jpg-phase": "2026-12-10",
   "steprunner-8": "baseline",
   "strain": "2026-12-06",
   "stream": "baseline",
@@ -942,6 +956,7 @@
   "weasel-208": "2026-12-09",
   "weepz": "2026-12-07",
   "welle": "baseline",
+  "wobblez": "2026-12-10",
   "wreck": "baseline",
   "xenia": "baseline",
   "xxl-pro": "2026-11-19",
