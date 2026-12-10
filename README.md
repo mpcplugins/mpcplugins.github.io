@@ -9,6 +9,11 @@ Browse it at **https://mpcplugins.github.io/**
 - Downloads come straight from each maker's own GitHub.
 - The list is published as `catalog.json` at https://mpcplugins.github.io/catalog.json
 
+## Plugin Crate: the iPhone app (first of its kind)
+
+Browse every MPC plugin and install, update or remove them right from your iPhone.
+Watch it: https://www.youtube.com/watch?v=Entpl6SU1pA
+
 ## Makers: get listed
 
 Nothing to sign up for. Publish a GitHub release with your MPC build zips, named like
