@@ -146,14 +146,6 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
- "swtdr34mz-afk/ARIA": {
-  "repo": "swtdr34mz-afk/ARIA",
-  "owner": "swtdr34mz-afk",
-  "description": "sb need a MUSE VST?",
-  "topics": [],
-  "stars": 6,
-  "license": "MPL-2.0"
- },
  "old-dov/audiofeel-mpc-plugins": {
   "repo": "old-dov/audiofeel-mpc-plugins",
   "owner": "old-dov",
@@ -178,6 +170,18 @@
   "stars": 4,
   "license": "MIT"
  },
+ "GreasyCratez/Backspinz": {
+  "repo": "GreasyCratez/Backspinz",
+  "owner": "GreasyCratez",
+  "description": "Three-voice delay with forward, reverse and octave echoes.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "MIT"
+ },
  "Guizmoh/SUBKRUSHER-MPC": {
   "repo": "Guizmoh/SUBKRUSHER-MPC",
   "owner": "Guizmoh",
@@ -198,12 +202,20 @@
   "stars": 2,
   "license": "MIT"
  },
+ "esazhin/BBrigadier": {
+  "repo": "esazhin/BBrigadier",
+  "owner": "esazhin",
+  "description": "BBrigadier (ExciteBBD) - Exciter / BBD-resonator synthesizer for AKAI MPC, CLAP, and VST3 (Linux & Windows)",
+  "topics": [],
+  "stars": 1,
+  "license": "NOASSERTION"
+ },
  "open-mpc/mpc-vst-plugins": {
   "repo": "open-mpc/mpc-vst-plugins",
   "owner": "open-mpc",
   "description": "VK: Yuri's hybrid. An analogue chain - saw, pulse or sub, a state variable filter and one envelope - running into a digital wrecking stage of fold, crush and downsampling, with a thirty-two step octave grid driving it.",
   "topics": [],
-  "stars": 239,
+  "stars": 240,
   "license": "NOASSERTION"
  },
  "lightlikemusic/binaural-echo": {
@@ -245,6 +257,18 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Bugz": {
+  "repo": "GreasyCratez/Bugz",
+  "owner": "GreasyCratez",
+  "description": "Glitch and mangling effect with six modes, a crusher, a pitch shifter and a step sequencer.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "tkleisas/bytebeat-vst": {
   "repo": "tkleisas/bytebeat-vst",
@@ -324,6 +348,18 @@
   "stars": 4,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/Choruz": {
+  "repo": "GreasyCratez/Choruz",
+  "owner": "GreasyCratez",
+  "description": "A chorus, ensemble and flanger that follows how you play, with a patch bay that steers it.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "sd88me/mpc-vst-clementineXT": {
   "repo": "sd88me/mpc-vst-clementineXT",
   "owner": "sd88me",
@@ -372,6 +408,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Corruptz": {
+  "repo": "GreasyCratez/Corruptz",
+  "owner": "GreasyCratez",
+  "description": "A monophonic harmonizer that tracks your note with a phase-locked oscillator and a subharmonic.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "biloo77-cell/mpc-vst-costello-reverb": {
   "repo": "biloo77-cell/mpc-vst-costello-reverb",
   "owner": "biloo77-cell",
@@ -379,6 +427,14 @@
   "topics": [],
   "stars": 0,
   "license": "LGPL-2.1"
+ },
+ "sunskiefer/CR1": {
+  "repo": "sunskiefer/CR1",
+  "owner": "sunskiefer",
+  "description": "CR1: one-track time-stretch sampler for Akai Force / MPC OS (ARMv7 VST2). All five stretch algorithms in one plugin: Rubber Band R3, Signalsmith Stretch, Bungee, SoundTouch and SBSMS. CHOP by transient, beat or equal parts with one part per key, COMMIT render, tempo sync, filter, 4 LFO/sequencers, 4 ADSRs, 96 factory Setups. GPL-3.0.",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
  },
  "TwistedGenetics/Crafty-Synth": {
   "repo": "TwistedGenetics/Crafty-Synth",
@@ -416,6 +472,14 @@
   "repo": "tonyalonsotech/CTRL-Brick",
   "owner": "tonyalonsotech",
   "description": "Maximum loudness. Zero unwanted distortion. CTRL Brick pushes your sound to the limit while preserving its clarity and character.",
+  "topics": [],
+  "stars": 0,
+  "license": "AGPL-3.0"
+ },
+ "tonyalonsotech/CTRL-EQ": {
+  "repo": "tonyalonsotech/CTRL-EQ",
+  "owner": "tonyalonsotech",
+  "description": "Take control of your sound with a powerful 7-band visual parametric equalizer for MPC. Featuring customizable filter slopes, sidechaining, and intuitive visual controls for precision sound shaping.",
   "topics": [],
   "stars": 0,
   "license": "AGPL-3.0"
@@ -812,6 +876,18 @@
   "stars": 1,
   "license": "MIT"
  },
+ "GreasyCratez/Ghostz": {
+  "repo": "GreasyCratez/Ghostz",
+  "owner": "GreasyCratez",
+  "description": "Flanger that sweeps its delay through zero for jet and whale-call tones.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "padbangers/glass-spheres": {
   "repo": "padbangers/glass-spheres",
   "owner": "padbangers",
@@ -819,6 +895,18 @@
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
+ },
+ "GreasyCratez/Goldz": {
+  "repo": "GreasyCratez/Goldz",
+  "owner": "GreasyCratez",
+  "description": "A transparent gold-pedal overdrive: the clean path fades out as germanium drive comes in.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "lightlikemusic/grainbloom": {
   "repo": "lightlikemusic/grainbloom",
@@ -853,6 +941,18 @@
   "owner": "Devko",
   "description": "A VST2 insert effect for MPC OS's built-in plugin host, a sibling of EffectWerk and MasterWerk on the same groundwork. It pumps, shapes, echoes and bends time: a shortcut to a groove that works, not a showpiece. Four parts, Pump, Shape, Echo and Time, and 16 one-tap Moves.",
   "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Grudgez": {
+  "repo": "GreasyCratez/Grudgez",
+  "owner": "GreasyCratez",
+  "description": "Ring modulator with a sine or square carrier, a low-pass and tempo sync.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 0,
   "license": "MIT"
  },
@@ -908,6 +1008,18 @@
    "vst2"
   ],
   "stars": 3,
+  "license": "MIT"
+ },
+ "GreasyCratez/Hybridz": {
+  "repo": "GreasyCratez/Hybridz",
+  "owner": "GreasyCratez",
+  "description": "A polyphonic tracking synth effect: play into it and it plays your notes back on its own voices.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
   "license": "MIT"
  },
  "GreasyCratez/HyperNova": {
@@ -1026,6 +1138,18 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/Knockz": {
+  "repo": "GreasyCratez/Knockz",
+  "owner": "GreasyCratez",
+  "description": "Level-independent transient shaper that punches up or softens the attack and sustain of drums.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "swtdr34mz-afk/Konsequent-37": {
   "repo": "swtdr34mz-afk/Konsequent-37",
   "owner": "swtdr34mz-afk",
@@ -1048,6 +1172,18 @@
   "description": "A layered polysynth in the spirit of 80s linear synthesis. Each note stacks a short attack (breath, mallet, pluck, bell and more, or your own WAVs) on a filtered analog-style body and a shimmering digital loop, then Lo-Fi grit, chorus and six reverb types. 64 presets in 8 banks and a dot-matrix disp",
   "topics": [],
   "stars": 1,
+  "license": "MIT"
+ },
+ "GreasyCratez/Linez": {
+  "repo": "GreasyCratez/Linez",
+  "owner": "GreasyCratez",
+  "description": "Telephone line effect and feedback synth: line filters, phase jitter, frequency shift, distortion, noise, pulses and bends.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
   "license": "MIT"
  },
  "sunskiefer/Loop-SaboteurXXL": {
@@ -1084,6 +1220,18 @@
    "vst2"
   ],
   "stars": 2,
+  "license": "MIT"
+ },
+ "GreasyCratez/LostHabits": {
+  "repo": "GreasyCratez/LostHabits",
+  "owner": "GreasyCratez",
+  "description": "Echo that forgets as it plays, with wandering playback heads and a dark twisted side.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
   "license": "MIT"
  },
  "sd88me/mpc-vst-luckydip": {
@@ -1369,6 +1517,14 @@
   "stars": 1,
   "license": "NOASSERTION"
  },
+ "dnkkit/MPC-CHORD-TRACK": {
+  "repo": "dnkkit/MPC-CHORD-TRACK",
+  "owner": "dnkkit",
+  "description": "A chord track for standalone Akai MPC. Build a progression, choose voicings and bass notes, and drive instruments and arpeggiators over MIDI.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "jbrisbin/mpc-guitar": {
   "repo": "jbrisbin/mpc-guitar",
   "owner": "jbrisbin",
@@ -1565,6 +1721,18 @@
   "stars": 2,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/Numbat": {
+  "repo": "GreasyCratez/Numbat",
+  "owner": "GreasyCratez",
+  "description": "Analog-style phaser with 2, 4 or 6 stages, tap tempo and a circuit-bent page.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "3dthc/OB-XD-MPC": {
   "repo": "3dthc/OB-XD-MPC",
   "owner": "3dthc",
@@ -1592,6 +1760,14 @@
   ],
   "stars": 0,
   "license": "MIT"
+ },
+ "kuhlenbergtv/Ominous-MPC": {
+  "repo": "kuhlenbergtv/Ominous-MPC",
+  "owner": "kuhlenbergtv",
+  "description": "Ominous by AC3 Technologies — original Omnisphere-class 4-layer synthesis instrument for MPC standalone (Rust engine, universal Gen2+Gen1)",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "B0ss-M/MrHighMan": {
   "repo": "B0ss-M/MrHighMan",
@@ -1659,6 +1835,18 @@
   "owner": "chighja",
   "description": "An 8-voice analog-style polysynth for the Akai MPC in the tradition of the Oberheim OB-Xa. Original design: it is not an emulation or sample copy of any hardware. Black panel, blue pinstripes and walnut cheeks echo the original's look.",
   "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Overtimez": {
+  "repo": "GreasyCratez/Overtimez",
+  "owner": "GreasyCratez",
+  "description": "Echo with four delay modes, a loop mode and cluster taps.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 0,
   "license": "MIT"
  },
@@ -1958,6 +2146,18 @@
   "stars": 2,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/QuadDreamz": {
+  "repo": "GreasyCratez/QuadDreamz",
+  "owner": "GreasyCratez",
+  "description": "Rack multi-effect: EQ, modulation, delay and reverb running at once in seven configurations, with 90 factory programs, ring mod, resonators and a BENT page.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/QuadBank": {
   "repo": "GreasyCratez/QuadBank",
   "owner": "GreasyCratez",
@@ -2171,6 +2371,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Scrubz": {
+  "repo": "GreasyCratez/Scrubz",
+  "owner": "GreasyCratez",
+  "description": "A creative compressor, from gentle glue to sputtering sag, with swells and a dynamic EQ.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "lightlikemusic/sculpt": {
   "repo": "lightlikemusic/sculpt",
   "owner": "lightlikemusic",
@@ -2334,6 +2546,18 @@
   "stars": 2,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/Squashz": {
+  "repo": "GreasyCratez/Squashz",
+  "owner": "GreasyCratez",
+  "description": "A squash compressor with an opto mode, parallel blend and a sidechain high-pass.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Squealz": {
   "repo": "GreasyCratez/Squealz",
   "owner": "GreasyCratez",
@@ -2496,7 +2720,7 @@
   "owner": "eldontyrellcorp",
   "description": "The repository contains the code for my freely available MPC plugin Terrarium, a granular micro-loop effect",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "GPL-3.0"
  },
  "GreasyCratez/TheLostHertz": {
@@ -2578,6 +2802,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Tralalaz": {
+  "repo": "GreasyCratez/Tralalaz",
+  "owner": "GreasyCratez",
+  "description": "An arpeggiator made of pitch shifts that steps what you play through a scale in time.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "swtdr34mz-afk/TREEGONE": {
   "repo": "swtdr34mz-afk/TREEGONE",
   "owner": "swtdr34mz-afk",
@@ -2585,6 +2821,18 @@
   "topics": [],
   "stars": 3,
   "license": "MPL-2.0"
+ },
+ "GreasyCratez/Triadz": {
+  "repo": "GreasyCratez/Triadz",
+  "owner": "GreasyCratez",
+  "description": "Three-voice rhythmic pitch shifter with a tapped-tempo delay per voice.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "DjRcreator/TribeA": {
   "repo": "DjRcreator/TribeA",
@@ -2751,6 +2999,18 @@
   "owner": "Luminous-Works",
   "description": "Vulcan Rotary: a six-barrel rotary gate and stutter effect for Akai MPC (Lumina Aerospace)",
   "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Vulturez": {
+  "repo": "GreasyCratez/Vulturez",
+  "owner": "GreasyCratez",
+  "description": "EQ, preamp and filter with ramping knobs, dip switches and circuit-bent extras.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 0,
   "license": "MIT"
  },

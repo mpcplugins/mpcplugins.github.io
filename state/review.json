@@ -55,6 +55,22 @@
    ]
   },
   {
+   "repo": "swtdr34mz-afk/ARIA",
+   "name": "CRUISE",
+   "version": "2.1.0",
+   "why": [
+    "same plugin ID as swtdr34mz-afk-cruise (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "swtdr34mz-afk/CRUISE",
+   "name": "CRUISE",
+   "version": "2.1.1",
+   "why": [
+    "same plugin ID as cruise (maybe a copy)"
+   ]
+  },
+  {
    "repo": "tonyalonsotech/CTRL-Manager",
    "name": "CTRL Manager",
    "version": "1.6.0",
@@ -132,6 +148,16 @@
    "version": "0.2.1",
    "why": [
     "failed the file check: no MPC plugin library (ARM .so) found inside",
+    "download pulled by the safety check"
+   ]
+  },
+  {
+   "repo": "kuhlenbergtv/Glass-Ceiling-MPC",
+   "name": "Glass Ceiling",
+   "version": "1.0.1",
+   "why": [
+    "failed the file check: needs a newer system library (glibc 2.39) than MPC OS has",
+    "risky functions: internet, runs programs, stops programs, system changes, web server",
     "download pulled by the safety check"
    ]
   },
@@ -515,7 +541,7 @@
   {
    "repo": "swtdr34mz-afk/PEEK",
    "name": "PIPAPO",
-   "version": "1.7.0",
+   "version": "1.8.1",
    "why": [
     "same plugin ID as swtdr34mz-afk-pipapo (maybe a copy)"
    ]
@@ -523,7 +549,7 @@
   {
    "repo": "swtdr34mz-afk/PIPAPO",
    "name": "PIPAPO",
-   "version": "1.7.0",
+   "version": "1.8.1",
    "why": [
     "same plugin ID as pipapo (maybe a copy)"
    ]
@@ -808,6 +834,16 @@
    "version": "2.0.0",
    "why": [
     "risky functions: internet, runs programs, stops programs, system changes, web server",
+    "download pulled by the safety check"
+   ]
+  },
+  {
+   "repo": "sunskiefer/WEBSHRUB",
+   "name": "WEBSHRUB",
+   "version": "0.1.8",
+   "why": [
+    "failed the file check: needs a newer system library (glibc 2.38) than MPC OS has",
+    "risky functions: internet, loads code, runs programs, stops programs, system changes, web server",
     "download pulled by the safety check"
    ]
   },
