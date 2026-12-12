@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -93,7 +93,9 @@
   "alittlesound": "2026-12-08",
   "anthonytheinventor": "baseline",
   "asearan": "baseline",
+  "ayhamthemayhem": "2026-12-12",
   "baktagurk": "2026-11-29",
+  "bartvw": "2026-12-12",
   "billbiggah-sudo": "2026-11-29",
   "biloo77-cell": "2026-11-23",
   "biomassa": "2026-11-29",
@@ -179,6 +181,12 @@
     "geonkick-mpc"
    ],
    "since": "2026-11-23"
+  },
+  "3dthc": {
+   "plugins": [
+    "spreadx"
+   ],
+   "since": "2026-12-12"
   },
   "Adison-Negron": {
    "plugins": [
@@ -393,6 +401,12 @@
     "rev-246"
    ],
    "since": "2026-11-23"
+  },
+  "dnkkit": {
+   "plugins": [
+    "mpc-chord-track"
+   ],
+   "since": "2026-12-12"
   },
   "eldontyrellcorp": {
    "plugins": [
@@ -663,7 +677,9 @@
     "strobe",
     "fm1exxl",
     "notes",
-    "zynth2"
+    "zynth2",
+    "distruction",
+    "homicide"
    ],
    "since": "2026-11-19"
   },
@@ -738,6 +754,7 @@
   "dexed-dx7": "baseline",
   "digital": "2026-11-19",
   "diskking-670-compressor": "2026-11-23",
+  "distruction": "2026-12-12",
   "djfx-looper-native": "baseline",
   "dkx-160-compressor": "2026-11-24",
   "dna": "2026-11-19",
@@ -786,6 +803,7 @@
   "halo": "2026-12-08",
   "harmonicfet": "2026-12-09",
   "hidden-messagez": "2026-12-07",
+  "homicide": "2026-12-12",
   "hybrid-phatt": "2026-11-21",
   "hybridz": "2026-12-11",
   "infinity2": "2026-11-19",
@@ -847,6 +865,7 @@
   "moonwalkz": "2026-12-11",
   "mori": "baseline",
   "morpho-pe": "baseline",
+  "mpc-chord-track": "2026-12-12",
   "mpc-clip-bridge": "2026-11-29",
   "mpc-file-browser": "baseline",
   "mpc-gateway": "baseline",
@@ -959,6 +978,7 @@
   "sixteen04": "2026-12-09",
   "skullcrushz": "2026-12-07",
   "slicez": "2026-12-11",
+  "spreadx": "2026-12-12",
   "spring": "2026-11-19",
   "springz": "2026-12-09",
   "sq8lmpc": "baseline",

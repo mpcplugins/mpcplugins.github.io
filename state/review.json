@@ -57,7 +57,7 @@
   {
    "repo": "swtdr34mz-afk/ARIA",
    "name": "CRUISE",
-   "version": "2.1.0",
+   "version": "2.1.5",
    "why": [
     "same plugin ID as swtdr34mz-afk-cruise (maybe a copy)"
    ]
@@ -65,7 +65,7 @@
   {
    "repo": "swtdr34mz-afk/CRUISE",
    "name": "CRUISE",
-   "version": "2.1.1",
+   "version": "2.1.5",
    "why": [
     "same plugin ID as cruise (maybe a copy)"
    ]
@@ -121,7 +121,7 @@
   {
    "repo": "swtdr34mz-afk/F1VE",
    "name": "F1VE",
-   "version": "1.8.0",
+   "version": "1.10.6",
    "why": [
     "same plugin ID as swtdr34mz-afk-f1ve (maybe a copy)"
    ]
@@ -129,7 +129,7 @@
   {
    "repo": "swtdr34mz-afk/FAKE5",
    "name": "F1VE",
-   "version": "1.8.0",
+   "version": "1.10.6",
    "why": [
     "same plugin ID as f1ve (maybe a copy)"
    ]
@@ -272,6 +272,14 @@
    "version": "1.1.0",
    "why": [
     "risky functions: internet"
+   ]
+  },
+  {
+   "repo": "3dthc/MPC-MIDI-Converter",
+   "name": "MIDIMouse",
+   "version": "1.0.1",
+   "why": [
+    "installer does: remounts system read-write"
    ]
   },
   {
@@ -866,7 +874,7 @@
   {
    "repo": "kuhlenbergtv/Xen-Plus-MPC",
    "name": "xen plus",
-   "version": "1.3.5",
+   "version": "1.3.7",
    "why": [
     "same plugin ID as xen-plus (maybe a copy)"
    ]
@@ -874,7 +882,7 @@
   {
    "repo": "kuhlenbergtv/Zen-Plus",
    "name": "xen plus",
-   "version": "1.3.5",
+   "version": "1.3.7",
    "why": [
     "same plugin ID as xen-plus (maybe a copy)"
    ]
