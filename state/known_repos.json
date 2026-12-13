@@ -146,6 +146,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "ymn27nhnwd-hue/argevox-speech-synth": {
+  "repo": "ymn27nhnwd-hue/argevox-speech-synth",
+  "owner": "ymn27nhnwd-hue",
+  "description": "Argerax speech-pad instrument for MPC: original interface and integration source. S.A.M. engine redistribution under review.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "old-dov/audiofeel-mpc-plugins": {
   "repo": "old-dov/audiofeel-mpc-plugins",
   "owner": "old-dov",
@@ -208,7 +216,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "Guizmoh/SUBKRUSHER-MPC": {
@@ -228,7 +236,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 2,
+  "stars": 3,
   "license": "MIT"
  },
  "esazhin/BBrigadier": {
@@ -237,14 +245,6 @@
   "description": "BBrigadier (ExciteBBD) - Exciter / BBD-resonator synthesizer for AKAI MPC, CLAP, and VST3 (Linux & Windows)",
   "topics": [],
   "stars": 1,
-  "license": "NOASSERTION"
- },
- "open-mpc/mpc-vst-plugins": {
-  "repo": "open-mpc/mpc-vst-plugins",
-  "owner": "open-mpc",
-  "description": "VK: Yuri's hybrid. An analogue chain - saw, pulse or sub, a state variable filter and one envelope - running into a digital wrecking stage of fold, crush and downsampling, with a thirty-two step octave grid driving it.",
-  "topics": [],
-  "stars": 242,
   "license": "NOASSERTION"
  },
  "lightlikemusic/binaural-echo": {
@@ -264,7 +264,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/Bitbratz": {
@@ -276,7 +276,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sd88me/mpc-vst-boris": {
@@ -296,7 +296,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "tkleisas/bytebeat-vst": {
@@ -350,7 +350,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "dollaman04-lgtm/Chop-Key": {
@@ -386,7 +386,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sd88me/mpc-vst-clementineXT": {
@@ -446,7 +446,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "biloo77-cell/mpc-vst-costello-reverb": {
@@ -538,7 +538,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sd88me/mpc-vst-dx7": {
@@ -598,7 +598,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "jamiefaye/mpc-deluge": {
@@ -619,6 +619,14 @@
  },
  "kuhlenbergtv/Drift-MPC": {
   "repo": "kuhlenbergtv/Drift-MPC",
+  "owner": "kuhlenbergtv",
+  "description": "DRIFT — AC3 Technologies pad instrument for MPC (256 presets, 8 categories, AC3 rendered pool)",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
+ "kuhlenbergtv/Pad-Magic-MPC": {
+  "repo": "kuhlenbergtv/Pad-Magic-MPC",
   "owner": "kuhlenbergtv",
   "description": "DRIFT — AC3 Technologies pad instrument for MPC (256 presets, 8 categories, AC3 rendered pool)",
   "topics": [],
@@ -697,7 +705,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "swtdr34mz-afk/HYDRATE": {
@@ -777,7 +785,7 @@
   "owner": "drj-io",
   "description": "An 8-band EQ for the Akai MPC standalone (MPC OS 3.10.1+, insert effect) that you edit two ways, over a live spectrum of the track:",
   "topics": [],
-  "stars": 2,
+  "stars": 1,
   "license": "MIT"
  },
  "lichthaus/mpc-vst-esque80": {
@@ -853,8 +861,16 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
+ },
+ "eldontyrellcorp/mpc-plugin-foursome": {
+  "repo": "eldontyrellcorp/mpc-plugin-foursome",
+  "owner": "eldontyrellcorp",
+  "description": "Four independent analogue-style synth channels for the Akai MPC (standalone, VST2-ABI plugin for the MPC Plugin SDK): each channel is a complete voice (oscillator, 24 dB ladder low-pass filter, VCA, ADSR, LFO) that can be played alone, stacked, round-robin, or as a four-voice polyphonic synth. It is an original implementation shaped after the publi",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
  },
  "unauthorised-service/freedrum": {
   "repo": "unauthorised-service/freedrum",
@@ -918,7 +934,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "GreasyCratez/Ghostz": {
@@ -930,7 +946,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "padbangers/glass-spheres": {
@@ -950,7 +966,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "lightlikemusic/grainbloom": {
@@ -978,7 +994,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "Devko/GrooveWerk": {
@@ -998,7 +1014,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/HarmonicFet": {
@@ -1006,7 +1022,7 @@
   "owner": "GreasyCratez",
   "description": "Dual harmonic generator: an even (2nd) and an odd (3rd) harmonic circuit blended under the dry signal, with a circuit-bent page.",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "swtdr34mz-afk/HARTERMIST": {
@@ -1038,7 +1054,7 @@
   "owner": "GreasyCratez",
   "description": "Chaotic reverser: plays the last chunk of your audio backwards, over and over, with random chunk lengths, pitch jumps, skips and forward chunks.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sunskiefer/HOMICIDE": {
@@ -1072,7 +1088,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/HyperNova": {
@@ -1084,7 +1100,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 2,
+  "stars": 3,
   "license": "MIT"
  },
  "sunskiefer/InterzoneXXL": {
@@ -1200,7 +1216,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "swtdr34mz-afk/Konsequent-37": {
@@ -1236,7 +1252,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sunskiefer/Loop-SaboteurXXL": {
@@ -1272,7 +1288,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 2,
+  "stars": 3,
   "license": "MIT"
  },
  "GreasyCratez/LostHabits": {
@@ -1284,7 +1300,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sd88me/mpc-vst-luckydip": {
@@ -1404,7 +1420,7 @@
   "owner": "sd88me",
   "description": "Monophonic Moog Labyrinth-style thru-zero oscillator / wavefolder / state-variable filter voice, with two LFOs and a page randomiser.",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "NOASSERTION"
  },
  "lichthaus/mpc-vst-md-glitch": {
@@ -1532,7 +1548,7 @@
   "owner": "GreasyCratez",
   "description": "MoodRing: wet channel and micro-looper insert effect for standalone Akai MPCs",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "GreasyCratez/Moonwalkz": {
@@ -1544,7 +1560,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sd88me/mpc-vst-morpho-PE": {
@@ -1631,7 +1647,7 @@
   "owner": "sunskiefer",
   "description": "MS20XXL — Korg MS-20-style semi-modular mono synth for Akai Force / MPC OS (VST2) by L’Cronx. Two VCOs, MS-20 HPF/LPF, ESP, touch patch bay drawn on the block diagram, and an SQ-10-style analog step sequencer.",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "GPL-3.0"
  },
  "sd88me/mpc-vst-ms2kr": {
@@ -1667,7 +1683,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/MurmurFX": {
@@ -1679,8 +1695,16 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
+ },
+ "biomassa/nabraMPC": {
+  "repo": "biomassa/nabraMPC",
+  "owner": "biomassa",
+  "description": "nabra (femifleming) as an MPC One G2 plugin (AGPL-3.0)",
+  "topics": [],
+  "stars": 0,
+  "license": "AGPL-3.0"
  },
  "karmadealer/Nebula_drone-machine_MPC": {
   "repo": "karmadealer/Nebula_drone-machine_MPC",
@@ -1707,7 +1731,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "GreasyCratez/NightTerrorz": {
@@ -1715,7 +1739,7 @@
   "owner": "GreasyCratez",
   "description": "Constellation delay: one stereo delay line with up to four taps in even, dotted or golden-ratio patterns that drift slowly like stars, a dark loop filter, allpass smear on the repeats and tempo sync.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "DumaDos/NoctoSynth": {
@@ -1783,7 +1807,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "3dthc/OB-XD-MPC": {
@@ -1811,7 +1835,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "kuhlenbergtv/Ominous-MPC": {
@@ -1827,7 +1851,7 @@
   "owner": "B0ss-M",
   "description": "multi-format player for the mpc",
   "topics": [],
-  "stars": 12,
+  "stars": 11,
   "license": "NOASSERTION"
  },
  "krimple/mpc-vst-ondes": {
@@ -1856,7 +1880,7 @@
    "virus",
    "vst2"
   ],
-  "stars": 4,
+  "stars": 5,
   "license": "GPL-3.0"
  },
  "dnkkit/OsTirusMPC": {
@@ -1900,7 +1924,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "3dthc/OxZygen": {
@@ -1951,6 +1975,14 @@
   "stars": 1,
   "license": "MPL-2.0"
  },
+ "timomacquis/piClideaN-MPC": {
+  "repo": "timomacquis/piClideaN-MPC",
+  "owner": "timomacquis",
+  "description": "A 16-track Euclidean and step sequencer for Akai Force and MPC, featuring Patternarium pattern import and advanced modulation.",
+  "topics": [],
+  "stars": 1,
+  "license": "MIT"
+ },
  "timomacquis/piMenT-MPC": {
   "repo": "timomacquis/piMenT-MPC",
   "owner": "timomacquis",
@@ -1964,7 +1996,7 @@
   "owner": "timomacquis",
   "description": "Polyphonic XY wavetable synthesizer for Akai Force Gen1, with paths, orbit, dual LFOs and a CC0 Adventure Kid factory bank.",
   "topics": [],
-  "stars": 1,
+  "stars": 0,
   "license": "GPL-3.0"
  },
  "justinknight93/pitchsnap": {
@@ -2060,7 +2092,7 @@
   "owner": "PotentialBreakfast",
   "description": "PotentialBreaks - drum-break slicer plugin for Akai MPC standalone (MPC One, Live, X)",
   "topics": [],
-  "stars": 4,
+  "stars": 5,
   "license": "MIT"
  },
  "PotentialBreakfast/potential-plugins": {
@@ -2188,7 +2220,7 @@
   "owner": "GreasyCratez",
   "description": "Random-modulation vibrato and chorus with a low-pass gate that opens with your playing.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "MagicStino/pulytek": {
@@ -2208,7 +2240,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/QuadBank": {
@@ -2220,7 +2252,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "eldontyrellcorp/mpc-plugin-rack95": {
@@ -2240,7 +2272,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "stampman3000-jpg/mpc-recorder": {
@@ -2264,7 +2296,7 @@
   "owner": "swtdr34mz-afk",
   "description": "REV 8 & 16",
   "topics": [],
-  "stars": 7,
+  "stars": 8,
   "license": "MPL-2.0"
  },
  "GreasyCratez/Relapse": {
@@ -2276,7 +2308,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "sunskiefer/reMixXXL": {
@@ -2328,7 +2360,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "lichthaus/mpc-vst-revvy85": {
@@ -2352,7 +2384,7 @@
   "owner": "GreasyCratez",
   "description": "Time-hole effect: a 2 second capture read back by eight grains.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sunskiefer/RMXXXL": {
@@ -2381,7 +2413,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "jsmith13/mpc-salamander-kit": {
@@ -2433,7 +2465,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "lightlikemusic/sculpt": {
@@ -2486,7 +2518,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "3dthc/Shapey-MPC": {
@@ -2548,7 +2580,7 @@
   "owner": "GreasyCratez",
   "description": "Three-flavour distortion: Club soft clip, Blade hard clip or Hammer wavefolder, 2x oversampled.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/Slicez": {
@@ -2560,7 +2592,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "3dthc/Sonix": {
@@ -2624,7 +2656,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/Squealz": {
@@ -2636,7 +2668,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "billbiggah-sudo/ssl4000-mixing-board": {
@@ -2683,7 +2715,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "stampman3000-jpg/mpc-stream": {
@@ -2723,7 +2755,7 @@
   "owner": "GreasyCratez",
   "description": "Glitch and freeze sampler: it repeats or sustains what you play, with octaves, texture, errors and a circuit-bent page.",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "MIT"
  },
  "Devko/SubWerk": {
@@ -2781,6 +2813,14 @@
    "mpc-plugin",
    "vst2"
   ],
+  "stars": 1,
+  "license": "MIT"
+ },
+ "bartvw/tape90": {
+  "repo": "bartvw/tape90",
+  "owner": "bartvw",
+  "description": "A cassette effect for the Akai MPC Sample and the other standalone MPCs: tone shaping, tape saturation, and the dull, wandering top end of a worn tape.",
+  "topics": [],
   "stars": 0,
   "license": "MIT"
  },
@@ -2789,7 +2829,7 @@
   "owner": "GreasyCratez",
   "description": "Tape machine with something living in it: six faces of dysfunction (Warble, Flutter, Dropout, Chewed, Drag, Possessed), Abuse, Speed, Age, Saturate and a Collar that holds the faces back.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "eldontyrellcorp/mpc-plugin-terrarium": {
@@ -2809,7 +2849,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 2,
+  "stars": 3,
   "license": "MIT"
  },
  "sunskiefer/Tone3000MPC": {
@@ -2868,7 +2908,7 @@
   "owner": "GreasyCratez",
   "description": "Pitch shifter set on fire: a delay-line shifter with Shift, Nightmare (clean, swarm, glitch, sub rumble), Smolder feedback, Stink lo-fi and Mix.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/TouchEQ-8": {
@@ -2876,7 +2916,7 @@
   "owner": "GreasyCratez",
   "description": "TouchEQ 8: 8-band touch EQ for standalone Akai MPCs",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/Tralalaz": {
@@ -2888,7 +2928,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "swtdr34mz-afk/TREEGONE": {
@@ -2908,7 +2948,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "DjRcreator/TribeA": {
@@ -2976,7 +3016,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "TwistedGenetics/Twisted-Block": {
@@ -3027,6 +3067,22 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "anthonytheinventor/vhs-vibes": {
+  "repo": "anthonytheinventor/vhs-vibes",
+  "owner": "anthonytheinventor",
+  "description": "VHS Vibes: a VHS tape degradation effect plugin for Akai MPC standalone hardware (MPC Plugin SDK)",
+  "topics": [],
+  "stars": 2,
+  "license": "MIT"
+ },
+ "bartvw/vinyl33": {
+  "repo": "bartvw/vinyl33",
+  "owner": "bartvw",
+  "description": "A worn-record effect for the Akai MPC Sample and the other standalone MPCs: an upward compressor, hiss and crackle, and wow and flutter at about 33 1/3 rpm",
+  "topics": [],
+  "stars": 2,
+  "license": "MIT"
+ },
  "GreasyCratez/Vinylz": {
   "repo": "GreasyCratez/Vinylz",
   "owner": "GreasyCratez",
@@ -3036,7 +3092,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "ericscorpse/corpsesoniq-vk": {
@@ -3088,7 +3144,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "CLVRK3/warpline-mpc": {
@@ -3108,7 +3164,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "asearan/Wavelight": {
@@ -3132,7 +3188,7 @@
   "owner": "GreasyCratez",
   "description": "Multi-voice chorus that cries: 2, 4 or 6 voices with Rate, Depth, Sorrow (the voices sag flat), Wobble, Spread, Tone and Mix.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/Wobblez": {
@@ -3140,7 +3196,7 @@
   "owner": "GreasyCratez",
   "description": "Harmonic tremolo with auto-pan and a tempo-synced stepped gate.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "CRTTek/wolfpak": {

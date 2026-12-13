@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -417,7 +417,8 @@
     "noema",
     "envoy",
     "isotope",
-    "multitones"
+    "multitones",
+    "foursome"
    ],
    "since": "2026-11-29"
   },
@@ -692,7 +693,8 @@
   },
   "ymn27nhnwd-hue": {
    "plugins": [
-    "argevox-geraet"
+    "argevox-geraet",
+    "argevox-speech-synth"
    ],
    "since": "2026-11-26"
   },
@@ -714,6 +716,7 @@
   "amgr": "2026-11-24",
   "anvil": "2026-12-01",
   "argevox-geraet": "2026-11-26",
+  "argevox-speech-synth": "2026-12-13",
   "ashy-to-classy": "2026-11-22",
   "backspinz": "2026-12-11",
   "bathhouse": "2026-12-06",
@@ -784,6 +787,7 @@
   "fm1exxl": "2026-12-06",
   "force-link-audio": "baseline",
   "found-lost": "2026-12-06",
+  "foursome": "2026-12-13",
   "galactic": "2026-11-19",
   "galactic2": "2026-11-19",
   "galactic3": "2026-11-19",
