@@ -295,6 +295,14 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "quirkey/mpc-plugins": {
+  "repo": "quirkey/mpc-plugins",
+  "owner": "quirkey",
+  "description": "A vintage-sampler 6-pole low-pass filter with bit and sample-rate reduction.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "GreasyCratez/Bugz": {
   "repo": "GreasyCratez/Bugz",
   "owner": "GreasyCratez",
@@ -321,6 +329,14 @@
   ],
   "stars": 2,
   "license": "GPL-3.0"
+ },
+ "Shrekage2024/cadenza-force": {
+  "repo": "Shrekage2024/cadenza-force",
+  "owner": "Shrekage2024",
+  "description": "Cadenza: a chord-driven generative MIDI sequencer, a native VST2 plugin for the Akai Force",
+  "topics": [],
+  "stars": 2,
+  "license": "NOASSERTION"
  },
  "anthonytheinventor/chimera-mpc": {
   "repo": "anthonytheinventor/chimera-mpc",
@@ -396,6 +412,22 @@
   ],
   "stars": 1,
   "license": "MIT"
+ },
+ "guerrillamilliano/ChronoStretch": {
+  "repo": "guerrillamilliano/ChronoStretch",
+  "owner": "guerrillamilliano",
+  "description": "A cue sampler for the Akai MPC: browse your drives, chop a sample across 64 pads, play the chops in time and in key, with per-pad FX and drum separation",
+  "topics": [],
+  "stars": 2,
+  "license": "NOASSERTION"
+ },
+ "guerrillamilliano/CinematicNoir": {
+  "repo": "guerrillamilliano/CinematicNoir",
+  "owner": "guerrillamilliano",
+  "description": "A dark, gritty boom-bap and crime-rap rompler for the Akai MPC: 33 software-modelled sounds, 204 presets, tape, vinyl and mood FX",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "sd88me/mpc-vst-clementineXT": {
   "repo": "sd88me/mpc-vst-clementineXT",
@@ -673,6 +705,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "guerrillamilliano/Drizzle": {
+  "repo": "guerrillamilliano/Drizzle",
+  "owner": "guerrillamilliano",
+  "description": "A one-knob vocal chain effect for the Akai MPC (MPC OS 3.x): EQ, grit, chorus, echo, reverb and air, with 24 presets",
+  "topics": [],
+  "stars": 1,
+  "license": "NOASSERTION"
+ },
  "sunskiefer/DrLogueXXL": {
   "repo": "sunskiefer/DrLogueXXL",
   "owner": "sunskiefer",
@@ -940,6 +980,14 @@
   ],
   "stars": 21,
   "license": "GPL-3.0"
+ },
+ "djru5h/FXpander": {
+  "repo": "djru5h/FXpander",
+  "owner": "djru5h",
+  "description": "An 8-slot effect chain for the Akai MPC: one insert effect that hosts up to eight of your MPC's VST effects",
+  "topics": [],
+  "stars": 1,
+  "license": "MIT"
  },
  "sunskiefer/GAIAXXL": {
   "repo": "sunskiefer/GAIAXXL",
@@ -1454,6 +1502,23 @@
   "topics": [],
   "stars": 3,
   "license": "NOASSERTION"
+ },
+ "mazztock/MAZZFLATOR": {
+  "repo": "mazztock/MAZZFLATOR",
+  "owner": "mazztock",
+  "description": "MAZZFLATOR – Inflator-style plugin for Akai MPC (GPL v3)",
+  "topics": [
+   "akai-mpc",
+   "audio-plugin",
+   "gpl-3",
+   "inflator",
+   "mastering",
+   "mpc",
+   "saturation",
+   "vst"
+  ],
+  "stars": 2,
+  "license": "GPL-3.0"
  },
  "lichthaus/mpc-vst-md-glitch": {
   "repo": "lichthaus/mpc-vst-md-glitch",
@@ -2854,6 +2919,14 @@
   "stars": 3,
   "license": "MIT"
  },
+ "WizKalifaQ/SubBloom-MPC": {
+  "repo": "WizKalifaQ/SubBloom-MPC",
+  "owner": "WizKalifaQ",
+  "description": "Octave Subharmonic Generator VST2 plugin for standalone Akai MPC hardware",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "Devko/SubWerk": {
   "repo": "Devko/SubWerk",
   "owner": "Devko",
@@ -2882,6 +2955,14 @@
    "vst2"
   ],
   "stars": 1,
+  "license": "MIT"
+ },
+ "guerrillamilliano/SurgiQ": {
+  "repo": "guerrillamilliano/SurgiQ",
+  "owner": "guerrillamilliano",
+  "description": "Visual 9-band parametric EQ with reverb, delay, chorus and shimmer sends, for the Akai MPC Live II (MPC OS 3.x)",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "DUCKTILAR-MPC/syncutor-sy-16": {
@@ -2943,6 +3024,14 @@
   "topics": [],
   "stars": 3,
   "license": "GPL-3.0"
+ },
+ "theremoteviewer/mpc-303": {
+  "repo": "theremoteviewer/mpc-303",
+  "owner": "theremoteviewer",
+  "description": "my 303",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "GreasyCratez/TheLostHertz": {
   "repo": "GreasyCratez/TheLostHertz",
@@ -3162,34 +3251,6 @@
   "topics": [],
   "stars": 3,
   "license": "GPL-3.0"
- },
- "vadzaa-jpg/vd-mid-tube-eq-mpc": {
-  "repo": "vadzaa-jpg/vd-mid-tube-eq-mpc",
-  "owner": "vadzaa-jpg",
-  "description": "Free passive tube midrange EQ plugin for Akai MPC (circuit model, early build)",
-  "topics": [
-   "akai-mpc",
-   "equalizer",
-   "mpc-plugin",
-   "tube-eq",
-   "vst2"
-  ],
-  "stars": 0,
-  "license": null
- },
- "vadzaa-jpg/vd-tube-eq-mpc": {
-  "repo": "vadzaa-jpg/vd-tube-eq-mpc",
-  "owner": "vadzaa-jpg",
-  "description": "Free passive tube program EQ plugin for Akai MPC (circuit model, early build)",
-  "topics": [
-   "akai-mpc",
-   "equalizer",
-   "mpc-plugin",
-   "tube-eq",
-   "vst2"
-  ],
-  "stars": 0,
-  "license": null
  },
  "ShoveD01/Wulz": {
   "repo": "ShoveD01/Wulz",

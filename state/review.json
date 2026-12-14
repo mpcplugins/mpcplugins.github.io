@@ -334,9 +334,17 @@
   {
    "repo": "bigdoodah/mpc-dj",
    "name": "MPC DJ",
-   "version": "1.3.0",
+   "version": "1.3.4",
    "why": [
     "risky functions: loads code, runs programs, stops programs"
+   ]
+  },
+  {
+   "repo": "mitchoster/mpc-vst-djfx2",
+   "name": "MPC DJ FX 2",
+   "version": "3.2.0",
+   "why": [
+    "risky functions: web server"
    ]
   },
   {
@@ -362,6 +370,14 @@
    "version": "1.0.2",
    "why": [
     "risky functions: runs programs"
+   ]
+  },
+  {
+   "repo": "mitchoster/mpc-vst-multihead-echo",
+   "name": "MPC Multihead Echo",
+   "version": "1.0.3",
+   "why": [
+    "risky functions: web server"
    ]
   },
   {
@@ -429,6 +445,14 @@
    "version": "0.6.4",
    "why": [
     "installer does: remounts system read-write"
+   ]
+  },
+  {
+   "repo": "mitchoster/mpc-vst-tape-echo",
+   "name": "MPC Tape Echo",
+   "version": "1.3.0",
+   "why": [
+    "risky functions: web server"
    ]
   },
   {
@@ -767,6 +791,38 @@
    "version": "1.1.11",
    "why": [
     "risky functions: internet, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
+   "repo": "vadzaa-jpg/vd-audio-downloads",
+   "name": "VD Mid Tube EQ",
+   "version": "0.1.1",
+   "why": [
+    "same plugin ID as vadzaa-jpg-vd-mid-tube-eq (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "vadzaa-jpg/vd-mid-tube-eq-mpc",
+   "name": "VD Mid Tube EQ",
+   "version": "0.1.1",
+   "why": [
+    "same plugin ID as vd-mid-tube-eq (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "vadzaa-jpg/vd-audio-downloads",
+   "name": "VD Tube EQ",
+   "version": "0.1.1",
+   "why": [
+    "same plugin ID as vadzaa-jpg-vd-tube-eq (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "vadzaa-jpg/vd-tube-eq-mpc",
+   "name": "VD Tube EQ",
+   "version": "0.1.1",
+   "why": [
+    "same plugin ID as vd-tube-eq (maybe a copy)"
    ]
   },
   {
