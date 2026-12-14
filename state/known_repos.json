@@ -3163,6 +3163,34 @@
   "stars": 3,
   "license": "GPL-3.0"
  },
+ "vadzaa-jpg/vd-mid-tube-eq-mpc": {
+  "repo": "vadzaa-jpg/vd-mid-tube-eq-mpc",
+  "owner": "vadzaa-jpg",
+  "description": "Free passive tube midrange EQ plugin for Akai MPC (circuit model, early build)",
+  "topics": [
+   "akai-mpc",
+   "equalizer",
+   "mpc-plugin",
+   "tube-eq",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": null
+ },
+ "vadzaa-jpg/vd-tube-eq-mpc": {
+  "repo": "vadzaa-jpg/vd-tube-eq-mpc",
+  "owner": "vadzaa-jpg",
+  "description": "Free passive tube program EQ plugin for Akai MPC (circuit model, early build)",
+  "topics": [
+   "akai-mpc",
+   "equalizer",
+   "mpc-plugin",
+   "tube-eq",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": null
+ },
  "ShoveD01/Wulz": {
   "repo": "ShoveD01/Wulz",
   "owner": "ShoveD01",
