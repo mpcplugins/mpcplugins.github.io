@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -160,6 +160,7 @@
   "shhQuiet": "2026-11-19",
   "somogyimarketing-ux": "2026-12-03",
   "stampman3000-jpg": "baseline",
+  "stefaanos": "2026-12-14",
   "sttm": "2026-11-21",
   "sunskiefer": "baseline",
   "swtdr34mz-afk": "2026-11-25",
@@ -407,6 +408,12 @@
     "mpc-chord-track"
    ],
    "since": "2026-12-12"
+  },
+  "dreamstaticsounds": {
+   "plugins": [
+    "noisestorm"
+   ],
+   "since": "2026-12-14"
   },
   "eldontyrellcorp": {
    "plugins": [
@@ -659,6 +666,12 @@
    ],
    "since": "2026-11-21"
   },
+  "stefaanos": {
+   "plugins": [
+    "wavrec"
+   ],
+   "since": "2026-12-14"
+  },
   "sttm": {
    "plugins": [
     "mpc-looper"
@@ -680,7 +693,8 @@
     "notes",
     "zynth2",
     "distruction",
-    "homicide"
+    "homicide",
+    "samplelib"
    ],
    "since": "2026-11-19"
   },
@@ -902,6 +916,7 @@
   "noctosynth": "2026-12-10",
   "nodalred2x": "baseline",
   "noema": "2026-12-01",
+  "noisestorm": "2026-12-14",
   "notes": "2026-12-06",
   "noxed-acidline": "2026-11-19",
   "noxed-mpc-overwitch": "2026-11-19",
@@ -968,6 +983,7 @@
   "rmxxxl": "baseline",
   "rodent-drive": "2026-12-06",
   "room": "baseline",
+  "samplelib": "2026-12-14",
   "samplepanzer": "2026-12-03",
   "sampler": "2026-11-19",
   "scatterloom": "2026-11-19",
@@ -1037,6 +1053,7 @@
   "warm-front-compressor": "2026-11-23",
   "warpline": "baseline",
   "warpz": "2026-12-11",
+  "wavrec": "2026-12-14",
   "weasel-208": "2026-12-09",
   "weepz": "2026-12-07",
   "welle": "baseline",

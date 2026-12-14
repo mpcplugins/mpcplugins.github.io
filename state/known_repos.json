@@ -729,7 +729,7 @@
   "owner": "bartvw",
   "description": "An echo effect for the Akai MPC Sample (as a Knob FX) and the other standalone MPCs: tempo-synced repeats that can be darkened and thinned on every pass, with a ping-pong mode.",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "burgerbarn/edrum-kit-mpc": {
@@ -888,6 +888,14 @@
   "stars": 4,
   "license": "MIT"
  },
+ "ModConcepts/Friends": {
+  "repo": "ModConcepts/Friends",
+  "owner": "ModConcepts",
+  "description": "Friends is another modular concept for the MPC. 2x CEM3340 oscillators, analog-style wavefolder, switchable WASP / SEM filter with fun generative sequencing and a eurorack inspired Echo",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "leonardoMirabal/frodhes": {
   "repo": "leonardoMirabal/frodhes",
   "owner": "leonardoMirabal",
@@ -988,7 +996,7 @@
  "GreasyCratez/Grit": {
   "repo": "GreasyCratez/Grit",
   "owner": "GreasyCratez",
-  "description": "Discoloration sampler instrument for Akai MPC standalone, with the Grit In recording insert. VST2, MPC OS 3.10.1+.",
+  "description": "Sends the audio of the track it is inserted on to the Grit instrument, which can record it as a sample, play it through its voices or pass it into its discoloration chain.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -1639,7 +1647,7 @@
   "owner": "noahsoconnor",
   "description": "Two DJ decks for MPC standalone (Open MPC plugin): play into an external DJ mixer, one deck per output, with sync, cues, loops and lit pads.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sunskiefer/MS20XXL": {
@@ -1762,6 +1770,14 @@
   "repo": "eldontyrellcorp/mpc-plugin-noema",
   "owner": "eldontyrellcorp",
   "description": "The repository contains the code for my freely available MPC plugin Noema, an eight-voice analogue-style polysynth",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
+ "dreamstaticsounds/Noisestorm": {
+  "repo": "dreamstaticsounds/Noisestorm",
+  "owner": "dreamstaticsounds",
+  "description": "Noisestorm is a three-layer multitimbral noise synthesizer with a twist.",
   "topics": [],
   "stars": 0,
   "license": "GPL-3.0"
@@ -1988,7 +2004,7 @@
   "owner": "timomacquis",
   "description": "πMenT, two-oscillator synthesizer for Akai Force / MPC",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "NOASSERTION"
  },
  "timomacquis/piMorpH-MPC": {
@@ -2012,7 +2028,7 @@
   "owner": "timomacquis",
   "description": "8-voice drum machine for Akai Force and MPC. Free for noncommercial use.",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "NOASSERTION"
  },
  "timomacquis/piTToresQ-MPC": {
@@ -2020,7 +2036,7 @@
   "owner": "timomacquis",
   "description": "πTToresQ MPC — synthétiseur de percussions et séquenceur pour Akai Force et MPC",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "NOASSERTION"
  },
  "sunskiefer/PlateauXXL": {
@@ -2424,6 +2440,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "sunskiefer/SAMPLELIB": {
+  "repo": "sunskiefer/SAMPLELIB",
+  "owner": "sunskiefer",
+  "description": "a massive library with samples of all sorts for your MPC. Also play them chromatically or with a simple sequencer to make some chops!! ",
+  "topics": [],
+  "stars": 1,
+  "license": "NOASSERTION"
+ },
  "Saiasan/SamplePanzer": {
   "repo": "Saiasan/SamplePanzer",
   "owner": "Saiasan",
@@ -2534,7 +2558,7 @@
   "owner": "sunskiefer",
   "description": "SHER - dual analog-style filterbank effect for Akai Force / MPC OS (VST2, ARMv7), modelled on the Sherman Filterbank 2",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "NOASSERTION"
  },
  "stampman3000-jpg/sidboy": {
@@ -2821,7 +2845,7 @@
   "owner": "bartvw",
   "description": "A cassette effect for the Akai MPC Sample and the other standalone MPCs: tone shaping, tape saturation, and the dull, wandering top end of a worn tape.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/Tapewormz": {
@@ -3080,7 +3104,7 @@
   "owner": "bartvw",
   "description": "A worn-record effect for the Akai MPC Sample and the other standalone MPCs: an upward compressor, hiss and crackle, and wow and flutter at about 33 1/3 rpm",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "MIT"
  },
  "GreasyCratez/Vinylz": {
@@ -3174,6 +3198,14 @@
   "topics": [],
   "stars": 0,
   "license": null
+ },
+ "stefaanos/WavRec": {
+  "repo": "stefaanos/WavRec",
+  "owner": "stefaanos",
+  "description": "This is an EFFECT plugin (it processes audio as an insert on a track or program). a audio recorder.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "sd88me/mpc-vst-weasel208": {
   "repo": "sd88me/mpc-vst-weasel208",
