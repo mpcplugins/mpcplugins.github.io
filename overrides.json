@@ -54,7 +54,7 @@
         "warm-front-compressor": {
             "maker": "The Disk King",
             "kind": "effect",
-            "description": "Warm Front Compressor by King: an original, based on the King's vision. A vintage analog-style stereo compressor insert effect for the MPC. CLASSIC (console bus glue with AUTO release), VINTAGE (opto/tube warmth) and MODERN styles, sidechain filter, INPUT / OUTPUT VU meters in real dB and a gain-reduction LED strip. 27 presets, 19 built from the published settings of famous studio compressors (console bus, FET, opto, vari-mu, VCA, diode). Find it in a track's Insert Effects.",
+            "description": "Warm Front Compressor by King: an original, based on the King's vision. A vintage analog-style stereo compressor insert effect for the MPC. CLASSIC (console bus glue with AUTO release), VINTAGE (opto/tube warmth) and MODERN styles, sidechain filter with a frequency readout, INPUT / OUTPUT VU meters in real dB and a gain-reduction LED strip. 27 presets, 19 built from the published settings of famous studio compressors (console bus, FET, opto, vari-mu, VCA, diode). Find it in a track's Insert Effects.",
             "about": "",
             "source_url": "https://github.com/mpcplugins/community-plugins/tree/main/warm-front-compressor",
             "name": "Warm Front Compressor by King"
@@ -78,7 +78,7 @@
         "dkx-160-compressor": {
             "maker": "The Disk King",
             "kind": "effect",
-            "description": "dkx 160 Compressor by King: Inspired by the dbx 160. A classic 1976 VCA compressor/limiter as an MPC insert effect. True-RMS detection with automatic attack and release (the 160's punch), threshold 10 mV to 3 V, compression 1:1 to infinity, output gain +-20 dB, amber BELOW / red ABOVE lights, lamp-lit meter (input, output, gain change). 10 presets: Drum Bus Punch, Kick Punch, Snare Crack, Bass Leveler, Vocal Leveler, Drum Smash, Mix Bus Gentle, Peak Limiter 10:1, Hard Limit Inf, Clean Line Amp. Find it in a track's Insert Effects.",
+            "description": "dkx 160 Compressor by King: Inspired by the dbx 160. A classic 1976 VCA compressor/limiter as an MPC insert effect. True-RMS detection with automatic attack and release (the 160's punch), threshold 10 mV to 3 V, compression 1:1 to infinity, output gain +-20 dB, amber BELOW / red ABOVE lights, lamp-lit meter (input, output, gain change), STEREO LINK switch (linked or dual mono). 10 presets: Drum Bus Punch, Kick Punch, Snare Crack, Bass Leveler, Vocal Leveler, Drum Smash, Mix Bus Gentle, Peak Limiter 10:1, Hard Limit Inf, Clean Line Amp. Find it in a track's Insert Effects.",
             "about": "",
             "source_url": "https://github.com/mpcplugins/community-plugins/tree/main/dkx-160-compressor",
             "name": "dkx 160 Compressor by King"
