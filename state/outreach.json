@@ -61,10 +61,13 @@
   "CLVRK3": "baseline",
   "CRTTek": "2026-12-06",
   "Cmackg": "2026-12-08",
+  "DUCKTILAR-MPC": "2026-12-14",
   "Devko": "baseline",
   "DjRcreator": "2026-12-04",
+  "DoctorDisco92": "2026-12-14",
   "DumaDos": "2026-12-10",
   "Eurikon": "baseline",
+  "Fmoop": "2026-12-14",
   "Forge-Audio": "2026-11-19",
   "GreasyCratez": "2026-11-29",
   "GreasySavage": "2026-11-21",
@@ -105,6 +108,7 @@
   "dnkkit": "baseline",
   "dollaman04-lgtm": "2026-11-29",
   "dominikglaser": "2026-12-03",
+  "donrizalito210": "2026-12-14",
   "dreamstaticsounds": "baseline",
   "drj-io": "baseline",
   "eldontyrellcorp": "baseline",
@@ -130,6 +134,7 @@
   "keebz": "2026-11-19",
   "keremimo": "2026-12-08",
   "krimple": "2026-11-27",
+  "krisajenkins": "2026-12-14",
   "kuhlenbergtv": "2026-11-29",
   "leonardoMirabal": "baseline",
   "lichthaus": "baseline",
@@ -253,6 +258,12 @@
     "noctosynth"
    ],
    "since": "2026-12-10"
+  },
+  "Fmoop": {
+   "plugins": [
+    "mewdyfx"
+   ],
+   "since": "2026-12-14"
   },
   "Forge-Audio": {
    "plugins": [
@@ -604,6 +615,14 @@
    ],
    "since": "2026-11-19"
   },
+  "nachtaktiv303": {
+   "plugins": [
+    "dub-station",
+    "mutable-vibe",
+    "vibe-fx"
+   ],
+   "since": "2026-12-14"
+  },
   "noahsoconnor": {
    "plugins": [
     "mpseejay"
@@ -785,6 +804,7 @@
   "dualbank-2": "2026-12-08",
   "dualbank-sc-send": "2026-12-06",
   "dub-force-siren": "baseline",
+  "dub-station": "2026-12-14",
   "early-reflections": "baseline",
   "effectforce": "2026-11-19",
   "envoy": "2026-12-06",
@@ -868,6 +888,7 @@
   "melodist": "2026-12-08",
   "mem-purge": "2026-11-29",
   "meowsynth": "baseline",
+  "mewdyfx": "2026-12-14",
   "midi-transport": "2026-11-24",
   "mist": "2026-12-08",
   "mjx-mpc-twister": "2026-11-21",
@@ -907,6 +928,7 @@
   "multitones": "2026-12-06",
   "murmur": "2026-12-06",
   "murmur-fx": "2026-12-06",
+  "mutable-vibe": "2026-12-14",
   "nam": "baseline",
   "nebula": "2026-12-03",
   "nepenthe": "2026-11-23",
@@ -1043,6 +1065,7 @@
   "vavra": "baseline",
   "verbity2": "2026-11-19",
   "vhs-vibes": "baseline",
+  "vibe-fx": "2026-12-14",
   "vintage-military-radio": "baseline",
   "vinylz": "2026-12-06",
   "vk": "2026-12-03",

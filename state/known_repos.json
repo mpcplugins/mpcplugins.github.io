@@ -2,7 +2,7 @@
  "mpcplugins/community-plugins": {
   "repo": "mpcplugins/community-plugins",
   "owner": "The Disk King",
-  "description": "Warm Front Compressor by King: an original, based on the King's vision. A vintage analog-style stereo compressor insert effect for the MPC. CLASSIC (console bus glue with AUTO release), VINTAGE (opto/tube warmth) and MODERN styles, sidechain filter, INPUT / OUTPUT VU meters in real dB and a gain-reduction LED strip. 27 presets, 19 built from the published settings of famous studio compressors (console bus, FET, opto, vari-mu, VCA, diode). Find it in a track's Insert Effects.",
+  "description": "Warm Front Compressor by King: an original, based on the King's vision. A vintage analog-style stereo compressor insert effect for the MPC. CLASSIC (console bus glue with AUTO release), VINTAGE (opto/tube warmth) and MODERN styles, sidechain filter with a frequency readout, INPUT / OUTPUT VU meters in real dB and a gain-reduction LED strip. 27 presets, 19 built from the published settings of famous studio compressors (console bus, FET, opto, vari-mu, VCA, diode). Find it in a track's Insert Effects.",
   "topics": [],
   "stars": 2,
   "license": null
@@ -708,6 +708,14 @@
   "stars": 2,
   "license": "MIT"
  },
+ "nachtaktiv303/mpc-vst-dub-station": {
+  "repo": "nachtaktiv303/mpc-vst-dub-station",
+  "owner": "nachtaktiv303",
+  "description": "Dub Station — your one-stop effect plugin for dub techno. Native VST2 for standalone Akai MPC/Force (MPC OS 3.x). Not a clone, its own DSP.",
+  "topics": [],
+  "stars": 2,
+  "license": "NOASSERTION"
+ },
  "swtdr34mz-afk/HYDRATE": {
   "repo": "swtdr34mz-afk/HYDRATE",
   "owner": "swtdr34mz-afk",
@@ -849,7 +857,7 @@
   "owner": "sunskiefer",
   "description": "FM1 has a VCV RACK2 emu open source. Now we can run FM1 firmware's inside the force!!",
   "topics": [],
-  "stars": 8,
+  "stars": 9,
   "license": "GPL-3.0"
  },
  "GreasyCratez/FoundAndLost": {
@@ -1479,6 +1487,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "Fmoop/MewdyFX": {
+  "repo": "Fmoop/MewdyFX",
+  "owner": "Fmoop",
+  "description": "Stereo multi-effects pedalboard with 46 models for MPC and Force",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "chighja/microklone-mpc": {
   "repo": "chighja/microklone-mpc",
   "owner": "chighja",
@@ -1705,6 +1721,14 @@
   ],
   "stars": 2,
   "license": "MIT"
+ },
+ "nachtaktiv303/mpc-vst-mutable-vibe": {
+  "repo": "nachtaktiv303/mpc-vst-mutable-vibe",
+  "owner": "nachtaktiv303",
+  "description": "Mutable Instruments Rings + Plaits as a native Akai MPC OS VST2 instrument",
+  "topics": [],
+  "stars": 1,
+  "license": "NOASSERTION"
  },
  "biomassa/nabraMPC": {
   "repo": "biomassa/nabraMPC",
@@ -1996,7 +2020,7 @@
   "owner": "timomacquis",
   "description": "A 16-track Euclidean and step sequencer for Akai Force and MPC, featuring Patternarium pattern import and advanced modulation.",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "timomacquis/piMenT-MPC": {
@@ -2012,7 +2036,7 @@
   "owner": "timomacquis",
   "description": "Polyphonic XY wavetable synthesizer for Akai Force Gen1, with paths, orbit, dual LFOs and a CC0 Adventure Kid factory bank.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "GPL-3.0"
  },
  "justinknight93/pitchsnap": {
@@ -2387,6 +2411,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "donrizalito210/rheezo-mpc-plugins": {
+  "repo": "donrizalito210/rheezo-mpc-plugins",
+  "owner": "donrizalito210",
+  "description": "Rheezo MPC plugins - mastering , drum channel strip and synths for AKAI MPC (MPC OS 3.10.1+) free closed -source releases.",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "mattaereal/awesome-mpc-sample": {
   "repo": "mattaereal/awesome-mpc-sample",
   "owner": "mattaereal",
@@ -2402,6 +2434,14 @@
   "topics": [],
   "stars": 1,
   "license": "MIT"
+ },
+ "krisajenkins/mpc-sample": {
+  "repo": "krisajenkins/mpc-sample",
+  "owner": "krisajenkins",
+  "description": "Third-party plugins for the Akai MPC Sample, including Ringlet, a port of the Mutable Instruments Rings resonator.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "sunskiefer/RMXXXL": {
   "repo": "sunskiefer/RMXXXL",
@@ -2703,6 +2743,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "DoctorDisco92/stadium-rectifier": {
+  "repo": "DoctorDisco92/stadium-rectifier",
+  "owner": "DoctorDisco92",
+  "description": "Build (needs Python 3.9+), from the SDK folder:",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "3dthc/StepFX": {
   "repo": "3dthc/StepFX",
   "owner": "3dthc",
@@ -2810,6 +2858,14 @@
    "vst2"
   ],
   "stars": 1,
+  "license": "MIT"
+ },
+ "DUCKTILAR-MPC/syncutor-sy-16": {
+  "repo": "DUCKTILAR-MPC/syncutor-sy-16",
+  "owner": "DUCKTILAR-MPC",
+  "description": "MPC plugin, 16 synthetics drums, mixer, FX and presets.",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "dreamstaticsounds/sysex-bandit": {
@@ -3099,6 +3155,14 @@
   "stars": 2,
   "license": "MIT"
  },
+ "nachtaktiv303/mpc-vst-vibe-fx": {
+  "repo": "nachtaktiv303/mpc-vst-vibe-fx",
+  "owner": "nachtaktiv303",
+  "description": "Vibe FX — a native Akai MPC OS insert effect: drive, chorus, reverb and tape delay in one slot (VST2, MPC skin).",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "bartvw/vinyl33": {
   "repo": "bartvw/vinyl33",
   "owner": "bartvw",
@@ -3204,7 +3268,7 @@
   "owner": "stefaanos",
   "description": "This is an EFFECT plugin (it processes audio as an insert on a track or program). a audio recorder.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "sd88me/mpc-vst-weasel208": {
