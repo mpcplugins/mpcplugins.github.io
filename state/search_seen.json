@@ -1,11 +1,11 @@
 {
  "sd88me/sd88me.github.io": {
-  "pushed": "2026-12-14T12:52:47Z",
+  "pushed": "2026-12-14T13:48:08Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
  "open-mpc/open-mpc.github.io": {
-  "pushed": "2026-12-14T12:53:05Z",
+  "pushed": "2026-12-14T13:48:10Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -15,7 +15,7 @@
   "checked": "2026-11-19"
  },
  "mpcplugins/mpcplugins.github.io": {
-  "pushed": "2026-12-14T13:18:11Z",
+  "pushed": "2026-12-14T14:01:31Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -515,7 +515,7 @@
   "checked": "2026-11-19"
  },
  "Luminous-Works/aime": {
-  "pushed": "2026-12-14T12:25:57Z",
+  "pushed": "2026-12-14T14:03:05Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -2860,7 +2860,7 @@
   "checked": "2026-11-29"
  },
  "swtdr34mz-afk/DRUMFRUIT": {
-  "pushed": "2026-12-14T12:46:08Z",
+  "pushed": "2026-12-14T14:10:01Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -2895,7 +2895,7 @@
   "checked": "2026-12-02"
  },
  "swtdr34mz-afk/swtdr34mz-afk.github.io": {
-  "pushed": "2026-12-14T13:24:33Z",
+  "pushed": "2026-12-14T13:59:12Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -4275,12 +4275,12 @@
   "checked": "2026-12-14"
  },
  "swtdr34mz-afk/HEXENKESSEL": {
-  "pushed": "2026-12-14T13:06:15Z",
+  "pushed": "2026-12-14T13:56:33Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
  "swtdr34mz-afk/DAMPF": {
-  "pushed": "2026-12-14T12:03:11Z",
+  "pushed": "2026-12-14T13:52:16Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -4835,7 +4835,7 @@
   "checked": "2026-11-30"
  },
  "swtdr34mz-afk/T000R": {
-  "pushed": "2026-12-14T12:27:47Z",
+  "pushed": "2026-12-14T14:08:26Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -4860,7 +4860,7 @@
   "checked": "2026-12-01"
  },
  "TwistedGenetics/SONIC-VAULT": {
-  "pushed": "2026-12-14T13:32:30Z",
+  "pushed": "2026-12-14T13:46:28Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -11360,7 +11360,7 @@
   "checked": "2026-12-12"
  },
  "swtdr34mz-afk/BA-55-VST": {
-  "pushed": "2026-12-14T13:25:21Z",
+  "pushed": "2026-12-14T13:49:09Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -11500,7 +11500,7 @@
   "checked": "2026-12-14"
  },
  "swtdr34mz-afk/U-BOOT": {
-  "pushed": "2026-12-14T12:55:14Z",
+  "pushed": "2026-12-14T14:19:09Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -11620,7 +11620,7 @@
   "checked": "2026-12-13"
  },
  "swtdr34mz-afk/D4WN": {
-  "pushed": "2026-12-14T13:38:03Z",
+  "pushed": "2026-12-14T13:49:12Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -11645,7 +11645,7 @@
   "checked": "2026-12-14"
  },
  "Devko/KERN": {
-  "pushed": "2026-12-13T21:12:40Z",
+  "pushed": "2026-12-14T13:51:40Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -11715,7 +11715,7 @@
   "checked": "2026-12-14"
  },
  "swtdr34mz-afk/DAUERWELLE": {
-  "pushed": "2026-12-14T13:28:54Z",
+  "pushed": "2026-12-14T13:57:38Z",
   "plugin": false,
   "checked": "2026-12-14"
  },
@@ -11827,6 +11827,681 @@
  "DUCKTILAR-MPC/syncutor-sy-16": {
   "pushed": "2026-12-13T17:13:45Z",
   "plugin": true,
+  "checked": "2026-12-14"
+ },
+ "swtdr34mz-afk/DRECKSCHLEUDER": {
+  "pushed": "2026-12-14T14:09:26Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "ericscorpse/corpsesoniq-corpsewall": {
+  "pushed": "2026-12-14T13:45:19Z",
+  "plugin": true,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/gh-board": {
+  "pushed": "2026-12-14T11:44:48Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "nachtaktiv303/vibe-verb": {
+  "pushed": "2026-12-13T19:07:03Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "nachtaktiv303/macro-osc": {
+  "pushed": "2026-12-13T19:06:59Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "simonflore/vitronitor": {
+  "pushed": "2026-12-13T16:10:30Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "donrizalito210/rheezo-mpc-plugin": {
+  "pushed": "2026-12-13T13:44:55Z",
+  "plugin": true,
+  "checked": "2026-12-14"
+ },
+ "DoctorDisco92/arena-100": {
+  "pushed": "2026-12-12T21:28:51Z",
+  "plugin": true,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/spacetimedb-nix": {
+  "pushed": "2026-12-10T22:49:54Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/obsidian-pinboard": {
+  "pushed": "2026-12-07T11:15:54Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/spacetime.nvim": {
+  "pushed": "2026-12-07T11:12:22Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/neovim-config": {
+  "pushed": "2026-11-23T10:03:33Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/purescript-remotedata": {
+  "pushed": "2026-11-06T18:52:29Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/yesql": {
+  "pushed": "2026-10-29T01:40:34Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/space-cards": {
+  "pushed": "2026-10-16T09:30:50Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/oversight.nvim": {
+  "pushed": "2026-10-06T11:59:01Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/neojj": {
+  "pushed": "2026-07-18T08:17:20Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/claude-skip-dashboard": {
+  "pushed": "2026-07-17T16:44:54Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/dbsp-kaj": {
+  "pushed": "2026-07-01T13:19:20Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/obsidian-allium": {
+  "pushed": "2026-06-23T12:33:47Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/obsidian-business-model-canvas": {
+  "pushed": "2026-06-14T19:06:42Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "simonflore/paddeck": {
+  "pushed": "2026-06-01T09:37:06Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/snowflake-cli-nix": {
+  "pushed": "2026-04-17T15:00:42Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "simonflore/kleurenladder": {
+  "pushed": "2026-04-16T09:35:43Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/trulens-demo": {
+  "pushed": "2026-04-15T16:56:56Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/ai-skills-public": {
+  "pushed": "2026-03-27T09:26:52Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/snowflake-semantic-view-validator": {
+  "pushed": "2026-03-26T16:10:44Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/tree-sitter-strategy": {
+  "pushed": "2026-03-16T22:39:23Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/mlx_tools": {
+  "pushed": "2026-02-15T11:30:34Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/snowflake-gleam-demo": {
+  "pushed": "2026-01-13T08:55:50Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/snowflake": {
+  "pushed": "2026-01-08T13:35:54Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/opencode-nix": {
+  "pushed": "2026-01-04T17:57:39Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/duckdb-nix": {
+  "pushed": "2025-12-03T15:23:13Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/streamlit-eurovision": {
+  "pushed": "2025-10-07T07:58:48Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/streamlit-demo": {
+  "pushed": "2025-10-01T10:15:43Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/sfguide-getting-started-with-agentic-ai": {
+  "pushed": "2025-09-25T10:40:13Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/fake-data": {
+  "pushed": "2025-05-04T09:27:03Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/rust_execution_weirdness": {
+  "pushed": "2025-03-20T14:57:39Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/remotedata": {
+  "pushed": "2025-01-29T14:30:41Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/game-of-life-rust": {
+  "pushed": "2024-06-16T07:38:10Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/gleam-actor-demo": {
+  "pushed": "2024-05-21T12:57:35Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/telescope-kafka.nvim": {
+  "pushed": "2024-03-31T22:40:52Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/telescope-docker.nvim": {
+  "pushed": "2024-03-31T22:40:43Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/telescope-quix.nvim": {
+  "pushed": "2024-03-30T11:30:26Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/FallFolks": {
+  "pushed": "2024-03-16T13:51:25Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/property-testing-is-magic": {
+  "pushed": "2024-03-09T10:34:43Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/kafka-and-typescript": {
+  "pushed": "2024-02-20T00:49:02Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/confluent-niv": {
+  "pushed": "2024-02-16T11:41:16Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/elm-export": {
+  "pushed": "2024-01-19T16:09:48Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/SuperBomberElf": {
+  "pushed": "2022-12-16T16:34:24Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/elm-exts": {
+  "pushed": "2022-12-09T08:02:13Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/TrollDB": {
+  "pushed": "2022-12-08T09:33:15Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/purescript-astar": {
+  "pushed": "2022-12-07T19:37:36Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/status-dashboard": {
+  "pushed": "2022-12-07T01:26:20Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/Tomorrows_JavaScript_Today": {
+  "pushed": "2022-12-07T00:33:45Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/AdventOfCode": {
+  "pushed": "2022-12-07T00:32:19Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/purescript-formatting": {
+  "pushed": "2022-12-06T11:32:32Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/Kafka_202": {
+  "pushed": "2022-11-30T13:13:25Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/pulumi-websocket-aws": {
+  "pushed": "2022-05-20T13:09:53Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/railway-demo": {
+  "pushed": "2022-05-20T08:42:44Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/vim-pipe": {
+  "pushed": "2022-05-14T07:58:03Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/next-netlify-starter": {
+  "pushed": "2022-05-12T14:58:23Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/apprunner-demo": {
+  "pushed": "2022-03-17T15:47:44Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/AdventOfCodeHaskell": {
+  "pushed": "2021-12-29T18:44:44Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/elm-astar": {
+  "pushed": "2021-03-11T20:05:35Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/ob-translate": {
+  "pushed": "2020-06-01T06:53:47Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/ob-mongo": {
+  "pushed": "2020-04-21T14:19:44Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/evil-tabs": {
+  "pushed": "2019-12-28T21:51:35Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/petrol": {
+  "pushed": "2019-01-26T16:59:27Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/elm-dialog": {
+  "pushed": "2018-10-18T14:23:55Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/solidity-service": {
+  "pushed": "2018-07-05T13:49:03Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/pull-request": {
+  "pushed": "2018-06-07T12:20:46Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/Cloud-Haskell-Game": {
+  "pushed": "2017-12-18T20:57:08Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/my-sop-sketch": {
+  "pushed": "2017-12-04T16:53:00Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/sketch": {
+  "pushed": "2017-10-29T20:52:01Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/flatland": {
+  "pushed": "2017-09-27T23:03:57Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/formatting-types": {
+  "pushed": "2017-09-07T07:21:26Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/mmorps": {
+  "pushed": "2017-09-01T07:25:49Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/hack-voting": {
+  "pushed": "2017-08-15T17:37:58Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/wispjs-mode": {
+  "pushed": "2017-07-20T19:19:59Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/ob-browser": {
+  "pushed": "2017-07-20T19:18:35Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/lispyscript-mode": {
+  "pushed": "2017-07-20T19:18:02Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/crisp-mode": {
+  "pushed": "2017-07-20T19:17:16Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/logo-purescript": {
+  "pushed": "2017-05-10T20:49:30Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/towerflood": {
+  "pushed": "2017-04-06T22:50:41Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/elm-cdn": {
+  "pushed": "2017-03-24T10:15:01Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/regexfsm": {
+  "pushed": "2017-03-22T13:57:19Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/uri-encode": {
+  "pushed": "2017-03-22T10:13:05Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/langtons-ant-elm": {
+  "pushed": "2017-03-08T18:44:03Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/helm-spotify": {
+  "pushed": "2017-02-27T23:10:44Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/space-invaders": {
+  "pushed": "2017-02-21T20:35:55Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/snaplet-auth": {
+  "pushed": "2017-02-17T22:33:09Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/huffman-ps": {
+  "pushed": "2017-01-24T09:42:27Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/formatting": {
+  "pushed": "2017-01-16T23:39:48Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/elm-maze": {
+  "pushed": "2016-12-24T09:05:41Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/history": {
+  "pushed": "2016-11-15T09:01:42Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/logic-jigsaw": {
+  "pushed": "2016-11-11T09:04:48Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/kashmir": {
+  "pushed": "2016-11-01T15:00:59Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/elm-json-decoders": {
+  "pushed": "2016-10-27T19:09:52Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/wireworld": {
+  "pushed": "2016-10-27T18:03:00Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/supercrypt": {
+  "pushed": "2016-10-26T21:32:30Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/gitparse": {
+  "pushed": "2016-10-20T08:13:48Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/elm-merkletree": {
+  "pushed": "2016-10-18T22:14:50Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/elm-build": {
+  "pushed": "2016-10-17T09:36:52Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/beeline-demo": {
+  "pushed": "2016-10-04T14:32:17Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/types-all-the-way-down": {
+  "pushed": "2016-09-01T09:31:53Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/compose-elm": {
+  "pushed": "2016-08-30T04:26:20Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/kris": {
+  "pushed": "2016-08-30T03:22:38Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/autoheadline": {
+  "pushed": "2016-07-19T09:54:52Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/elm-from-scratch": {
+  "pushed": "2016-07-11T19:29:44Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/transcodegame": {
+  "pushed": "2016-06-21T16:29:02Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/portfolio": {
+  "pushed": "2016-06-02T18:43:27Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/hack-night-vote": {
+  "pushed": "2016-05-23T20:21:49Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/Types_As_A_Design_Tool": {
+  "pushed": "2016-05-17T15:24:00Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/the-prize": {
+  "pushed": "2016-04-19T11:28:08Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/EvilBegins": {
+  "pushed": "2016-04-11T08:29:43Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/stacklang": {
+  "pushed": "2016-03-30T22:16:08Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/AStar": {
+  "pushed": "2016-03-23T16:27:00Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/haskell-fizzbuzz": {
+  "pushed": "2016-03-20T10:29:26Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/Slack-Echo-Bot": {
+  "pushed": "2016-02-24T12:58:51Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/what-is-functional-programming": {
+  "pushed": "2016-02-09T18:25:53Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/Sums": {
+  "pushed": "2016-01-25T09:06:53Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/network-battleships": {
+  "pushed": "2016-01-19T11:27:16Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/ClojureScriptForScale": {
+  "pushed": "2015-12-03T11:14:04Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/Shakespeare-Trie": {
+  "pushed": "2015-11-17T23:13:07Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/elm-is-coming": {
+  "pushed": "2015-11-16T09:04:16Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/beeline-geodev": {
+  "pushed": "2015-10-26T17:41:35Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/infinite-runner": {
+  "pushed": "2015-10-22T08:21:31Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/elm-for-real-work": {
+  "pushed": "2015-10-01T09:25:10Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/lunarlander": {
+  "pushed": "2015-09-30T17:56:38Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/thimble": {
+  "pushed": "2015-09-20T22:05:47Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/HackerGossip": {
+  "pushed": "2015-08-21T20:29:54Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/snap-postgresql": {
+  "pushed": "2015-08-03T07:58:48Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/clojurescript-from-scratch": {
+  "pushed": "2015-07-28T17:36:05Z",
+  "plugin": false,
+  "checked": "2026-12-14"
+ },
+ "krisajenkins/CLJS-Demo": {
+  "pushed": "2015-07-27T17:15:36Z",
+  "plugin": false,
   "checked": "2026-12-14"
  }
 }

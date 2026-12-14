@@ -253,6 +253,12 @@
    ],
    "since": "2026-12-04"
   },
+  "DoctorDisco92": {
+   "plugins": [
+    "arena100"
+   ],
+   "since": "2026-12-14"
+  },
   "DumaDos": {
    "plugins": [
     "noctosynth"
@@ -447,7 +453,8 @@
     "vk",
     "eps16-plus",
     "red-deth-reverb",
-    "corpseplicator"
+    "corpseplicator",
+    "corpsewall"
    ],
    "since": "2026-12-03"
   },
@@ -611,7 +618,8 @@
     "king-ex70",
     "king-ex80",
     "king-ex85",
-    "king-sp-1200"
+    "king-sp-1200",
+    "expansion-manager"
    ],
    "since": "2026-11-19"
   },
@@ -748,6 +756,7 @@
   "alpha": "baseline",
   "amgr": "2026-11-24",
   "anvil": "2026-12-01",
+  "arena100": "2026-12-14",
   "argevox-geraet": "2026-11-26",
   "argevox-speech-synth": "2026-12-13",
   "ashy-to-classy": "2026-11-22",
@@ -772,6 +781,7 @@
   "console7channel": "2026-11-19",
   "corpsegnawer": "2026-12-03",
   "corpseplicator": "2026-12-10",
+  "corpsewall": "2026-12-14",
   "corpsewraith": "2026-12-03",
   "corruptz": "2026-12-11",
   "costello-reverb": "2026-11-23",
@@ -813,6 +823,7 @@
   "esque80": "baseline",
   "euclid": "baseline",
   "evil-tuner-xxl": "baseline",
+  "expansion-manager": "2026-12-14",
   "fast-g-bitcrusher": "2026-11-21",
   "feed-me": "2026-12-04",
   "felis": "2026-11-30",

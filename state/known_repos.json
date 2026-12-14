@@ -138,6 +138,14 @@
   "stars": 1,
   "license": "MIT"
  },
+ "DoctorDisco92/arena-100": {
+  "repo": "DoctorDisco92/arena-100",
+  "owner": "DoctorDisco92",
+  "description": "Guitar multi-effect for Akai MPC standalone (MPC OS 3.10.1+): compressor, four voicings (CLN1, CLN2, EDGE, DIST), stereo chorus and echo. An original DSP take on early-1980s headphone-amp guitar tones. Not a circuit model, and not affiliated with or endorsed by any brand.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "ymn27nhnwd-hue/argevox-geraet": {
   "repo": "ymn27nhnwd-hue/argevox-geraet",
   "owner": "ymn27nhnwd-hue",
@@ -425,6 +433,14 @@
   "repo": "ericscorpse/corpsesoniq-corpseplicator",
   "owner": "ericscorpse",
   "description": "A bucket-brigade flanger and doubler for Akai MPC standalone. By Corpsesoniq.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "ericscorpse/corpsesoniq-corpsewall": {
+  "repo": "ericscorpse/corpsesoniq-corpsewall",
+  "owner": "ericscorpse",
+  "description": "One take, four players. A double and quad tracker for Akai MPC standalone. By Corpsesoniq.",
   "topics": [],
   "stars": 0,
   "license": "MIT"
@@ -2410,6 +2426,14 @@
   "topics": [],
   "stars": 0,
   "license": "MIT"
+ },
+ "donrizalito210/rheezo-mpc-plugin": {
+  "repo": "donrizalito210/rheezo-mpc-plugin",
+  "owner": "donrizalito210",
+  "description": "",
+  "topics": [],
+  "stars": 0,
+  "license": null
  },
  "donrizalito210/rheezo-mpc-plugins": {
   "repo": "donrizalito210/rheezo-mpc-plugins",
