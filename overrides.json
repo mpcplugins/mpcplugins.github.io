@@ -3,7 +3,10 @@
         "mpcplugins/mpc-plugins-manager",
         "mpcplugins/community-plugins"
     ],
-    "hide": ["hybrid-phatt", "trifecta-workstation"],
+    "hide": [
+        "hybrid-phatt",
+        "trifecta-workstation"
+    ],
     "yank": [],
     "no_contact": [],
     "aliases": {
@@ -94,7 +97,7 @@
             "maker": "The Disk King",
             "kind": "instrument",
             "style": "drum-machine",
-            "description": "KING SP-1200 by The Disk King: Inspired by the E-mu SP-1200 (1987), the 12-bit sampling drum machine. 12-bit sound at 26.04 kHz with the real pitch grit, 10 seconds of memory, 32 sounds in banks A-D, 8 channels with the original filters (1-2 dynamic, 3-6 fixed, 7-8 raw) and 8 separate outputs. The whole front panel on one screen: faders on the Q-Links, big pads, keypad, Set-up 11-23 and the Specials, Disk save / load to folders on the MPC drive, and a real SP-1200 LCD (green or blue). Tap a printed function list to read it large. Load your own sounds as WAVs. Sequencer and sampling coming. For Gen 1 and Gen 2.",
+            "description": "KING SP-1200 by The Disk King: Inspired by the E-mu SP-1200 (1987), the 12-bit sampling drum machine. 12-bit sound at 26.04 kHz with the real pitch grit, 10 seconds of memory, 32 sounds in banks A-D, 8 channels with the original filters (1-2 dynamic, 3-6 fixed, 7-8 raw) and 8 separate outputs. The original sequencer: 100 segments (Auto Correct to HiRes, swing, step program, TAP/REPEAT rolls) and 100 songs (repeats, links, sub-songs, mix and tempo changes). Sampling with KING SP-1200 Sampler, disk save / load of sounds and sequences, sync to the MPC. The whole front panel on one screen with a real SP-1200 LCD (green or blue). For Gen 1 and Gen 2.",
             "about": "",
             "source_url": "https://github.com/mpcplugins/community-plugins/tree/main/king-sp-1200",
             "name": "KING SP-1200"
@@ -149,6 +152,14 @@
             "description": "Expansion Manager by The Disk King: install MPC expansion packs (.xpn) right on your MPC, no computer needed. Pick the drive, see free space, track what is installed where, uninstall to start faster. The green GET / DOWNLOAD EXPANSIONS tab gets free expansions from The Disk King with their cover photos.",
             "about": "",
             "source_url": "https://github.com/mpcplugins/community-plugins/tree/main/expansion-manager"
+        },
+        "king-sp-1200-sampler": {
+            "maker": "The Disk King",
+            "kind": "effect",
+            "description": "KING SP-1200 Sampler by The Disk King: Inspired by the E-mu SP-1200. The audio input of KING SP-1200: put it on an audio track and sample into the SP from its own SAMPLE module, like the original: VU meter with peak hold, +00/+20/+40 dB, threshold, length, arm and force, 26.04 kHz 12-bit. Needs KING SP-1200 1.0.0. For Gen 1 and Gen 2.",
+            "about": "",
+            "source_url": "https://github.com/mpcplugins/community-plugins/tree/main/king-sp-1200-sampler",
+            "name": "KING SP-1200 Sampler"
         }
     },
     "featured": [
