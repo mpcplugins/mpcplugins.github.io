@@ -39,6 +39,14 @@
    ]
   },
   {
+   "repo": "esazhin/musiccat-mpc",
+   "name": "Catalog Sync",
+   "version": "0.1.0",
+   "why": [
+    "risky functions: web server"
+   ]
+  },
+  {
    "repo": "sd88me/mpc-vst-cratedigger",
    "name": "Crate Digger",
    "version": "2.2.4",
@@ -334,7 +342,7 @@
   {
    "repo": "bigdoodah/mpc-dj",
    "name": "MPC DJ",
-   "version": "1.3.4",
+   "version": "1.3.6",
    "why": [
     "risky functions: loads code, runs programs, stops programs"
    ]
@@ -474,7 +482,7 @@
   {
    "repo": "AndrewJoncas/MPCCloudSync",
    "name": "MPCCloudSync",
-   "version": "1.2.3",
+   "version": "1.2.17",
    "why": [
     "risky functions: runs programs",
     "installer does: remounts system read-write"

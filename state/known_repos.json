@@ -4,7 +4,7 @@
   "owner": "The Disk King",
   "description": "Warm Front Compressor by King: an original, based on the King's vision. A vintage analog-style stereo compressor insert effect for the MPC. CLASSIC (console bus glue with AUTO release), VINTAGE (opto/tube warmth) and MODERN styles, sidechain filter with a frequency readout, INPUT / OUTPUT VU meters in real dB and a gain-reduction LED strip. 27 presets, 19 built from the published settings of famous studio compressors (console bus, FET, opto, vari-mu, VCA, diode). Find it in a track's Insert Effects.",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": null
  },
  "mpcplugins/mpc-plugins-manager": {
@@ -377,6 +377,18 @@
   "stars": 1,
   "license": "MIT"
  },
+ "GreasyCratez/Chirpz": {
+  "repo": "GreasyCratez/Chirpz",
+  "owner": "GreasyCratez",
+  "description": "Scratches your own track in time with the MPC, playing 16 classic scratch patterns over the last beat or bar.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "dollaman04-lgtm/Chop-Key": {
   "repo": "dollaman04-lgtm/Chop-Key",
   "owner": "dollaman04-lgtm",
@@ -453,10 +465,30 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/OilSlickz": {
+  "repo": "GreasyCratez/OilSlickz",
+  "owner": "GreasyCratez",
+  "description": "Pitch-shifting regeneration: two shifted voices that feed back into each other so trails climb or fall in pitch.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "ericscorpse/corpsesoniq-corpsegnawer": {
   "repo": "ericscorpse/corpsesoniq-corpsegnawer",
   "owner": "ericscorpse",
   "description": "Hard-clipping distortion plugin for Akai MPC standalone.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "ericscorpse/corpsesoniq-corpsekraken": {
+  "repo": "ericscorpse/corpsesoniq-corpsekraken",
+  "owner": "ericscorpse",
+  "description": "Eldritch decay and distortion. A fuzz and a nest of writhing feedback delays for Akai MPC standalone, in either order. By Corpsesoniq.",
   "topics": [],
   "stars": 0,
   "license": "MIT"
@@ -537,6 +569,18 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/Crushz": {
+  "repo": "GreasyCratez/Crushz",
+  "owner": "GreasyCratez",
+  "description": "A four-module crusher: tube and mech distortion, resonant low-pass, one-knob compressor and a master with mix.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "sunskiefer/CSXXL": {
   "repo": "sunskiefer/CSXXL",
   "owner": "sunskiefer",
@@ -594,7 +638,7 @@
   "owner": "sd88me",
   "description": "Dexed (DX7) native VST2 plugin port for Akai MPC OS / Force",
   "topics": [],
-  "stars": 14,
+  "stars": 15,
   "license": "GPL-3.0"
  },
  "sunskiefer/DINXXL": {
@@ -640,7 +684,7 @@
  "GreasyCratez/DownBad": {
   "repo": "GreasyCratez/DownBad",
   "owner": "GreasyCratez",
-  "description": "Wet channel plus micro-looper multi-effect for Akai MPC standalone. VST2, MPC OS 3.10.1+.",
+  "description": "Wet channel with spectral reverb, repeats and harmonies, plus a micro-looper and saturator.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -670,7 +714,7 @@
   "owner": "kuhlenbergtv",
   "description": "DRIFT — AC3 Technologies pad instrument for MPC (256 presets, 8 categories, AC3 rendered pool)",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": null
  },
  "kuhlenbergtv/Pad-Magic-MPC": {
@@ -678,7 +722,7 @@
   "owner": "kuhlenbergtv",
   "description": "DRIFT — AC3 Technologies pad instrument for MPC (256 presets, 8 categories, AC3 rendered pool)",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": null
  },
  "biomassa/mpc-plugins": {
@@ -936,6 +980,18 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/Foxhole": {
+  "repo": "GreasyCratez/Foxhole",
+  "owner": "GreasyCratez",
+  "description": "A buffer and granular repeat pedal: grabs a grain of what you play and repeats it with pitch moves.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "unauthorised-service/freedrum": {
   "repo": "unauthorised-service/freedrum",
   "owner": "unauthorised-service",
@@ -996,6 +1052,18 @@
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
+ },
+ "GreasyCratez/Gatez": {
+  "repo": "GreasyCratez/Gatez",
+  "owner": "GreasyCratez",
+  "description": "A digital reverb pedal with the 80s gated sound as its hero, plus rooms, halls, plate and a ping-pong delay.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "jessisGAWD/GAWD-Sample-HD": {
   "repo": "jessisGAWD/GAWD-Sample-HD",
@@ -1065,6 +1133,30 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Grazerz": {
+  "repo": "GreasyCratez/Grazerz",
+  "owner": "GreasyCratez",
+  "description": "A granular slice repeater that grazes tiny slices off what you play and repeats them, pitched up in steps, forward or backward.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/GreasyDrumz": {
+  "repo": "GreasyCratez/GreasyDrumz",
+  "owner": "GreasyCratez",
+  "description": "A six-layer drum synth with per-voice filters, transient shapers, 17 kits and a 16-step sequencer synced to the MPC transport.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Grit": {
   "repo": "GreasyCratez/Grit",
   "owner": "GreasyCratez",
@@ -1082,6 +1174,18 @@
   "owner": "Devko",
   "description": "A VST2 insert effect for MPC OS's built-in plugin host, a sibling of EffectWerk and MasterWerk on the same groundwork. It pumps, shapes, echoes and bends time: a shortcut to a groove that works, not a showpiece. Four parts, Pump, Shape, Echo and Time, and 16 one-tap Moves.",
   "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Growlz": {
+  "repo": "GreasyCratez/Growlz",
+  "owner": "GreasyCratez",
+  "description": "A bass preamp and direct box with tube-amp grit that keeps the fundamental clean, a blend back to the string and active bass, mid and treble.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 0,
   "license": "MIT"
  },
@@ -1113,6 +1217,18 @@
   "stars": 6,
   "license": "MPL-2.0"
  },
+ "GreasyCratez/Hauntz": {
+  "repo": "GreasyCratez/Hauntz",
+  "owner": "GreasyCratez",
+  "description": "A 32-pole phase computer with standard, manual and envelope sweeps, a poles knob from 2 to 32 and feedback that sings.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "TwistedGenetics/Twisted-Helix": {
   "repo": "TwistedGenetics/Twisted-Helix",
   "owner": "TwistedGenetics",
@@ -1132,8 +1248,12 @@
  "GreasyCratez/HiddenMessagez": {
   "repo": "GreasyCratez/HiddenMessagez",
   "owner": "GreasyCratez",
-  "description": "Chaotic reverser: plays the last chunk of your audio backwards, over and over, with random chunk lengths, pitch jumps, skips and forward chunks.",
-  "topics": [],
+  "description": "A chaotic reverser that plays the last chunk of your audio backwards, over and over, with random lengths, pitch jumps and skips.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 1,
   "license": "MIT"
  },
@@ -1144,6 +1264,18 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Howlz": {
+  "repo": "GreasyCratez/Howlz",
+  "owner": "GreasyCratez",
+  "description": "Controlled feedback that grows from the note you play at a chosen harmonic, in key or at a set onset time.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "Holla-Back-Entertainment/hs-mpc-free": {
   "repo": "Holla-Back-Entertainment/hs-mpc-free",
@@ -1174,7 +1306,7 @@
  "GreasyCratez/HyperNova": {
   "repo": "GreasyCratez/HyperNova",
   "owner": "GreasyCratez",
-  "description": "Analogue-modelling polysynth for Akai MPC standalone; loads factory sounds from your own EPROM images. VST2, MPC OS 3.10.1+.",
+  "description": "A polyphonic analogue-modelling synth that loads its factory sounds from your own EPROM images.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -1244,6 +1376,18 @@
   "owner": "eldontyrellcorp",
   "description": "The repository contains the code for my freely available MPC ju-08 plugin",
   "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Junkz": {
+  "repo": "GreasyCratez/Junkz",
+  "owner": "GreasyCratez",
+  "description": "A bright, spanky compressor blended into a smashed, warbling vibrato, from clear compression through chorus to lo-fi.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 0,
   "license": "MIT"
  },
@@ -1568,6 +1712,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "DoctorDisco92/metaldude": {
+  "repo": "DoctorDisco92/metaldude",
+  "owner": "DoctorDisco92",
+  "description": "Rockman X100 style insert effect for Akai MPC / Force: four amp voices, BBD chorus, noise gate, strobe tuner, plate reverb and dual-tap delay.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "Fmoop/MewdyFX": {
   "repo": "Fmoop/MewdyFX",
   "owner": "Fmoop",
@@ -1584,6 +1736,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Milkcratez": {
+  "repo": "GreasyCratez/Milkcratez",
+  "owner": "GreasyCratez",
+  "description": "Music visuals for the MPC screen: five styles of pictures, your own .milk folders, or full screen.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "dominikglaser/millstone-mpc": {
   "repo": "dominikglaser/millstone-mpc",
   "owner": "dominikglaser",
@@ -1595,6 +1759,18 @@
    "mutable-instruments",
    "plaits",
    "synthesizer",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Minicosm": {
+  "repo": "GreasyCratez/Minicosm",
+  "owner": "GreasyCratez",
+  "description": "Granular looper and glitch effect: eleven effects, a hold sampler, reverb, filter and a 60-second phrase looper.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
    "vst2"
   ],
   "stars": 0,
@@ -1794,7 +1970,7 @@
  "GreasyCratez/MurmurFX": {
   "repo": "GreasyCratez/MurmurFX",
   "owner": "GreasyCratez",
-  "description": "Granular effect for Akai MPC standalone: freeze, clouds, tempo sync, a touch strip that reaches back in time. VST2, MPC OS 3.10.1+.",
+  "description": "A granular effect that turns the last 10 seconds of your track into a cloud of grains you can freeze, scan and play from a touch strip.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -1850,8 +2026,12 @@
  "GreasyCratez/NightTerrorz": {
   "repo": "GreasyCratez/NightTerrorz",
   "owner": "GreasyCratez",
-  "description": "Constellation delay: one stereo delay line with up to four taps in even, dotted or golden-ratio patterns that drift slowly like stars, a dark loop filter, allpass smear on the repeats and tempo sync.",
-  "topics": [],
+  "description": "A constellation delay with up to four drifting taps, a dark loop filter and a smear of allpasses on the repeats.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 1,
   "license": "MIT"
  },
@@ -2080,6 +2260,18 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/Phatz": {
+  "repo": "GreasyCratez/Phatz",
+  "owner": "GreasyCratez",
+  "description": "A fattening multi-effect: distortions, a 33-type filter, flanger, bass EQ and compressor, with 419 patches.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "sunskiefer/PhyXXL": {
   "repo": "sunskiefer/PhyXXL",
   "owner": "sunskiefer",
@@ -2125,7 +2317,7 @@
   "owner": "justinknight93",
   "description": "A vocal tune knob effect for the MPC Sample.",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": null
  },
  "timomacquis/piToniC-MPC": {
@@ -2475,7 +2667,7 @@
  "GreasyCratez/Revolver": {
   "repo": "GreasyCratez/Revolver",
   "owner": "GreasyCratez",
-  "description": "Four-voice analog/digital hybrid polysynth for Akai MPC standalone, with a 4 x 16 step sequencer. VST2, MPC OS 3.10.1+.",
+  "description": "A four-voice analog and digital hybrid polysynth with a 4 x 16 step sequencer and 106 built-in programs.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -2519,8 +2711,12 @@
  "GreasyCratez/Riftz": {
   "repo": "GreasyCratez/Riftz",
   "owner": "GreasyCratez",
-  "description": "Time-hole effect: a 2 second capture read back by eight grains.",
-  "topics": [],
+  "description": "A time-hole effect that reads a 2 second capture back with eight grains, from forward to reversed to a frozen stutter.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 1,
   "license": "MIT"
  },
@@ -2549,10 +2745,22 @@
   "stars": 6,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/Rockz": {
+  "repo": "GreasyCratez/Rockz",
+  "owner": "GreasyCratez",
+  "description": "A bright amp-in-a-box distortion with a loud clean boost on its own footswitch.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/RodentDrive": {
   "repo": "GreasyCratez/RodentDrive",
   "owner": "GreasyCratez",
-  "description": "Op-amp distortion for Akai MPC standalone, modelled stage by stage, with drum-friendly extras. VST2, MPC OS 3.10.1+.",
+  "description": "Op-amp distortion modelled stage by stage, with swappable diodes and drum-friendly extras.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -2712,6 +2920,18 @@
   "stars": 2,
   "license": "MIT"
  },
+ "GreasyCratez/Sinewz": {
+  "repo": "GreasyCratez/Sinewz",
+  "owner": "GreasyCratez",
+  "description": "One LFO into a dirty scanning band-pass or a through-zero chop, from slow throb to audio-rate ring.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "esazhin/sixteen04": {
   "repo": "esazhin/sixteen04",
   "owner": "esazhin",
@@ -2731,8 +2951,12 @@
  "GreasyCratez/Skullcrushz": {
   "repo": "GreasyCratez/Skullcrushz",
   "owner": "GreasyCratez",
-  "description": "Three-flavour distortion: Club soft clip, Blade hard clip or Hammer wavefolder, 2x oversampled.",
-  "topics": [],
+  "description": "A brutal three-flavour distortion with soft clip, hard clip and wavefolder modes, oversampling and a needle meter.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 1,
   "license": "MIT"
  },
@@ -2895,6 +3119,18 @@
   "stars": 2,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/Strumz": {
+  "repo": "GreasyCratez/Strumz",
+  "owner": "GreasyCratez",
+  "description": "A strum-harp instrument: hold a chord and sweep the strum plate, with a rhythm box and auto bass.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "lightlikemusic/studio424": {
   "repo": "lightlikemusic/studio424",
   "owner": "lightlikemusic",
@@ -2965,6 +3201,42 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Swayz": {
+  "repo": "GreasyCratez/Swayz",
+  "owner": "GreasyCratez",
+  "description": "A stereo phaser, flanger and chorus on two circles, with its own rate and depth for the left and right sides, plus a circuit-bent page.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Swellz": {
+  "repo": "GreasyCratez/Swellz",
+  "owner": "GreasyCratez",
+  "description": "A magnetic-drum echo: four heads at musical ratios, twelve combinations, Echo / Repeat / Swell.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Swoopz": {
+  "repo": "GreasyCratez/Swoopz",
+  "owner": "GreasyCratez",
+  "description": "A treadle pitch pedal: sweep pitch from heel to toe across 23 shift, harmony and detune modes.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "DUCKTILAR-MPC/syncutor-sy-16": {
   "repo": "DUCKTILAR-MPC/syncutor-sy-16",
   "owner": "DUCKTILAR-MPC",
@@ -3012,8 +3284,12 @@
  "GreasyCratez/Tapewormz": {
   "repo": "GreasyCratez/Tapewormz",
   "owner": "GreasyCratez",
-  "description": "Tape machine with something living in it: six faces of dysfunction (Warble, Flutter, Dropout, Chewed, Drag, Possessed), Abuse, Speed, Age, Saturate and a Collar that holds the faces back.",
-  "topics": [],
+  "description": "A tape machine with something living in it: six faces of warble, flutter, dropout and drag.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 1,
   "license": "MIT"
  },
@@ -3099,16 +3375,24 @@
  "GreasyCratez/TireFirez": {
   "repo": "GreasyCratez/TireFirez",
   "owner": "GreasyCratez",
-  "description": "Pitch shifter set on fire: a delay-line shifter with Shift, Nightmare (clean, swarm, glitch, sub rumble), Smolder feedback, Stink lo-fi and Mix.",
-  "topics": [],
+  "description": "A delay-line pitch shifter gone wrong, with swarm, glitch and sub rumble modes, feedback and lo-fi grit.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/TouchEQ-8": {
   "repo": "GreasyCratez/TouchEQ-8",
   "owner": "GreasyCratez",
-  "description": "TouchEQ 8: 8-band touch EQ for standalone Akai MPCs",
-  "topics": [],
+  "description": "Eight-band parametric EQ with a live curve, spectrum analyser and touch-drag band points.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 1,
   "license": "MIT"
  },
@@ -3400,6 +3684,18 @@
   "stars": 1,
   "license": "MIT"
  },
+ "GreasyCratez/Widez": {
+  "repo": "GreasyCratez/Widez",
+  "owner": "GreasyCratez",
+  "description": "A stereo widener after a four-button 1980s pedal: antiphase BBD-style delays, plus a mid/side utility.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Wobblez": {
   "repo": "GreasyCratez/Wobblez",
   "owner": "GreasyCratez",
@@ -3424,6 +3720,18 @@
   "stars": 1,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/Wubz": {
+  "repo": "GreasyCratez/Wubz",
+  "owner": "GreasyCratez",
+  "description": "An LFO-swept resonant low-pass filter with tap or MPC tempo sync, an expression knob, drive, stereo width and a circuit-bent page.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "sd88me/mpc-vst-xenia": {
   "repo": "sd88me/mpc-vst-xenia",
   "owner": "sd88me",
@@ -3447,6 +3755,18 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Yakz": {
+  "repo": "GreasyCratez/Yakz",
+  "owner": "GreasyCratez",
+  "description": "An envelope filter and auto-wah: your playing sweeps a resonant filter, with Vowel and Formant voices that talk, a sidechain trigger and a circuit-bent page.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "swtdr34mz-afk/YR-1998": {
   "repo": "swtdr34mz-afk/YR-1998",
