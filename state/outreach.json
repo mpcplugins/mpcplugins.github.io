@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -105,6 +105,9 @@
   "biomassa": "2026-11-29",
   "burgerbarn": "baseline",
   "chighja": "2026-12-03",
+  "cjnolet": "2026-12-16",
+  "createdculture": "2026-12-16",
+  "cristobaldion": "2026-12-16",
   "djokenzi": "baseline",
   "djru5h": "2026-12-14",
   "dnkkit": "baseline",
@@ -451,6 +454,12 @@
     "rev-246"
    ],
    "since": "2026-11-23"
+  },
+  "createdculture": {
+   "plugins": [
+    "megazfmz"
+   ],
+   "since": "2026-12-16"
   },
   "dnkkit": {
    "plugins": [
@@ -945,6 +954,7 @@
   "mates": "2026-12-08",
   "matrixverb": "2026-11-19",
   "md-glitch": "2026-11-29",
+  "megazfmz": "2026-12-16",
   "melodist": "2026-12-08",
   "mem-purge": "2026-11-29",
   "meowsynth": "baseline",

@@ -68,7 +68,7 @@
   "owner": "sd88me",
   "description": "An accurate, circuit-modelled, hardware matched 303 voice for the Akai MPC and Force standalone, as a native VST2 plugin.",
   "topics": [],
-  "stars": 3,
+  "stars": 4,
   "license": "AGPL-3.0"
  },
  "alittlesound/akaiplugins": {
@@ -377,18 +377,6 @@
   "stars": 1,
   "license": "MIT"
  },
- "GreasyCratez/Chirpz": {
-  "repo": "GreasyCratez/Chirpz",
-  "owner": "GreasyCratez",
-  "description": "Scratches your own track in time with the MPC, playing 16 classic scratch patterns over the last beat or bar.",
-  "topics": [
-   "akai-mpc",
-   "mpc-plugin",
-   "vst2"
-  ],
-  "stars": 0,
-  "license": "MIT"
- },
  "dollaman04-lgtm/Chop-Key": {
   "repo": "dollaman04-lgtm/Chop-Key",
   "owner": "dollaman04-lgtm",
@@ -532,7 +520,7 @@
  "biloo77-cell/mpc-vst-costello-reverb": {
   "repo": "biloo77-cell/mpc-vst-costello-reverb",
   "owner": "biloo77-cell",
-  "description": "Costello Reverb (AudioKit/Soundpipe revsc) ported to Akai MPC OS as a VST2 insert effect",
+  "description": "Really versatile and simple reverb for Akai MPC OS, based on Sean Costello's reverbsc (Csound, Soundpipe, AudioKit's CostelloReverb), totally reshaped to be smoother, from tiny rooms to endless tails, with a duck function to keep it clean and efficient in a mix.",
   "topics": [],
   "stars": 0,
   "license": "LGPL-2.1"
@@ -821,7 +809,7 @@
   "owner": "swtdr34mz-afk",
   "description": "ASMR",
   "topics": [],
-  "stars": 18,
+  "stars": 19,
   "license": "MPL-2.0"
  },
  "Luminous-Works/mpc-vst-Dust-87": {
@@ -928,6 +916,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "cjnolet/fatstack-mpc": {
+  "repo": "cjnolet/fatstack-mpc",
+  "owner": "cjnolet",
+  "description": "Make your leads bigger, your bass hit harder, and your drums demand attention. Fatstack adds body, punch, and attitude to put your sound front and center.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "zay2001-beatsbylonza/FEED-ME": {
   "repo": "zay2001-beatsbylonza/FEED-ME",
   "owner": "zay2001-beatsbylonza",
@@ -957,7 +953,7 @@
   "owner": "sunskiefer",
   "description": "FM1 has a VCV RACK2 emu open source. Now we can run FM1 firmware's inside the force!!",
   "topics": [],
-  "stars": 9,
+  "stars": 10,
   "license": "GPL-3.0"
  },
  "GreasyCratez/FoundAndLost": {
@@ -1013,7 +1009,7 @@
   "owner": "ModConcepts",
   "description": "Friends is another modular concept for the MPC. 2x CEM3340 oscillators, analog-style wavefolder, switchable WASP / SEM filter with fun generative sequencing and a eurorack inspired Echo",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "NOASSERTION"
  },
  "leonardoMirabal/frodhes": {
@@ -1034,7 +1030,7 @@
    "vibraphone",
    "vst-plugin"
   ],
-  "stars": 21,
+  "stars": 22,
   "license": "GPL-3.0"
  },
  "djru5h/FXpander": {
@@ -1214,7 +1210,7 @@
   "owner": "swtdr34mz-afk",
   "description": "ART RTL ZDF",
   "topics": [],
-  "stars": 6,
+  "stars": 7,
   "license": "MPL-2.0"
  },
  "GreasyCratez/Hauntz": {
@@ -1479,6 +1475,14 @@
   "stars": 1,
   "license": "MIT"
  },
+ "cristobaldion/lofi-to-hifi-beat-tape-mpc": {
+  "repo": "cristobaldion/lofi-to-hifi-beat-tape-mpc",
+  "owner": "cristobaldion",
+  "description": "LoFi-to-HiFi Beat-Tape: free effect plugin for Akai MPC by Chris (Cristobal) Dion (releases only)",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "sunskiefer/Loop-SaboteurXXL": {
   "repo": "sunskiefer/Loop-SaboteurXXL",
   "owner": "sunskiefer",
@@ -1672,6 +1676,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "createdculture/megazfmz": {
+  "repo": "createdculture/megazfmz",
+  "owner": "createdculture",
+  "description": "MegazFMz: 12-voice dual-OPN2-style 4-operator FM synth plugin for Akai Force and MPC (Granular Drift)",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "keremimo/mpc-vst-melodee-chip": {
   "repo": "keremimo/mpc-vst-melodee-chip",
   "owner": "keremimo",
@@ -1708,14 +1720,6 @@
   "repo": "lichthaus/mpc-vst-mem-purge",
   "owner": "lichthaus",
   "description": "Mem Purge: frees the RAM the Akai MPC app (MPC OS 3.10.1, Gen2) loses to old plugin skin images. VST2 for MPC standalone.",
-  "topics": [],
-  "stars": 0,
-  "license": "MIT"
- },
- "DoctorDisco92/metaldude": {
-  "repo": "DoctorDisco92/metaldude",
-  "owner": "DoctorDisco92",
-  "description": "Rockman X100 style insert effect for Akai MPC / Force: four amp voices, BBD chorus, noise gate, strobe tuner, plate reverb and dual-tap delay.",
   "topics": [],
   "stars": 0,
   "license": "MIT"
@@ -1789,7 +1793,7 @@
   "owner": "michaelmenesescs",
   "description": "Generative acid sequencer that runs on its own clock, so it keeps playing in the background.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "NOASSERTION"
  },
  "sd88me/mpc-vst-model72": {
@@ -1873,7 +1877,7 @@
   "owner": "sttm",
   "description": "Four-loop live looper for MPC Standalone: beat/bar-quantized recording up to 32 bars, overdub, host tempo sync, pitch-preserving Warp, undo and separate WAV exports. Gen1/Gen2 builds; MPC OS 3.10.1+.",
   "topics": [],
-  "stars": 3,
+  "stars": 4,
   "license": "MIT"
  },
  "3dthc/MPC-MIDI-Converter": {
@@ -2062,8 +2066,13 @@
  "dreamstaticsounds/Noisestorm": {
   "repo": "dreamstaticsounds/Noisestorm",
   "owner": "dreamstaticsounds",
-  "description": "Noisestorm is a three-layer multitimbral noise synthesizer with a twist.",
-  "topics": [],
+  "description": "A 3-layer noisetable synthesizer for MPC OS. Drop raw files into its noisetables folder and play them as scrolling noisetables with per-side shaping and stretching, 3 envelopes, 2 filters, an 8-slot matrix, 4 LFOs, and 8 effects (distortion, bitcrush, ring mod, pitch, comb, freq, stereo delay with R/L split, and a stereo widener) per layer.",
+  "topics": [
+   "multitimbral",
+   "noise",
+   "synthesizer",
+   "wavetable-synthesizer"
+  ],
   "stars": 0,
   "license": "GPL-3.0"
  },
@@ -2279,6 +2288,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "timomacquis/pi3piX-MPC": {
+  "repo": "timomacquis/pi3piX-MPC",
+  "owner": "timomacquis",
+  "description": "π3piX, six-voice polysynth for Akai Force, inspired by the Roland JX-3P",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "timomacquis/piAMB-MPC": {
   "repo": "timomacquis/piAMB-MPC",
@@ -2553,7 +2570,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "GreasyCratez/QuadBank": {
