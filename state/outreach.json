@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -170,6 +170,7 @@
   "saustin2010": "baseline",
   "sd88me": "baseline",
   "shhQuiet": "2026-11-19",
+  "simonflore": "2026-12-17",
   "somogyimarketing-ux": "2026-12-03",
   "stampman3000-jpg": "baseline",
   "stefaanos": "2026-12-14",
@@ -277,7 +278,8 @@
   },
   "Fmoop": {
    "plugins": [
-    "mewdyfx"
+    "mewdyfx",
+    "creaturesx8"
    ],
    "since": "2026-12-14"
   },
@@ -832,6 +834,7 @@
   "corruptz": "2026-12-11",
   "costello-reverb": "2026-11-23",
   "crate-digger": "2026-11-24",
+  "creaturesx8": "2026-12-17",
   "crushz": "2026-12-15",
   "csxxl": "baseline",
   "ctrl-brick": "2026-12-06",

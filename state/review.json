@@ -41,7 +41,7 @@
   {
    "repo": "esazhin/musiccat-mpc",
    "name": "Catalog Sync",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "why": [
     "risky functions: web server"
    ]
@@ -65,7 +65,7 @@
   {
    "repo": "swtdr34mz-afk/ARIA",
    "name": "CRUISE",
-   "version": "2.1.14",
+   "version": "2.1.18",
    "why": [
     "same plugin ID as swtdr34mz-afk-cruise (maybe a copy)"
    ]
@@ -73,7 +73,7 @@
   {
    "repo": "swtdr34mz-afk/CRUISE",
    "name": "CRUISE",
-   "version": "2.1.14",
+   "version": "2.1.18",
    "why": [
     "same plugin ID as cruise (maybe a copy)"
    ]
@@ -129,7 +129,7 @@
   {
    "repo": "swtdr34mz-afk/F1VE",
    "name": "F1VE",
-   "version": "1.10.23",
+   "version": "1.10.25",
    "why": [
     "same plugin ID as swtdr34mz-afk-f1ve (maybe a copy)"
    ]
@@ -137,7 +137,7 @@
   {
    "repo": "swtdr34mz-afk/FAKE5",
    "name": "F1VE",
-   "version": "1.10.23",
+   "version": "1.10.25",
    "why": [
     "same plugin ID as f1ve (maybe a copy)"
    ]
@@ -237,7 +237,7 @@
   {
    "repo": "simonflore/live-os",
    "name": "Live OS Launcher",
-   "version": "0.3.1",
+   "version": "0.4.0",
    "why": [
     "risky functions: internet, loads code, runs programs, system changes"
    ]
@@ -285,7 +285,7 @@
   {
    "repo": "DoctorDisco92/metaldude",
    "name": "MetalGuy",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "why": [
     "same plugin ID as doctordisco92-metalguy (maybe a copy)"
    ]
@@ -293,7 +293,7 @@
   {
    "repo": "DoctorDisco92/metalguy",
    "name": "MetalGuy",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "why": [
     "same plugin ID as metalguy (maybe a copy)"
    ]
@@ -339,6 +339,14 @@
    ]
   },
   {
+   "repo": "dnkkit/MPC-CHORD-TRACK",
+   "name": "MPC CHORD TRACK 2",
+   "version": "2.0.0",
+   "why": [
+    "risky functions: runs programs, stops programs"
+   ]
+  },
+  {
    "repo": "stampman3000-jpg/mpc-clip-bridge",
    "name": "MPC Clip Bridge",
    "version": "1.5.0",
@@ -358,7 +366,7 @@
   {
    "repo": "bigdoodah/mpc-dj",
    "name": "MPC DJ",
-   "version": "1.4.1",
+   "version": "1.5.0",
    "why": [
     "risky functions: loads code, runs programs, stops programs"
    ]
@@ -466,7 +474,7 @@
   {
    "repo": "jhirn/mpc-sidekick",
    "name": "MPC Sidekick",
-   "version": "0.2.0-beta",
+   "version": "0.3.0",
    "why": [
     "risky functions: runs programs",
     "installer does: remounts system read-write"
@@ -574,7 +582,7 @@
   {
    "repo": "swtdr34mz-afk/PEEK",
    "name": "PIPAPO",
-   "version": "1.8.12",
+   "version": "1.8.15",
    "why": [
     "same plugin ID as swtdr34mz-afk-pipapo (maybe a copy)"
    ]
@@ -582,7 +590,7 @@
   {
    "repo": "swtdr34mz-afk/PIPAPO",
    "name": "PIPAPO",
-   "version": "1.8.12",
+   "version": "1.8.15",
    "why": [
     "same plugin ID as pipapo (maybe a copy)"
    ]
@@ -623,7 +631,7 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager App",
-   "version": "2.5.0",
+   "version": "2.5.1",
    "why": [
     "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
@@ -632,7 +640,7 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager G2",
-   "version": "2.5.0",
+   "version": "2.5.1",
    "why": [
     "risky functions: internet, loads code, runs programs, web server"
    ]

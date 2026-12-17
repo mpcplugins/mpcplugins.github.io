@@ -31,6 +31,14 @@
   "stars": 1,
   "license": "AGPL-3.0"
  },
+ "cristobaldion/436c-comp-mpc": {
+  "repo": "cristobaldion/436c-comp-mpc",
+  "owner": "cristobaldion",
+  "description": "436C Comp: free effect plugin for Akai MPC by Chris (Cristobal) Dion (releases only)",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "michaelmenesescs/mpc-schwung-ports": {
   "repo": "michaelmenesescs/mpc-schwung-ports",
   "owner": "michaelmenesescs",
@@ -60,7 +68,7 @@
   "owner": "sd88me",
   "description": "A generative 303-style acid bassline sequencer for the Akai MPC OS",
   "topics": [],
-  "stars": 4,
+  "stars": 5,
   "license": "NOASSERTION"
  },
  "sd88me/mpc-vst-acid303": {
@@ -129,6 +137,14 @@
   "topics": [],
   "stars": 0,
   "license": "GPL-3.0"
+ },
+ "cristobaldion/apex-mpc": {
+  "repo": "cristobaldion/apex-mpc",
+  "owner": "cristobaldion",
+  "description": "APEX: free effect plugin for Akai MPC by Chris (Cristobal) Dion (releases only)",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "billbiggah-sudo/top-10-boards-mpc": {
   "repo": "billbiggah-sudo/top-10-boards-mpc",
@@ -214,6 +230,14 @@
   "topics": [],
   "stars": 4,
   "license": "MIT"
+ },
+ "sunskiefer/AXiS": {
+  "repo": "sunskiefer/AXiS",
+  "owner": "sunskiefer",
+  "description": "Inspired on expressive e touché but using your phone.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "GreasyCratez/Backspinz": {
   "repo": "GreasyCratez/Backspinz",
@@ -557,6 +581,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "Fmoop/CreaturesX8": {
+  "repo": "Fmoop/CreaturesX8",
+  "owner": "Fmoop",
+  "description": "Eight Creatures. Infinite Sound. A stereo multi-FX plugin by FMooP.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "GreasyCratez/Crushz": {
   "repo": "GreasyCratez/Crushz",
   "owner": "GreasyCratez",
@@ -626,7 +658,7 @@
   "owner": "sd88me",
   "description": "Dexed (DX7) native VST2 plugin port for Akai MPC OS / Force",
   "topics": [],
-  "stars": 15,
+  "stars": 16,
   "license": "GPL-3.0"
  },
  "sunskiefer/DINXXL": {
@@ -1033,6 +1065,14 @@
   "stars": 22,
   "license": "GPL-3.0"
  },
+ "cristobaldion/fusion-mpc": {
+  "repo": "cristobaldion/fusion-mpc",
+  "owner": "cristobaldion",
+  "description": "Fusion: free effect plugin for Akai MPC by Chris (Cristobal) Dion (releases only)",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "djru5h/FXpander": {
   "repo": "djru5h/FXpander",
   "owner": "djru5h",
@@ -1041,12 +1081,28 @@
   "stars": 1,
   "license": "MIT"
  },
+ "cristobaldion/g-force-384-mpc": {
+  "repo": "cristobaldion/g-force-384-mpc",
+  "owner": "cristobaldion",
+  "description": "G-Force 384: free effect plugin for Akai MPC by Chris (Cristobal) Dion (releases only)",
+  "topics": [],
+  "stars": 1,
+  "license": "NOASSERTION"
+ },
  "sunskiefer/GAIAXXL": {
   "repo": "sunskiefer/GAIAXXL",
   "owner": "sunskiefer",
   "description": "Virtual-analog synth for Akai Force / MPC OS, modelled on the discontinued Roland GAIA SH-01. Every voice was played one by one on the original and rebuilt in new code from open-source SDKs. Not affiliated with Roland.GAIA and Roland are trademarks of Roland Corporation. This project is an independent recreation and is not a Rolands product ",
   "topics": [],
   "stars": 1,
+  "license": "NOASSERTION"
+ },
+ "cristobaldion/gamma-specter-equalizer-mpc": {
+  "repo": "cristobaldion/gamma-specter-equalizer-mpc",
+  "owner": "cristobaldion",
+  "description": "Gamma Specter Equalizer: free effect plugin for Akai MPC by Chris (Cristobal) Dion (releases only)",
+  "topics": [],
+  "stars": 0,
   "license": "NOASSERTION"
  },
  "GreasyCratez/Gatez": {
@@ -1099,6 +1155,14 @@
   "description": "Glass Spheres: a random sampler after Mutable Instruments Marbles for Akai MPC standalone, MIDI or MPC X CV out",
   "topics": [],
   "stars": 1,
+  "license": "NOASSERTION"
+ },
+ "cristobaldion/gold-tube-mpc": {
+  "repo": "cristobaldion/gold-tube-mpc",
+  "owner": "cristobaldion",
+  "description": "Gold Tube: free effect plugin for Akai MPC by Chris (Cristobal) Dion (releases only)",
+  "topics": [],
+  "stars": 0,
   "license": "NOASSERTION"
  },
  "GreasyCratez/Goldz": {
@@ -1400,7 +1464,7 @@
   "owner": "sd88me",
   "description": "JV-880 Emulator VST Plugin for MPC OS",
   "topics": [],
-  "stars": 22,
+  "stars": 23,
   "license": "NOASSERTION"
  },
  "jacob-sabella/mpc-vst-keyscope": {
@@ -1727,7 +1791,7 @@
  "Fmoop/MewdyFX": {
   "repo": "Fmoop/MewdyFX",
   "owner": "Fmoop",
-  "description": "Stereo multi-effects pedalboard with 46 models for MPC and Force",
+  "description": "Free stereo multi-effects pedalboard for Akai MPC, Force and MPC Desktop (Windows x64). 8 effects, 46 models, animated controls and flexible routing. Built with Akai MPC Plugin Builder SDK 1.2. Tested on firmware 3.11.0.",
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
@@ -1796,6 +1860,14 @@
   "stars": 1,
   "license": "NOASSERTION"
  },
+ "cristobaldion/model-1081-eq-mpc": {
+  "repo": "cristobaldion/model-1081-eq-mpc",
+  "owner": "cristobaldion",
+  "description": "Model 1081 EQ: free effect plugin for Akai MPC by Chris (Cristobal) Dion (releases only)",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "sd88me/mpc-vst-model72": {
   "repo": "sd88me/mpc-vst-model72",
   "owner": "sd88me",
@@ -1825,7 +1897,7 @@
   "owner": "sd88me",
   "description": "Monomodule One: the Monomachine's synth engine as an MPC OS instrument (Gen2; runs your own OS file)",
   "topics": [],
-  "stars": 26,
+  "stars": 27,
   "license": "AGPL-3.0"
  },
  "GreasyCratez/MoodRing": {
@@ -1856,10 +1928,10 @@
   "stars": 2,
   "license": "NOASSERTION"
  },
- "dnkkit/MPC-CHORD-TRACK": {
-  "repo": "dnkkit/MPC-CHORD-TRACK",
-  "owner": "dnkkit",
-  "description": "A chord track for standalone Akai MPC. Build a progression, choose voicings and bass notes, and drive instruments and arpeggiators over MIDI.",
+ "cristobaldion/mpc-ds-mpc": {
+  "repo": "cristobaldion/mpc-ds-mpc",
+  "owner": "cristobaldion",
+  "description": "MPC-DS: free effect plugin for Akai MPC by Chris (Cristobal) Dion (releases only)",
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
@@ -1918,6 +1990,14 @@
   "topics": [],
   "stars": 15,
   "license": "MIT"
+ },
+ "cristobaldion/mpl-1-mpc": {
+  "repo": "cristobaldion/mpl-1-mpc",
+  "owner": "cristobaldion",
+  "description": "MPL-1: free effect plugin for Akai MPC by Chris (Cristobal) Dion (releases only)",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "noahsoconnor/mpseejay": {
   "repo": "noahsoconnor/mpseejay",
@@ -2518,7 +2598,7 @@
   "owner": "swtdr34mz-afk",
   "description": "P6",
   "topics": [],
-  "stars": 11,
+  "stars": 12,
   "license": "MPL-2.0"
  },
  "sd88me/mpc-vst-profit8": {
@@ -2854,6 +2934,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "simonflore/live-os": {
+  "repo": "simonflore/live-os",
+  "owner": "simonflore",
+  "description": "Live OS: a live-performance system for the MPC Key 37 G2 (GPL-3.0-or-later)",
+  "topics": [],
+  "stars": 2,
+  "license": "GPL-3.0"
+ },
  "SamplingHigh/mpc-vst-setbfree": {
   "repo": "SamplingHigh/mpc-vst-setbfree",
   "owner": "SamplingHigh",
@@ -2996,6 +3084,14 @@
   "topics": [],
   "stars": 4,
   "license": "MIT"
+ },
+ "cristobaldion/space-time-continuum-mpc": {
+  "repo": "cristobaldion/space-time-continuum-mpc",
+  "owner": "cristobaldion",
+  "description": "Space-Time Continuum: free effect plugin for Akai MPC by Chris (Cristobal) Dion (releases only)",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "elizmita/davis-spectral-sidechain": {
   "repo": "elizmita/davis-spectral-sidechain",
@@ -3654,7 +3750,7 @@
   "owner": "CLVRK3",
   "description": "The Vital spectral-warping wavetable synth engine, running as a plugin on MPC standalone, built with the MPC Plugin SDK. It runs Vital's real engine, not a copy of it: the same oscillators, warps, filters, envelopes, LFOs, modulation matrix and effects. It plays .vital patches. Vital's GUI is not included because the MPC has no plugin windows. Inst",
   "topics": [],
-  "stars": 13,
+  "stars": 14,
   "license": "GPL-3.0"
  },
  "GreasyCratez/Warpz": {
@@ -3690,7 +3786,7 @@
   "owner": "sd88me",
   "description": "Weasel-208: circuit-modelled west coast synth voice (after the Buchla 208 Music Easel) as a native Akai MPC plugin",
   "topics": [],
-  "stars": 4,
+  "stars": 5,
   "license": "AGPL-3.0"
  },
  "GreasyCratez/Weepz": {
