@@ -2,43 +2,6 @@
  "note": "Found by our search but NOT live, with the reason. To publish one anyway, add its repo to overrides.json add_repos.",
  "plugins": [
   {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "A C 3 BASS",
-   "version": "1.3.3",
-   "why": [
-    "risky functions: internet, runs programs, stops programs, system changes, web server"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "AC27",
-   "version": "1.4.2",
-   "why": [
-    "failed the file check: needs a newer system library (glibc 2.39) than MPC OS has",
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "AC3child 670",
-   "version": "1.2.0",
-   "why": [
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "Cadence",
-   "version": "1.0.0",
-   "why": [
-    "failed the file check: needs a newer system library (glibc 2.39) than MPC OS has",
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
-   ]
-  },
-  {
    "repo": "esazhin/musiccat-mpc",
    "name": "Catalog Sync",
    "version": "0.1.1",
@@ -129,7 +92,7 @@
   {
    "repo": "swtdr34mz-afk/F1VE",
    "name": "F1VE",
-   "version": "1.10.25",
+   "version": "1.10.27",
    "why": [
     "same plugin ID as swtdr34mz-afk-f1ve (maybe a copy)"
    ]
@@ -137,7 +100,7 @@
   {
    "repo": "swtdr34mz-afk/FAKE5",
    "name": "F1VE",
-   "version": "1.10.25",
+   "version": "1.10.27",
    "why": [
     "same plugin ID as f1ve (maybe a copy)"
    ]
@@ -156,16 +119,6 @@
    "version": "0.2.1",
    "why": [
     "failed the file check: no MPC plugin library (ARM .so) found inside",
-    "download pulled by the safety check"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/Glass-Ceiling-MPC",
-   "name": "Glass Ceiling",
-   "version": "1.0.1",
-   "why": [
-    "failed the file check: needs a newer system library (glibc 2.39) than MPC OS has",
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
     "download pulled by the safety check"
    ]
   },
@@ -207,15 +160,6 @@
    "version": "1.2.0",
    "why": [
     "risky functions: loads code, runs programs"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "LA 2A",
-   "version": "1.2.0",
-   "why": [
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
    ]
   },
   {
@@ -285,7 +229,7 @@
   {
    "repo": "DoctorDisco92/metaldude",
    "name": "MetalGuy",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "why": [
     "same plugin ID as doctordisco92-metalguy (maybe a copy)"
    ]
@@ -293,7 +237,7 @@
   {
    "repo": "DoctorDisco92/metalguy",
    "name": "MetalGuy",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "why": [
     "same plugin ID as metalguy (maybe a copy)"
    ]
@@ -317,7 +261,7 @@
   {
    "repo": "open-mpc/modularmpc",
    "name": "ModularMPC",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "why": [
     "same plugin ID as open-mpc-modularmpc (maybe a copy)"
    ]
@@ -325,7 +269,7 @@
   {
    "repo": "open-mpc/ModularMPC",
    "name": "ModularMPC",
-   "version": "1.1.0",
+   "version": "1.2.0",
    "why": [
     "same plugin ID as modularmpc (maybe a copy)"
    ]
@@ -474,7 +418,7 @@
   {
    "repo": "jhirn/mpc-sidekick",
    "name": "MPC Sidekick",
-   "version": "0.3.0",
+   "version": "0.4.0",
    "why": [
     "risky functions: runs programs",
     "installer does: remounts system read-write"
@@ -640,19 +584,9 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager G2",
-   "version": "2.5.1",
+   "version": "2.5.3",
    "why": [
     "risky functions: internet, loads code, runs programs, web server"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "Portico II Channel",
-   "version": "1.0.0",
-   "why": [
-    "failed the file check: needs a newer system library (glibc 2.39) than MPC OS has",
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
    ]
   },
   {
@@ -661,24 +595,6 @@
    "version": "1.5.0",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "PQ 1A",
-   "version": "1.2.2",
-   "why": [
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "Ransom",
-   "version": "2.0.2",
-   "why": [
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
    ]
   },
   {
@@ -738,25 +654,6 @@
    ]
   },
   {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "Sunburst Guitar",
-   "version": "1.1.1",
-   "why": [
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "Sunkissed",
-   "version": "1.4.2",
-   "why": [
-    "failed the file check: needs a newer system library (glibc 2.39) than MPC OS has",
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
-   ]
-  },
-  {
    "repo": "sunskiefer/SurgeXXL",
    "name": "SurgeXXL",
    "version": "0.2.0",
@@ -773,16 +670,6 @@
    ]
   },
   {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "SYNTHX MPC",
-   "version": "1.1.0",
-   "why": [
-    "failed the file check: needs a newer system library (glibc 2.39) than MPC OS has",
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
-   ]
-  },
-  {
    "repo": "Safian/SynthyBoy",
    "name": "SynthyBoy",
    "version": "0.1.0-alpha",
@@ -791,19 +678,9 @@
    ]
   },
   {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "Syrus",
-   "version": "1.2.0",
-   "why": [
-    "failed the file check: needs a newer system library (glibc 2.39) than MPC OS has",
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
-   ]
-  },
-  {
    "repo": "stampman3000-jpg/trackboy",
    "name": "TrackBoy",
-   "version": "1.1.1",
+   "version": "1.2.0",
    "why": [
     "risky functions: internet, loads code"
    ]
@@ -824,14 +701,6 @@
    "version": "0.10.7",
    "why": [
     "risky functions: web server"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "Valhalla",
-   "version": "1.1.11",
-   "why": [
-    "risky functions: internet, runs programs, stops programs, system changes, web server"
    ]
   },
   {
@@ -864,34 +733,6 @@
    "version": "0.1.1",
    "why": [
     "same plugin ID as vd-tube-eq (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "Vocal Aid MPC",
-   "version": "1.0.1",
-   "why": [
-    "failed the file check: needs a newer system library (glibc 2.39) than MPC OS has",
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "VT Compressor",
-   "version": "1.2.3",
-   "why": [
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
-   ]
-  },
-  {
-   "repo": "kuhlenbergtv/AC3-Gen-1-Bundle",
-   "name": "VT27",
-   "version": "2.0.0",
-   "why": [
-    "risky functions: internet, runs programs, stops programs, system changes, web server",
-    "download pulled by the safety check"
    ]
   },
   {

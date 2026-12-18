@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -123,6 +123,7 @@
   "fastgbeats-cmd": "2026-11-21",
   "frere12": "baseline",
   "fullbann": "baseline",
+  "garrettw472": "2026-12-18",
   "gmorb": "baseline",
   "gonziWeb": "2026-11-26",
   "guerrillamilliano": "2026-12-14",
@@ -378,7 +379,10 @@
     "swoopz",
     "widez",
     "wubz",
-    "yakz"
+    "yakz",
+    "juicez",
+    "palettz",
+    "wavez"
    ],
    "since": "2026-11-29"
   },
@@ -921,6 +925,7 @@
   "jamiro": "2026-11-23",
   "jc303-mpc": "baseline",
   "jn-106": "baseline",
+  "juicez": "2026-12-18",
   "junkz": "2026-12-15",
   "jupe-6": "2026-12-06",
   "jv-880": "baseline",
@@ -1034,6 +1039,7 @@
   "overcast": "baseline",
   "overtimez": "2026-12-11",
   "padstep-16": "baseline",
+  "palettz": "2026-12-18",
   "phase": "2026-11-19",
   "phatz": "2026-12-15",
   "phone": "2026-11-19",
@@ -1159,6 +1165,7 @@
   "warm-front-compressor": "2026-11-23",
   "warpline": "baseline",
   "warpz": "2026-12-11",
+  "wavez": "2026-12-18",
   "wavrec": "2026-12-14",
   "weasel-208": "2026-12-09",
   "weepz": "2026-12-07",
