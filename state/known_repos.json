@@ -47,14 +47,6 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
- "Tinythingz/The-8bit-Schmitter": {
-  "repo": "Tinythingz/The-8bit-Schmitter",
-  "owner": "Tinythingz",
-  "description": "Complex drone synth - based on COSM Chips: 2x NAND gates, 1x 4093 Ocillator, 1x twin-555 timer, 2x 4017 shiftregisters",
-  "topics": [],
-  "stars": 5,
-  "license": "MIT"
- },
  "sd88me/mpc-vst-TR-MPC": {
   "repo": "sd88me/mpc-vst-TR-MPC",
   "owner": "sd88me",
@@ -62,6 +54,14 @@
   "topics": [],
   "stars": 4,
   "license": "GPL-3.0"
+ },
+ "Tinythingz/The-8bit-Schmitter": {
+  "repo": "Tinythingz/The-8bit-Schmitter",
+  "owner": "Tinythingz",
+  "description": "Complex drone synth - based on COSM Chips: 2x NAND gates, 1x 4093 Ocillator, 1x twin-555 timer, 2x 4017 shiftregisters",
+  "topics": [],
+  "stars": 5,
+  "license": "MIT"
  },
  "sd88me/mpc-vst-acid": {
   "repo": "sd88me/mpc-vst-acid",
@@ -86,6 +86,14 @@
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
+ },
+ "mmiroshnikov/mpc-airwindows": {
+  "repo": "mmiroshnikov/mpc-airwindows",
+  "owner": "mmiroshnikov",
+  "description": "Airwindows ZLowpass2 (MIT), as an MPC insert effect.",
+  "topics": [],
+  "stars": 3,
+  "license": "MIT"
  },
  "sxbox6621-oss/AjavLimiterMB": {
   "repo": "sxbox6621-oss/AjavLimiterMB",
@@ -1495,6 +1503,22 @@
   "stars": 0,
   "license": null
  },
+ "enorrmann/mpc-vst-helm": {
+  "repo": "enorrmann/mpc-vst-helm",
+  "owner": "enorrmann",
+  "description": "The zip's INSTALL.md has the manual steps and the uninstall command. Running the installer again upgrades in place. After replacing the plugin file on a running device, remove and re-insert the plugin on any track that uses it.",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
+ "Lewinator56/mpc-vst-helm": {
+  "repo": "Lewinator56/mpc-vst-helm",
+  "owner": "Lewinator56",
+  "description": "A port of the helm virtual synthesizer by Matt Tytel for the akai MPC",
+  "topics": [],
+  "stars": 1,
+  "license": "GPL-3.0"
+ },
  "Eurikon/mpc-vst-plugins": {
   "repo": "Eurikon/mpc-vst-plugins",
   "owner": "Eurikon",
@@ -2031,6 +2055,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "mcardonaserrano/meowsynth-mpc": {
+  "repo": "mcardonaserrano/meowsynth-mpc",
+  "owner": "mcardonaserrano",
+  "description": "knobster's MeowSynth rebuilt as a native Akai MPC OS plugin (mpc-vst-plugins), with the original's look and the meowing cat",
+  "topics": [],
+  "stars": 1,
+  "license": "MIT"
+ },
  "DoctorDisco92/metalguy": {
   "repo": "DoctorDisco92/metalguy",
   "owner": "DoctorDisco92",
@@ -2366,6 +2398,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "veltrea/syn-neko-punch": {
+  "repo": "veltrea/syn-neko-punch",
+  "owner": "veltrea",
+  "description": "Syn Neko Punch: a synth plug-in for Akai MPC",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "biloo77-cell/mpc-vst-nepenthe": {
   "repo": "biloo77-cell/mpc-vst-nepenthe",
   "owner": "biloo77-cell",
@@ -2659,7 +2699,7 @@
   "owner": "chlfeijao",
   "description": "Criação / Created by: Carlos H L Feijão (Synth Patch Vault)",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "NOASSERTION"
  },
  "audiomyweb/rubikod-xtrim": {
@@ -3311,6 +3351,19 @@
   "stars": 0,
   "license": "MIT"
  },
+ "saustin2010/mpc-vst-drum-map": {
+  "repo": "saustin2010/mpc-vst-drum-map",
+  "owner": "saustin2010",
+  "description": "Drum Map: a topographic drum sequencer that plays a drum track from MPC's clock, from Émilie Gillet's open-source Grids. A native VST2 plugin with its own touchscreen skin for MPC OS standalone devices.",
+  "topics": [
+   "akai-mpc",
+   "mpc",
+   "mpc-vst-plugins",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
  "saustin2010/mpc-vst-dual-slope": {
   "repo": "saustin2010/mpc-vst-dual-slope",
   "owner": "saustin2010",
@@ -3602,6 +3655,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "jasonnicklaus1980-coder/SP12002.0Revision": {
+  "repo": "jasonnicklaus1980-coder/SP12002.0Revision",
+  "owner": "jasonnicklaus1980-coder",
+  "description": "SP1200 Inspired MPC Plugin Standalone",
+  "topics": [],
+  "stars": 5,
+  "license": null
+ },
  "cristobaldion/space-time-continuum-mpc": {
   "repo": "cristobaldion/space-time-continuum-mpc",
   "owner": "cristobaldion",
@@ -3736,6 +3797,14 @@
   "description": "StepFX: a step-sequenced multi-effect for Akai MPC standalone (ARM VST2, Gen1 and Gen2). 8 effect lanes - X-Loop, Loop, Reverse, Stutter, Crush, Filter, Gate, Delay - on a 32-step grid that follows the project tempo, with a filter mod row, swing, random patterns and 32 presets.",
   "topics": [],
   "stars": 0,
+  "license": "MIT"
+ },
+ "djokenzi/steprunner-8": {
+  "repo": "djokenzi/steprunner-8",
+  "owner": "djokenzi",
+  "description": "8-track, 64-step sequencer plugin for Akai MPC standalone",
+  "topics": [],
+  "stars": 2,
   "license": "MIT"
  },
  "jacob-sabella/mpc-vst-stompbox": {
@@ -4008,6 +4077,19 @@
    "vst2"
   ],
   "stars": 0,
+  "license": "NOASSERTION"
+ },
+ "saustin2010/mpc-vst-modal-voice": {
+  "repo": "saustin2010/mpc-vst-modal-voice",
+  "owner": "saustin2010",
+  "description": "Modal Voice: a modal synthesis voice you bow, blow and strike, with 12 presets, from Émilie Gillet's open-source Elements. A native VST2 plugin with its own touchscreen skin for MPC OS standalone devices.",
+  "topics": [
+   "akai-mpc",
+   "mpc",
+   "mpc-vst-plugins",
+   "vst2"
+  ],
+  "stars": 1,
   "license": "NOASSERTION"
  },
  "saustin2010/mpc-vst-monksynth": {

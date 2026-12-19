@@ -12,7 +12,7 @@
   {
    "repo": "sd88me/mpc-vst-cratedigger",
    "name": "Crate Digger",
-   "version": "2.2.4",
+   "version": "2.2.5",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
    ]
@@ -36,7 +36,7 @@
   {
    "repo": "sd88me/mpc-vst-daemon",
    "name": "Daemon",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "why": [
     "risky functions: internet, loads code"
    ]
@@ -88,6 +88,14 @@
    "why": [
     "failed the file check: no MPC plugin library (ARM .so) found inside",
     "download pulled by the safety check"
+   ]
+  },
+  {
+   "repo": "macdigi/force-link-audio",
+   "name": "Force Link Audio",
+   "version": "1.1.0",
+   "why": [
+    "risky functions: runs programs, web server"
    ]
   },
   {
@@ -157,7 +165,7 @@
   {
    "repo": "sd88me/mpc-vst-machinedrum",
    "name": "Machinemodule",
-   "version": "1.0.5",
+   "version": "1.0.6",
    "why": [
     "risky functions: loads code, runs programs"
    ]
@@ -176,6 +184,14 @@
    "version": "0.4.1",
    "why": [
     "same plugin ID as machinemodule-tap (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "mmiroshnikov/mpc-maschine-group",
+   "name": "Maschine Group",
+   "version": "1.0.0",
+   "why": [
+    "risky functions: loads code, runs programs"
    ]
   },
   {
@@ -813,6 +829,15 @@
    ]
   },
   {
+   "repo": "jasonnicklaus1980-coder/Roland-MV-Inspired-MPC-Plugin",
+   "name": "Roland MV MPC Plugin",
+   "version": "0.3.2",
+   "why": [
+    "failed the file check: no MPC plugin library (ARM .so) found inside",
+    "download pulled by the safety check"
+   ]
+  },
+  {
    "repo": "domjancik/schema-mpc",
    "name": "schema input",
    "version": "0.1.0",
@@ -932,7 +957,7 @@
   {
    "repo": "sd88me/mpc-vst-welle",
    "name": "Welle",
-   "version": "0.3.1",
+   "version": "0.3.2",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
    ]
