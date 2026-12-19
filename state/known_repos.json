@@ -79,6 +79,14 @@
   "stars": 4,
   "license": "AGPL-3.0"
  },
+ "veltrea/acid-line": {
+  "repo": "veltrea/acid-line",
+  "owner": "veltrea",
+  "description": "Acid Line: a monophonic acid bass synth for Akai MPC",
+  "topics": [],
+  "stars": 1,
+  "license": "NOASSERTION"
+ },
  "alittlesound/akaiplugins": {
   "repo": "alittlesound/akaiplugins",
   "owner": "alittlesound",
@@ -236,7 +244,7 @@
   "owner": "sunskiefer",
   "description": "Inspired on expressive e touché but using your phone.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "NOASSERTION"
  },
  "GreasyCratez/Backspinz": {
@@ -318,6 +326,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "DoctorDisco92/box-of-80s": {
+  "repo": "DoctorDisco92/box-of-80s",
+  "owner": "DoctorDisco92",
+  "description": "An effect plugin for Akai MPC standalone hardware (built with the official MPC Plugin Builder SDK, MPC OS 3.10.1+), made with the MPC Key 37 (gen 1) in mind. Manufacturer: DoctorDisco92.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "quirkey/mpc-plugins": {
   "repo": "quirkey/mpc-plugins",
@@ -653,12 +669,20 @@
   "stars": 1,
   "license": "MIT"
  },
+ "veltrea/detonator": {
+  "repo": "veltrea/detonator",
+  "owner": "veltrea",
+  "description": "Detonator: a high-gain guitar amp simulator for Akai MPC",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "sd88me/mpc-vst-dx7": {
   "repo": "sd88me/mpc-vst-dx7",
   "owner": "sd88me",
   "description": "Dexed (DX7) native VST2 plugin port for Akai MPC OS / Force",
   "topics": [],
-  "stars": 16,
+  "stars": 17,
   "license": "GPL-3.0"
  },
  "sunskiefer/DINXXL": {
@@ -726,7 +750,7 @@
   "owner": "swtdr34mz-afk",
   "description": "BLADE IV",
   "topics": [],
-  "stars": 7,
+  "stars": 8,
   "license": "MPL-2.0"
  },
  "biomassa/mpc-plugins": {
@@ -825,7 +849,7 @@
   "owner": "swtdr34mz-afk",
   "description": "ASMR",
   "topics": [],
-  "stars": 19,
+  "stars": 20,
   "license": "MPL-2.0"
  },
  "Luminous-Works/mpc-vst-Dust-87": {
@@ -1025,7 +1049,7 @@
   "owner": "ModConcepts",
   "description": "Friends is another modular concept for the MPC. 2x CEM3340 oscillators, analog-style wavefolder, switchable WASP / SEM filter with fun generative sequencing and a eurorack inspired Echo",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "NOASSERTION"
  },
  "leonardoMirabal/frodhes": {
@@ -1250,7 +1274,7 @@
   "owner": "swtdr34mz-afk",
   "description": "ART RTL ZDF",
   "topics": [],
-  "stars": 7,
+  "stars": 8,
   "license": "MPL-2.0"
  },
  "GreasyCratez/Hauntz": {
@@ -1367,6 +1391,18 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/Isotopez": {
+  "repo": "GreasyCratez/Isotopez",
+  "owner": "GreasyCratez",
+  "description": "A waveshaping bit crusher with sample-rate and bit-depth reduction and 512 wavetables that bend the waveform itself.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "sd88me/mpc-vst-jade": {
   "repo": "sd88me/mpc-vst-jade",
   "owner": "sd88me",
@@ -1468,7 +1504,7 @@
   "owner": "veltrea",
   "description": "Khaki Synth: a Synth1-style VST2 synth for the Akai MPC, built on the Oxo Synth2 engine (MIT)",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "NOASSERTION"
  },
  "HEADDRUMZ/HEADDRUMZ-KNOCK": {
@@ -1496,7 +1532,7 @@
   "owner": "swtdr34mz-afk",
   "description": "Sub",
   "topics": [],
-  "stars": 7,
+  "stars": 8,
   "license": "MPL-2.0"
  },
  "sunskiefer/BUSTEDXXL": {
@@ -1620,7 +1656,7 @@
   "owner": "sunskiefer",
   "description": "The Sonic Potions + Erica Synths LXR-02 drum machine, modded, as a plugin instrument for the Akai Force / MPC: the whole panel on one page, LXR02Open’s voices, randomizers and the Hrtl DLC presets.",
   "topics": [],
-  "stars": 10,
+  "stars": 11,
   "license": "NOASSERTION"
  },
  "sunskiefer/LXRXXL-BAZZLINE": {
@@ -1885,7 +1921,7 @@
   "owner": "sd88me",
   "description": "Monomodule One: the Monomachine's synth engine as an MPC OS instrument (Gen2; runs your own OS file)",
   "topics": [],
-  "stars": 27,
+  "stars": 29,
   "license": "AGPL-3.0"
  },
  "GreasyCratez/MoodRing": {
@@ -1915,6 +1951,18 @@
   "topics": [],
   "stars": 2,
   "license": "NOASSERTION"
+ },
+ "GreasyCratez/Mothz": {
+  "repo": "GreasyCratez/Mothz",
+  "owner": "GreasyCratez",
+  "description": "Four stereo granular loopers that record, overdub and scan each loop with its own XY pad.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "cristobaldion/mpc-2a-mpc": {
   "repo": "cristobaldion/mpc-2a-mpc",
@@ -2577,6 +2625,18 @@
   "stars": 3,
   "license": "MIT"
  },
+ "GreasyCratez/Prismz": {
+  "repo": "GreasyCratez/Prismz",
+  "owner": "GreasyCratez",
+  "description": "A four-module colour console of drive, movement, diffusion and texture effects, chained in any of 24 orders, with a gesture recorder and a capture looper.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "sunskiefer/PrLogueXXL": {
   "repo": "sunskiefer/PrLogueXXL",
   "owner": "sunskiefer",
@@ -2590,7 +2650,7 @@
   "owner": "swtdr34mz-afk",
   "description": "A 12-voice bi-timbral hybrid polysynth in the manner of the Prophet 12 desktop module, as a VST3 for Windows, the Mac and Linux, an AU for the Mac, an LV2 and a standalone app for Linux and the Mac, and a plugin for Akai MPC hardware. By swtdr34mz.",
   "topics": [],
-  "stars": 6,
+  "stars": 7,
   "license": "MPL-2.0"
  },
  "swtdr34mz-afk/PROBLEM-6-VST": {
@@ -2598,7 +2658,7 @@
   "owner": "swtdr34mz-afk",
   "description": "P6",
   "topics": [],
-  "stars": 12,
+  "stars": 13,
   "license": "MPL-2.0"
  },
  "sd88me/mpc-vst-profit8": {
@@ -2689,6 +2749,18 @@
   "stars": 2,
   "license": "MIT"
  },
+ "GreasyCratez/Randomizer": {
+  "repo": "GreasyCratez/Randomizer",
+  "owner": "GreasyCratez",
+  "description": "Generates a fresh four-track musical idea at the press of a button, with thirteen sound engines, Euclidean rhythms, seeded melodies and a mixer.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "stampman3000-jpg/mpc-recorder": {
   "repo": "stampman3000-jpg/mpc-recorder",
   "owner": "stampman3000-jpg",
@@ -2710,7 +2782,7 @@
   "owner": "swtdr34mz-afk",
   "description": "REV 8 & 16",
   "topics": [],
-  "stars": 8,
+  "stars": 9,
   "license": "MPL-2.0"
  },
  "GreasyCratez/Relapse": {
@@ -2782,6 +2854,18 @@
   "owner": "lichthaus",
   "description": "Revvy85: REV7-style 1985 digital reverb for Akai MPC Gen2, emulated hardware running your own V1.0 EPROM (not included)",
   "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Rexz": {
+  "repo": "GreasyCratez/Rexz",
+  "owner": "GreasyCratez",
+  "description": "A polyrhythmic modulator effect: four tempo-locked sections (vibrato, flanger, chorus or phaser; tremolo; auto-pan; filter), each with its own note division and LFO shape, so they lock into cross-rhythms.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 0,
   "license": "MIT"
  },
@@ -2907,7 +2991,7 @@
   "owner": "swtdr34mz-afk",
   "description": "A three-tone virtual analog synth in the spirit of the Roland GAIA SH-01, rebuilt as a modern trance machine: a VST3 for Windows and the Mac, an AU for the Mac and a standalone app. By swtdr34mz.",
   "topics": [],
-  "stars": 7,
+  "stars": 8,
   "license": "MPL-2.0"
  },
  "drj-io/SlowOps.Scratchivision": {
@@ -3049,6 +3133,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Sitarz": {
+  "repo": "GreasyCratez/Sitarz",
+  "owner": "GreasyCratez",
+  "description": "Electric-sitar effect with 13 sympathetic strings tuned to a key and scale, a drone footswitch, decay and a circuit-bent page. Experimental.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "esazhin/sixteen04": {
   "repo": "esazhin/sixteen04",
   "owner": "esazhin",
@@ -3113,11 +3209,35 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/Spacez": {
+  "repo": "GreasyCratez/Spacez",
+  "owner": "GreasyCratez",
+  "description": "Twelve reverb algorithms with ten knobs that change meaning per algorithm, freeze and a footswitch that steps through them.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "elizmita/davis-spectral-sidechain": {
   "repo": "elizmita/davis-spectral-sidechain",
   "owner": "elizmita",
   "description": "One-band sidechain dynamic EQ for Akai MPC standalone (VST2, MPC OS 3.x). Put SEND on any source (kick, snare, vocal...) and RECEIVE on any track (bass, pads, samples...): it makes room only at the chosen frequency and only while the source plays. SC peak finder, live curve, output spectrum, 32-bit float audio.",
   "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Sporez": {
+  "repo": "GreasyCratez/Sporez",
+  "owner": "GreasyCratez",
+  "description": "An evolving polyphonic synth that grows twelve branches of variation from a single seed sound, with FM, two filters and reverb.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 0,
   "license": "MIT"
  },
@@ -3196,6 +3316,18 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
+ },
+ "GreasyCratez/Stadiumz": {
+  "repo": "GreasyCratez/Stadiumz",
+  "owner": "GreasyCratez",
+  "description": "A belt-clip headphone amp from the 1980s, rebuilt from its patent: sustain compressor, LED distortion, speaker filter, stereo doubler and chamber echo, with four modes and a circuit-bent page.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "3dthc/StepFX": {
   "repo": "3dthc/StepFX",
@@ -3497,6 +3629,18 @@
   "stars": 1,
   "license": "MIT"
  },
+ "GreasyCratez/Tidez": {
+  "repo": "GreasyCratez/Tidez",
+  "owner": "GreasyCratez",
+  "description": "A stereo tremolo that flows between two saved settings, with nine trem shapes, an LFO or 8-step sequencer and a circuit-bent page.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "MagicStino/TinyFreaky": {
   "repo": "MagicStino/TinyFreaky",
   "owner": "MagicStino",
@@ -3546,7 +3690,7 @@
   "owner": "swtdr34mz-afk",
   "description": "3",
   "topics": [],
-  "stars": 3,
+  "stars": 4,
   "license": "MPL-2.0"
  },
  "GreasyCratez/Triadz": {
@@ -3918,7 +4062,7 @@
   "owner": "swtdr34mz-afk",
   "description": "8000 + 888",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "MPL-2.0"
  },
  "TeddyK76/Z-Series-FX-Open": {

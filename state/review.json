@@ -28,7 +28,7 @@
   {
    "repo": "swtdr34mz-afk/ARIA",
    "name": "CRUISE",
-   "version": "2.1.18",
+   "version": "2.4",
    "why": [
     "same plugin ID as swtdr34mz-afk-cruise (maybe a copy)"
    ]
@@ -36,7 +36,7 @@
   {
    "repo": "swtdr34mz-afk/CRUISE",
    "name": "CRUISE",
-   "version": "2.1.18",
+   "version": "2.4",
    "why": [
     "same plugin ID as cruise (maybe a copy)"
    ]
@@ -92,7 +92,7 @@
   {
    "repo": "swtdr34mz-afk/F1VE",
    "name": "F1VE",
-   "version": "1.10.27",
+   "version": "2.2",
    "why": [
     "same plugin ID as swtdr34mz-afk-f1ve (maybe a copy)"
    ]
@@ -100,7 +100,7 @@
   {
    "repo": "swtdr34mz-afk/FAKE5",
    "name": "F1VE",
-   "version": "1.10.27",
+   "version": "2.2",
    "why": [
     "same plugin ID as f1ve (maybe a copy)"
    ]
@@ -229,7 +229,7 @@
   {
    "repo": "DoctorDisco92/metaldude",
    "name": "MetalGuy",
-   "version": "1.2.0",
+   "version": "1.3.0",
    "why": [
     "same plugin ID as doctordisco92-metalguy (maybe a copy)"
    ]
@@ -237,7 +237,7 @@
   {
    "repo": "DoctorDisco92/metalguy",
    "name": "MetalGuy",
-   "version": "1.2.0",
+   "version": "1.3.0",
    "why": [
     "same plugin ID as metalguy (maybe a copy)"
    ]
@@ -261,7 +261,7 @@
   {
    "repo": "open-mpc/modularmpc",
    "name": "ModularMPC",
-   "version": "1.2.0",
+   "version": "1.2.1",
    "why": [
     "same plugin ID as open-mpc-modularmpc (maybe a copy)"
    ]
@@ -269,7 +269,7 @@
   {
    "repo": "open-mpc/ModularMPC",
    "name": "ModularMPC",
-   "version": "1.2.0",
+   "version": "1.2.1",
    "why": [
     "same plugin ID as modularmpc (maybe a copy)"
    ]
@@ -310,7 +310,7 @@
   {
    "repo": "bigdoodah/mpc-dj",
    "name": "MPC DJ",
-   "version": "1.5.0",
+   "version": "2.0.0",
    "why": [
     "risky functions: loads code, runs programs, stops programs"
    ]
@@ -484,7 +484,7 @@
   {
    "repo": "iridescence-audio/norms-mpc",
    "name": "norms",
-   "version": "0.20.0",
+   "version": "0.20.1",
    "why": [
     "risky functions: loads code, runs programs, stops programs, web server",
     "installer does: downloads files"
@@ -518,9 +518,9 @@
   {
    "repo": "iridescence-audio/norms-mpc",
    "name": "Pd Patch Host",
-   "version": "0.1.3",
+   "version": "0.1.4",
    "why": [
-    "risky functions: web server"
+    "risky functions: internet, loads code, runs programs, system changes, web server"
    ]
   },
   {
@@ -575,7 +575,7 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager App",
-   "version": "2.5.1",
+   "version": "2.5.3",
    "why": [
     "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
