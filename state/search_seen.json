@@ -17,7 +17,7 @@
   "checked": "2026-11-19"
  },
  "mpcplugins/mpcplugins.github.io": {
-  "pushed": "2026-12-19T10:38:13Z",
+  "pushed": "2026-12-19T11:06:08Z",
   "plugin": false,
   "checked": "2026-12-19",
   "rules": 2
@@ -48,9 +48,10 @@
   "checked": "2026-12-09"
  },
  "sd88me/sd88me": {
-  "pushed": "2026-12-18T11:26:57Z",
+  "pushed": "2026-12-19T10:51:41Z",
   "plugin": false,
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "MagicStino/force-openplugin": {
   "pushed": "2026-11-18T20:39:49Z",
@@ -2436,9 +2437,10 @@
   "rules": 2
  },
  "rsvmusicpro-del/Forceplugins": {
-  "pushed": "2026-12-06T13:37:40Z",
+  "pushed": "2026-12-16T12:20:32Z",
   "plugin": false,
-  "checked": "2026-12-08"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "c1t1zen1/MPC-Sample-Secrets": {
   "pushed": "2026-11-29T09:10:28Z",
@@ -2463,9 +2465,10 @@
   "rules": 2
  },
  "arnaudknobloch/awesome-polymarket": {
-  "pushed": "2026-12-10T10:06:17Z",
+  "pushed": "2026-12-15T19:30:08Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "weimingtom/wmt_vn_study": {
   "pushed": "2026-12-13T22:44:00Z",
@@ -2607,9 +2610,10 @@
   "checked": "2026-12-13"
  },
  "CptPakundo/PushMPC": {
-  "pushed": "2026-12-14T08:54:28Z",
+  "pushed": "2026-12-16T15:55:31Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "AnEntrypoint/awesome-github": {
   "pushed": "2026-12-14T14:07:02Z",
@@ -2617,9 +2621,10 @@
   "checked": "2026-12-14"
  },
  "machinavitalis/jaxility": {
-  "pushed": "2026-12-07T20:07:51Z",
+  "pushed": "2026-12-18T06:17:43Z",
   "plugin": false,
-  "checked": "2026-12-08"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "ndom91/starred": {
   "pushed": "2026-12-19T05:06:28Z",
@@ -2627,9 +2632,10 @@
   "checked": "2026-12-19"
  },
  "miksrv/observatory-pipeline": {
-  "pushed": "2026-12-15T23:40:16Z",
+  "pushed": "2026-12-16T06:44:17Z",
   "plugin": false,
-  "checked": "2026-12-16"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "ervteng/starpilot_stinger_dev": {
   "pushed": "2026-12-18T18:44:28Z",
@@ -2778,14 +2784,16 @@
   "checked": "2026-11-29"
  },
  "Jumpstile/teknoparrot-manager": {
-  "pushed": "2026-12-16T04:53:47Z",
+  "pushed": "2026-12-17T05:29:09Z",
   "plugin": false,
-  "checked": "2026-12-16"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "dubmastor/DubMastor-DubStation-": {
-  "pushed": "2026-12-03T19:46:52Z",
+  "pushed": "2026-12-17T13:33:19Z",
   "plugin": false,
-  "checked": "2026-12-03"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "itsbrex/my-awesome-stars": {
   "pushed": "2026-12-19T00:52:22Z",
@@ -2837,9 +2845,10 @@
   "checked": "2026-12-08"
  },
  "CaYatur/SoundVisualizer": {
-  "pushed": "2026-12-15T23:41:19Z",
+  "pushed": "2026-12-17T05:57:59Z",
   "plugin": false,
-  "checked": "2026-12-16"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "brcina/mpc-bridge": {
   "pushed": "2026-12-12T23:22:45Z",
@@ -2857,7 +2866,7 @@
   "checked": "2026-11-29"
  },
  "gloamtrade/gloam": {
-  "pushed": "2026-12-19T10:42:16Z",
+  "pushed": "2026-12-19T11:10:13Z",
   "plugin": false,
   "checked": "2026-12-19",
   "rules": 2
@@ -2928,7 +2937,7 @@
   "checked": "2026-12-02"
  },
  "swtdr34mz-afk/swtdr34mz-afk.github.io": {
-  "pushed": "2026-12-19T10:41:43Z",
+  "pushed": "2026-12-19T11:08:09Z",
   "plugin": false,
   "checked": "2026-12-19",
   "rules": 2
@@ -3074,9 +3083,10 @@
   "checked": "2026-12-13"
  },
  "keremimo/melodee-sample": {
-  "pushed": "2026-12-19T00:22:48Z",
+  "pushed": "2026-12-19T10:57:53Z",
   "plugin": false,
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "femifleming/faltung": {
   "pushed": "2026-12-04T14:21:58Z",
@@ -3109,7 +3119,7 @@
   "checked": "2026-11-29"
  },
  "Multron-Community/Multron-Download-Manager": {
-  "pushed": "2026-12-19T10:44:02Z",
+  "pushed": "2026-12-19T10:50:22Z",
   "plugin": false,
   "checked": "2026-12-19",
   "rules": 2
@@ -3142,7 +3152,7 @@
   "checked": "2026-11-29"
  },
  "pxcm/SampleBoot": {
-  "pushed": "2026-12-18T22:56:28Z",
+  "pushed": "2026-12-19T10:44:45Z",
   "plugin": false,
   "checked": "2026-12-19",
   "rules": 2
@@ -3236,7 +3246,7 @@
   "checked": "2026-12-14"
  },
  "D3XX3R/starred": {
-  "pushed": "2026-12-18T11:40:04Z",
+  "pushed": "2026-12-19T11:05:34Z",
   "plugin": false,
   "checked": "2026-12-19",
   "rules": 2
@@ -3305,9 +3315,10 @@
   "checked": "2026-12-19"
  },
  "aljazceru/awesome-nostr": {
-  "pushed": "2026-12-14T03:02:55Z",
+  "pushed": "2026-12-16T09:23:02Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "stampman3000-jpg/mpc-clip-bridge": {
   "pushed": "2026-11-28T10:51:18Z",
@@ -3429,14 +3440,16 @@
   "rules": 2
  },
  "hdslave/hdslave-Foundry-Drum-Machine": {
-  "pushed": "2026-12-17T05:08:07Z",
+  "pushed": "2026-12-17T05:19:00Z",
   "plugin": false,
-  "checked": "2026-12-17"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "aroum/fm1-custom-fw": {
-  "pushed": "2026-12-13T08:22:35Z",
+  "pushed": "2026-12-17T20:31:14Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "fithisux/awesome-windows-foss": {
   "pushed": "2026-12-18T12:52:22Z",
@@ -3590,9 +3603,10 @@
   "checked": "2026-12-10"
  },
  "fantoma/cuevivo": {
-  "pushed": "2026-12-13T20:27:05Z",
+  "pushed": "2026-12-17T11:28:12Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "harryprayiv/nixtune": {
   "pushed": "2026-12-14T14:35:42Z",
@@ -3600,9 +3614,10 @@
   "checked": "2026-12-14"
  },
  "unicorntearsproject/unicorn-viz": {
-  "pushed": "2026-12-11T22:19:23Z",
+  "pushed": "2026-12-15T20:53:53Z",
   "plugin": false,
-  "checked": "2026-12-12"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "lunarscraper/mpc-vst-ccmap": {
   "pushed": "2026-11-27T16:30:15Z",
@@ -3810,9 +3825,10 @@
   "checked": "2026-12-04"
  },
  "rrwhx/cross-gcc": {
-  "pushed": "2026-12-17T05:12:34Z",
+  "pushed": "2026-12-17T06:00:08Z",
   "plugin": false,
-  "checked": "2026-12-17"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "TwistedGenetics/Choppage": {
   "pushed": "2026-11-27T15:20:51Z",
@@ -3872,9 +3888,10 @@
   "rules": 2
  },
  "inmusic-software/mpc-plugin-builder-sdk": {
-  "pushed": "2026-11-27T10:40:05Z",
+  "pushed": "2026-12-15T16:22:22Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "concurro/concurro-relay": {
   "pushed": "2026-11-27T10:00:32Z",
@@ -3882,9 +3899,10 @@
   "checked": "2026-11-29"
  },
  "atsushieno/uapmd-kmp": {
-  "pushed": "2026-12-14T13:57:57Z",
+  "pushed": "2026-12-17T16:58:01Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "keremimo/melodee-module-sdk": {
   "pushed": "2026-12-08T19:23:05Z",
@@ -3950,9 +3968,10 @@
   "checked": "2026-12-14"
  },
  "lengjingzju/cbuild-ng": {
-  "pushed": "2026-11-27T03:30:22Z",
+  "pushed": "2026-12-17T00:08:45Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "limxdynamics/awesome-limx": {
   "pushed": "2026-12-18T03:01:46Z",
@@ -4076,9 +4095,10 @@
   "checked": "2026-12-14"
  },
  "seventhmoon/DrmInfo-Android": {
-  "pushed": "2026-12-10T13:55:42Z",
+  "pushed": "2026-12-17T13:54:51Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "amityagov/tecdsa": {
   "pushed": "2026-12-10T13:44:36Z",
@@ -4107,9 +4127,10 @@
   "rules": 2
  },
  "ManifoldTechLtd/Odin-Nav-Stack2": {
-  "pushed": "2026-12-11T09:09:26Z",
+  "pushed": "2026-12-17T06:30:46Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "hifiberry/aas": {
   "pushed": "2026-11-26T09:43:58Z",
@@ -4142,9 +4163,10 @@
   "checked": "2026-11-29"
  },
  "neverloselkb/coreFlow": {
-  "pushed": "2026-12-14T05:21:02Z",
+  "pushed": "2026-12-15T06:53:26Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "oakamil/olive-app": {
   "pushed": "2026-12-19T02:02:37Z",
@@ -4272,9 +4294,10 @@
   "checked": "2026-11-29"
  },
  "trailofbits/publications": {
-  "pushed": "2026-12-10T20:34:53Z",
+  "pushed": "2026-12-16T23:02:04Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "Kracht/kracht-vibe": {
   "pushed": "2026-12-05T13:27:05Z",
@@ -4282,9 +4305,10 @@
   "checked": "2026-12-08"
  },
  "Kali-Decoder/Midnight-Skills": {
-  "pushed": "2026-12-07T21:45:21Z",
+  "pushed": "2026-12-15T11:26:36Z",
   "plugin": false,
-  "checked": "2026-12-08"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "DavidKrame/DFL_for_MSP__Application_to_power_network_repair": {
   "pushed": "2026-11-25T12:24:40Z",
@@ -4302,9 +4326,10 @@
   "checked": "2026-11-29"
  },
  "ForcezZ/FORCE-Remote-Browser": {
-  "pushed": "2026-11-25T11:34:53Z",
+  "pushed": "2026-12-16T08:39:37Z",
   "plugin": false,
-  "checked": "2026-11-29"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "Neurogma/awesome-closed-loop-neurotech": {
   "pushed": "2026-11-25T10:40:00Z",
@@ -4971,7 +4996,7 @@
   "checked": "2026-12-03"
  },
  "swtdr34mz-afk/KIRRE": {
-  "pushed": "2026-12-19T09:59:23Z",
+  "pushed": "2026-12-19T11:16:04Z",
   "plugin": false,
   "checked": "2026-12-19",
   "rules": 2
@@ -5818,9 +5843,10 @@
   "checked": "2026-12-14"
  },
  "ajabadia/ABDMCX0X": {
-  "pushed": "2026-12-12T18:16:03Z",
+  "pushed": "2026-12-15T11:05:04Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "Empyrean-Dynamics/empyrean": {
   "pushed": "2026-12-12T21:30:47Z",
@@ -5844,7 +5870,7 @@
   "checked": "2026-12-08"
  },
  "hhanmj/EOStage": {
-  "pushed": "2026-12-19T10:15:54Z",
+  "pushed": "2026-12-19T11:04:14Z",
   "plugin": false,
   "checked": "2026-12-19",
   "rules": 2
@@ -5971,7 +5997,7 @@
   "checked": "2026-12-02"
  },
  "retrochristian5000/QEMU": {
-  "pushed": "2026-12-19T08:00:26Z",
+  "pushed": "2026-12-19T11:06:51Z",
   "plugin": false,
   "checked": "2026-12-19",
   "rules": 2
@@ -6585,9 +6611,10 @@
   "checked": "2026-12-12"
  },
  "zsoltf/mpc-3-ce": {
-  "pushed": "2026-12-11T02:25:30Z",
+  "pushed": "2026-12-15T19:05:51Z",
   "plugin": false,
-  "checked": "2026-12-11"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "ryanwoodsmall/crosware": {
   "pushed": "2026-12-18T23:04:29Z",
@@ -6641,9 +6668,10 @@
   "checked": "2026-12-03"
  },
  "microsoft/Planetary-Explorer": {
-  "pushed": "2026-12-08T18:35:33Z",
+  "pushed": "2026-12-17T14:08:02Z",
   "plugin": false,
-  "checked": "2026-12-09"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "HarperZ9/HarperZ9": {
   "pushed": "2026-12-03T15:53:08Z",
@@ -6656,9 +6684,10 @@
   "checked": "2026-12-03"
  },
  "1clawAI/1claw-sdk": {
-  "pushed": "2026-12-14T07:46:39Z",
+  "pushed": "2026-12-17T16:46:50Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "Web3Auth/web3auth-unity-sdk": {
   "pushed": "2026-12-04T04:46:29Z",
@@ -6701,9 +6730,10 @@
   "checked": "2026-12-09"
  },
  "OSCILLUNE/ArpeggiGator": {
-  "pushed": "2026-12-16T02:19:51Z",
+  "pushed": "2026-12-17T13:04:56Z",
   "plugin": false,
-  "checked": "2026-12-16"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "jurekbak71-dev/jerzy-pattern-sequencer": {
   "pushed": "2026-12-13T15:59:48Z",
@@ -6851,9 +6881,10 @@
   "checked": "2026-12-03"
  },
  "gkparishphilp/groundswell-mpc-plugins": {
-  "pushed": "2026-12-08T03:15:03Z",
+  "pushed": "2026-12-17T00:28:26Z",
   "plugin": false,
-  "checked": "2026-12-08"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "zama-ai/awesome-zama": {
   "pushed": "2026-12-18T18:27:16Z",
@@ -6872,9 +6903,10 @@
   "checked": "2026-12-14"
  },
  "mattilaa/mlacker": {
-  "pushed": "2026-12-15T06:05:49Z",
+  "pushed": "2026-12-15T08:47:37Z",
   "plugin": false,
-  "checked": "2026-12-15"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "tonyalonsotech/CTRL-Manager": {
   "pushed": "2026-12-02T11:14:45Z",
@@ -6887,9 +6919,10 @@
   "checked": "2026-12-14"
  },
  "dexsper/cinebox": {
-  "pushed": "2026-12-11T22:15:17Z",
+  "pushed": "2026-12-15T18:21:52Z",
   "plugin": false,
-  "checked": "2026-12-12"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "keremimo/sample-plugin-sdk": {
   "pushed": "2026-12-14T21:35:00Z",
@@ -6938,9 +6971,10 @@
   "checked": "2026-12-03"
  },
  "thunderthome/mixrail": {
-  "pushed": "2026-12-08T09:15:27Z",
+  "pushed": "2026-12-15T09:15:11Z",
   "plugin": false,
-  "checked": "2026-12-10"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "fullbann/mpc-vst-m-one": {
   "pushed": "2026-12-01T09:46:31Z",
@@ -7263,9 +7297,10 @@
   "checked": "2026-12-04"
  },
  "b0bbywan/go-mpd-discplayer": {
-  "pushed": "2026-12-15T23:04:08Z",
+  "pushed": "2026-12-16T09:54:06Z",
   "plugin": false,
-  "checked": "2026-12-16"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "fuzboxz/mpc-launchpad-pro-mk3": {
   "pushed": "2026-11-30T12:32:51Z",
@@ -7273,9 +7308,10 @@
   "checked": "2026-12-04"
  },
  "midnightntwrk/midnight-awesome-dapps": {
-  "pushed": "2026-12-14T14:43:00Z",
+  "pushed": "2026-12-14T19:52:56Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "ubitux/scripts": {
   "pushed": "2026-12-07T21:56:26Z",
@@ -7859,9 +7895,10 @@
   "checked": "2026-12-14"
  },
  "StemBred/next-gen-producer-agent": {
-  "pushed": "2026-12-06T11:40:40Z",
+  "pushed": "2026-12-16T23:10:07Z",
   "plugin": false,
-  "checked": "2026-12-08"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "Akai-Abd/School-Management-System": {
   "pushed": "2026-12-08T22:11:23Z",
@@ -8534,9 +8571,10 @@
   "checked": "2026-12-08"
  },
  "MobileFirstLLC/social-media-hacker-list": {
-  "pushed": "2026-12-14T14:39:07Z",
+  "pushed": "2026-12-16T09:24:35Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "ishandutta2007/Awesome-Stablecoin-Crypto-Payments": {
   "pushed": "2026-12-10T10:12:27Z",
@@ -8735,9 +8773,10 @@
   "checked": "2026-12-08"
  },
  "jslee02/awesome-robotics-libraries": {
-  "pushed": "2026-12-10T00:25:02Z",
+  "pushed": "2026-12-15T04:37:27Z",
   "plugin": false,
-  "checked": "2026-12-10"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "Lapin/awesome-music-gear-firmware": {
   "pushed": "2026-12-13T17:53:01Z",
@@ -8750,9 +8789,10 @@
   "checked": "2026-12-14"
  },
  "AldanisVigo/SamplOS-Releases": {
-  "pushed": "2026-12-14T11:39:20Z",
+  "pushed": "2026-12-17T09:36:51Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "ModConcepts/Mates": {
   "pushed": "2026-12-07T05:59:57Z",
@@ -8760,9 +8800,10 @@
   "checked": "2026-12-08"
  },
  "michaelmonetized/omatainer": {
-  "pushed": "2026-12-07T03:49:15Z",
+  "pushed": "2026-12-18T05:37:12Z",
   "plugin": false,
-  "checked": "2026-12-08"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "synapticore-io/marimo-flow": {
   "pushed": "2026-12-07T01:35:46Z",
@@ -8770,9 +8811,10 @@
   "checked": "2026-12-08"
  },
  "hashgraph/hedera-agent-kit-js": {
-  "pushed": "2026-12-12T16:29:26Z",
+  "pushed": "2026-12-17T13:55:19Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "cubegleamer/mpc-plugins": {
   "pushed": "2026-12-07T00:47:36Z",
@@ -8830,15 +8872,16 @@
   "checked": "2026-12-08"
  },
  "BBahtiri/formamech": {
-  "pushed": "2026-12-19T09:42:58Z",
+  "pushed": "2026-12-19T10:50:12Z",
   "plugin": false,
   "checked": "2026-12-19",
   "rules": 2
  },
  "jatinchowdhury18/RTNeural": {
-  "pushed": "2026-12-06T17:27:01Z",
+  "pushed": "2026-12-17T19:10:13Z",
   "plugin": false,
-  "checked": "2026-12-08"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "alittlesound/website": {
   "pushed": "2026-12-17T14:22:36Z",
@@ -9058,9 +9101,10 @@
   "checked": "2026-12-08"
  },
  "Zerius486/vernier": {
-  "pushed": "2026-12-09T04:55:03Z",
+  "pushed": "2026-12-17T15:44:46Z",
   "plugin": false,
-  "checked": "2026-12-09"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "juanscelyg/gaitos": {
   "pushed": "2026-12-11T09:02:25Z",
@@ -9078,9 +9122,10 @@
   "checked": "2026-12-08"
  },
  "germanikkus-music/chord-stage-mpc": {
-  "pushed": "2026-11-25T06:21:09Z",
+  "pushed": "2026-12-16T20:47:22Z",
   "plugin": false,
-  "checked": "2026-12-08"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "SoundBot/mpc-fet-compressor": {
   "pushed": "2026-11-25T04:00:30Z",
@@ -9108,9 +9153,10 @@
   "checked": "2026-12-08"
  },
  "liotier/AkaiMPC": {
-  "pushed": "2026-12-16T00:33:26Z",
+  "pushed": "2026-12-17T13:05:01Z",
   "plugin": false,
-  "checked": "2026-12-16"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "lunarscraper/mpc-vst-riffbox": {
   "pushed": "2026-11-24T16:07:01Z",
@@ -9849,9 +9895,10 @@
   "checked": "2026-12-08"
  },
  "medampire/HAKAI": {
-  "pushed": "2026-11-19T14:44:35Z",
+  "pushed": "2026-12-15T17:21:54Z",
   "plugin": false,
-  "checked": "2026-12-08"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "mjasikowski/mjx-mpc-twister": {
   "pushed": "2026-11-19T14:29:54Z",
@@ -9899,9 +9946,10 @@
   "checked": "2026-12-08"
  },
  "Navigator-Vision-Algorithm-Team/RM_Vision_2027": {
-  "pushed": "2026-11-18T04:20:05Z",
+  "pushed": "2026-12-16T05:45:13Z",
   "plugin": false,
-  "checked": "2026-12-08"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "intosica/GTA-SA-Max-Payne-Combat": {
   "pushed": "2026-11-18T03:38:09Z",
@@ -10506,9 +10554,10 @@
   "checked": "2026-12-14"
  },
  "SimoneConiglio/ncmproj": {
-  "pushed": "2026-12-16T03:04:33Z",
+  "pushed": "2026-12-17T07:48:57Z",
   "plugin": false,
-  "checked": "2026-12-16"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "Harshini-J/Air-Quality": {
   "pushed": "2026-12-09T04:06:33Z",
@@ -10667,9 +10716,10 @@
   "checked": "2026-12-10"
  },
  "dawik/akaimpd218": {
-  "pushed": "2026-12-14T10:38:32Z",
+  "pushed": "2026-12-19T10:57:01Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "ManiDeiz/vinyl-crackle": {
   "pushed": "2026-12-09T22:24:24Z",
@@ -11092,9 +11142,10 @@
   "checked": "2026-12-10"
  },
  "everpcpc/syncplay-gpui": {
-  "pushed": "2026-11-15T07:28:12Z",
+  "pushed": "2026-12-16T11:49:40Z",
   "plugin": false,
-  "checked": "2026-12-10"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "16squares/-fracture-mpc-plugin": {
   "pushed": "2026-11-15T07:18:34Z",
@@ -11472,9 +11523,10 @@
   "checked": "2026-12-12"
  },
  "localhost-server/othello-reversi-ai": {
-  "pushed": "2026-12-13T16:40:23Z",
+  "pushed": "2026-12-15T17:09:56Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "chlfeijao/CFSynthex": {
   "pushed": "2026-12-12T04:13:07Z",
@@ -11492,9 +11544,10 @@
   "checked": "2026-12-12"
  },
  "FoxyCuteCore/Foxy-Music": {
-  "pushed": "2026-12-13T19:10:59Z",
+  "pushed": "2026-12-15T01:53:48Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "wyunreal/jukebox": {
   "pushed": "2026-12-12T18:59:56Z",
@@ -11710,9 +11763,10 @@
   "checked": "2026-12-13"
  },
  "ZootedandRebooted/FLIP-WARS": {
-  "pushed": "2026-12-13T19:06:31Z",
+  "pushed": "2026-12-14T21:48:22Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "rupeshkumarvs/QNX-TWIG": {
   "pushed": "2026-12-13T06:03:23Z",
@@ -11720,7 +11774,7 @@
   "checked": "2026-12-13"
  },
  "swtdr34mz-afk/D4WN": {
-  "pushed": "2026-12-19T10:55:23Z",
+  "pushed": "2026-12-19T11:16:38Z",
   "plugin": false,
   "checked": "2026-12-19",
   "rules": 2
@@ -11766,9 +11820,10 @@
   "checked": "2026-12-14"
  },
  "confium/confium-ruby": {
-  "pushed": "2026-12-14T09:38:05Z",
+  "pushed": "2026-12-15T08:18:46Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "Princemachiavelli/nixpilot": {
   "pushed": "2026-12-16T03:38:46Z",
@@ -11781,9 +11836,10 @@
   "checked": "2026-12-14"
  },
  "MeowMangler/MPC-Sample-Plugins-1.4": {
-  "pushed": "2026-12-14T03:40:24Z",
-  "plugin": false,
-  "checked": "2026-12-14"
+  "pushed": "2026-12-15T08:45:01Z",
+  "plugin": true,
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "AndrewJoncas/MPCCloudSync": {
   "pushed": "2026-12-14T03:30:21Z",
@@ -11850,9 +11906,10 @@
   "checked": "2026-12-14"
  },
  "Khanette/tab.io": {
-  "pushed": "2026-12-14T11:46:04Z",
+  "pushed": "2026-12-17T10:15:53Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "thuhangkhuat/solo_ros": {
   "pushed": "2026-12-14T11:31:14Z",
@@ -11892,9 +11949,10 @@
   "checked": "2026-12-14"
  },
  "deanslamajr/emh-mpc-plugins": {
-  "pushed": "2026-12-14T07:58:59Z",
-  "plugin": false,
-  "checked": "2026-12-14"
+  "pushed": "2026-12-15T19:21:53Z",
+  "plugin": true,
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "Fmoop/MewdyFX": {
   "pushed": "2026-12-13T23:49:10Z",
@@ -12943,9 +13001,10 @@
   "checked": "2026-12-14"
  },
  "eikonlab/TYG-SampleTheGods": {
-  "pushed": "2026-12-14T14:21:26Z",
+  "pushed": "2026-12-17T08:39:29Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "byrossyangelo/NAM-.CLAP-FOR-SIMPLE": {
   "pushed": "2026-12-13T14:09:42Z",
@@ -13003,9 +13062,10 @@
   "checked": "2026-12-14"
  },
  "hal0zer0/openwurli": {
-  "pushed": "2026-12-11T18:59:12Z",
+  "pushed": "2026-12-15T16:59:03Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "gallicchio/zynq-usb-wifi": {
   "pushed": "2026-12-10T21:50:49Z",
@@ -13038,9 +13098,10 @@
   "checked": "2026-12-14"
  },
  "sindresorhus/file-type": {
-  "pushed": "2026-11-14T07:58:36Z",
+  "pushed": "2026-12-17T17:37:08Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "mazztock/MAZZFLATOR": {
   "pushed": "2026-11-14T05:51:56Z",
@@ -13128,9 +13189,10 @@
   "checked": "2026-12-14"
  },
  "uhub/awesome-c": {
-  "pushed": "2026-11-12T16:14:06Z",
+  "pushed": "2026-12-16T18:21:14Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "junikimm717/gccfactory": {
   "pushed": "2026-11-12T15:44:29Z",
@@ -13143,9 +13205,10 @@
   "checked": "2026-12-14"
  },
  "InfernoEmbedded/PowerScraper": {
-  "pushed": "2026-11-12T09:14:49Z",
+  "pushed": "2026-12-15T07:01:45Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "Brimbles/draenog_fawr": {
   "pushed": "2026-11-12T08:29:47Z",
@@ -13378,9 +13441,10 @@
   "checked": "2026-12-14"
  },
  "123dx-svg/SmithUE": {
-  "pushed": "2026-11-06T06:26:02Z",
+  "pushed": "2026-12-15T09:11:53Z",
   "plugin": false,
-  "checked": "2026-12-14"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "wuwuarandhg/myapp": {
   "pushed": "2026-11-06T01:30:59Z",
@@ -13763,9 +13827,10 @@
   "checked": "2026-12-16"
  },
  "NutsoSix/sector-3060": {
-  "pushed": "2026-12-16T04:31:33Z",
+  "pushed": "2026-12-16T07:41:57Z",
   "plugin": false,
-  "checked": "2026-12-16"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "briwil/mpc-console-drums": {
   "pushed": "2026-12-16T03:56:09Z",
@@ -13799,9 +13864,10 @@
   "checked": "2026-12-16"
  },
  "liotier/Ouarpeggiator": {
-  "pushed": "2026-12-16T00:23:23Z",
+  "pushed": "2026-12-17T14:43:23Z",
   "plugin": false,
-  "checked": "2026-12-16"
+  "checked": "2026-12-19",
+  "rules": 2
  },
  "Bruderklang/rotomatic-clap": {
   "pushed": "2026-12-17T23:24:47Z",
@@ -14585,6 +14651,432 @@
  },
  "redballoonsecurity/m68k-gnu-toolchain": {
   "pushed": "2026-12-18T07:33:16Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "int3ks/headspark-releases": {
+  "pushed": "2026-12-18T17:17:20Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "int3ks/Editor": {
+  "pushed": "2026-12-16T08:18:59Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "Echoscape/SERIES-9-MPC-VST": {
+  "pushed": "2026-12-15T18:41:35Z",
+  "plugin": true,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "chlfeijao/CFRecRouter": {
+  "pushed": "2026-12-14T00:23:21Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "chlfeijao/Midi-Router": {
+  "pushed": "2026-12-13T19:37:00Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "int3ks/headspark-speedlimits": {
+  "pushed": "2026-12-13T16:45:49Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "int3ks/YourCurtainLab": {
+  "pushed": "2026-12-13T10:04:29Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "int3ks/samtweak-releases": {
+  "pushed": "2026-12-05T21:44:12Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "int3ks/LlamaLauncher": {
+  "pushed": "2026-12-04T18:07:14Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "Frogspasm/Claude-Skills": {
+  "pushed": "2026-11-20T09:21:02Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "Frogspasm/SP303-Compressor": {
+  "pushed": "2026-11-07T08:18:52Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "CraigDamlo/Ambient-Composer": {
+  "pushed": "2026-08-15T22:18:54Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "CraigDamlo/Deluge-Calculator": {
+  "pushed": "2026-08-12T15:00:47Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "CraigDamlo/LevelHead": {
+  "pushed": "2026-08-05T21:49:58Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "CraigDamlo/Signal-Theory": {
+  "pushed": "2026-08-04T20:08:08Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "CraigDamlo/Ambient-Concept-Generator": {
+  "pushed": "2026-08-01T15:36:12Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "CraigDamlo/SP-1-Disintegration": {
+  "pushed": "2026-07-13T23:59:09Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "CraigDamlo/Ledger": {
+  "pushed": "2026-07-04T16:23:52Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "audiomyweb/musslin-ableton-extensions-lab": {
+  "pushed": "2026-06-07T16:37:26Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "CraigDamlo/M8-Calculator": {
+  "pushed": "2026-03-29T20:23:14Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "int3ks/Monroe": {
+  "pushed": "2026-02-25T08:03:52Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "CraigDamlo/Terminal-Velocity-Notebook": {
+  "pushed": "2025-05-08T02:55:20Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "int3ks/NToolboxAndroid": {
+  "pushed": "2017-06-05T15:51:42Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "Cosmo-K-444/CrateBridge": {
+  "pushed": "2026-12-18T06:43:21Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "tkouya/mpoz2": {
+  "pushed": "2026-12-18T05:24:57Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "mahklo/mpc-guitar-tuner": {
+  "pushed": "2026-12-17T21:10:45Z",
+  "plugin": true,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "pjcampbe11/Co-Produce-AI": {
+  "pushed": "2026-12-17T20:47:39Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "byrossyangelo/Neural-Amp-Modeler-for-MPC-Simple-v1.2": {
+  "pushed": "2026-12-17T20:39:04Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "byrossyangelo/Neural-Amp-Modeler-for-MPC-Simple-v1.1": {
+  "pushed": "2026-12-17T20:10:28Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "redballoonsecurity/rx-toolchain": {
+  "pushed": "2026-12-17T20:03:18Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "photogeen/maschine-vst-dexed": {
+  "pushed": "2026-12-17T19:28:31Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "voyagersquare/MPC-Ekran": {
+  "pushed": "2026-12-17T19:10:28Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "leirrhea/mpc-virtual-controller": {
+  "pushed": "2026-12-17T18:30:10Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "benja0496-cmd/mpc-remap-control": {
+  "pushed": "2026-12-17T17:57:23Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "leirrhea/mpc-vst-banglama": {
+  "pushed": "2026-12-17T16:55:13Z",
+  "plugin": true,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "leirrhea/leirrhea": {
+  "pushed": "2026-12-17T16:55:13Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "nvidia5090tisuper/usharing_control_truck": {
+  "pushed": "2026-12-17T14:34:58Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "hannes-wan/type-pad-official": {
+  "pushed": "2026-12-17T14:21:15Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "CharlesDestombes/ravie-plugins": {
+  "pushed": "2026-12-17T13:50:39Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "hannes-wan/type-piano-official": {
+  "pushed": "2026-12-17T11:55:01Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "krushna315/unitree-go1-ps4": {
+  "pushed": "2026-12-17T11:44:38Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "moo-audio/claw-chain": {
+  "pushed": "2026-12-17T11:42:40Z",
+  "plugin": true,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "togomassey/ESP-92-1": {
+  "pushed": "2026-12-17T11:28:39Z",
+  "plugin": true,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "simonmeek77/riff-trader": {
+  "pushed": "2026-12-17T10:56:31Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "Bubasis/zoom-livetrak-l6": {
+  "pushed": "2026-12-17T10:35:56Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "transistor2441/MIDIsidechain": {
+  "pushed": "2026-12-17T09:40:43Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "photogeen/maschine-vst-ob-xd": {
+  "pushed": "2026-12-17T00:13:36Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "mamedos568/pardon-dx7-synth": {
+  "pushed": "2026-12-16T23:46:29Z",
+  "plugin": true,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "photogeen/maschine-vst-mini-jv": {
+  "pushed": "2026-12-16T23:45:55Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "photogeen/maschine-vst-jn-106": {
+  "pushed": "2026-12-16T23:41:39Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "photogeen/maschine-vst-model-72": {
+  "pushed": "2026-12-16T23:41:18Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "mamedos568/mpc-file-receiver": {
+  "pushed": "2026-12-16T23:27:09Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "sxbox6621-oss/AjavLimiterMB": {
+  "pushed": "2026-12-16T21:25:19Z",
+  "plugin": true,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "sxbox6621-oss/AjavWT2": {
+  "pushed": "2026-12-16T20:44:49Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "precipiceaudio/valley": {
+  "pushed": "2026-12-16T19:58:03Z",
+  "plugin": true,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "precipiceaudio/summit": {
+  "pushed": "2026-12-16T19:52:38Z",
+  "plugin": true,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "scp-oss/LampaPlayer": {
+  "pushed": "2026-12-16T17:53:19Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "Bruderklang/sketchomatic-clap": {
+  "pushed": "2026-12-16T14:00:55Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "Cosmo-K-444/Audinaut": {
+  "pushed": "2026-12-16T12:10:05Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "kreativmonkey/climatiq": {
+  "pushed": "2026-12-16T11:29:21Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "SerenityG4K/SpaceAnimalsRecomp": {
+  "pushed": "2026-12-16T06:33:13Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "no3z/mpc-dubsiren": {
+  "pushed": "2026-12-15T19:18:58Z",
+  "plugin": true,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "AlchemistBlake/AlchemicMaster967-MPC-Gen1": {
+  "pushed": "2026-12-15T17:38:33Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "inmusic-software/mpc-sdk": {
+  "pushed": "2026-12-15T17:03:45Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "inmusic-software/mpc-virtual-monitor": {
+  "pushed": "2026-12-15T16:48:57Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "cj110344/acados-qnx": {
+  "pushed": "2026-12-15T14:33:53Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "HumbleUser33/MPCVR-Plus": {
+  "pushed": "2026-12-15T14:22:56Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "lycosasupositwar/wled-studio": {
+  "pushed": "2026-12-15T07:59:33Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "agenkin/MPCMixLens": {
+  "pushed": "2026-12-15T06:46:52Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "ometwalli/Melodee-alternative": {
+  "pushed": "2026-12-15T04:41:26Z",
+  "plugin": false,
+  "checked": "2026-12-19",
+  "rules": 2
+ },
+ "MikeLBN/updaters": {
+  "pushed": "2026-12-14T19:44:16Z",
   "plugin": false,
   "checked": "2026-12-19",
   "rules": 2

@@ -82,6 +82,7 @@
   "Luminous-Works": "baseline",
   "MELTDOWN-PLUGINS": "2026-12-03",
   "MagicStino": "baseline",
+  "MeowMangler": "2026-12-19",
   "ModConcepts": "2026-12-08",
   "PotentialBreakfast": "baseline",
   "RAS-G": "2026-11-21",
@@ -114,6 +115,7 @@
   "cjnolet": "2026-12-16",
   "createdculture": "2026-12-16",
   "cristobaldion": "2026-12-16",
+  "deanslamajr": "2026-12-19",
   "djluckeelefty": "2026-12-19",
   "djokenzi": "baseline",
   "djru5h": "2026-12-14",
@@ -151,10 +153,13 @@
   "krimple": "2026-11-27",
   "krisajenkins": "2026-12-14",
   "kuhlenbergtv": "2026-11-29",
+  "leirrhea": "2026-12-19",
   "leonardoMirabal": "baseline",
   "lichthaus": "baseline",
   "lightlikemusic": "baseline",
   "macdigi": "baseline",
+  "mahklo": "2026-12-19",
+  "mamedos568": "2026-12-19",
   "mansj": "2026-12-03",
   "mattaereal": "2026-12-08",
   "mazztock": "2026-12-14",
@@ -166,6 +171,7 @@
   "mkissing": "2026-12-19",
   "mmiroshnikov": "baseline",
   "molgino": "baseline",
+  "moo-audio": "2026-12-19",
   "mpcplugins": "2026-11-19",
   "nachtaktiv303": "baseline",
   "no3z": "baseline",
@@ -175,6 +181,7 @@
   "padbangers": "baseline",
   "petzoospain": "2026-11-29",
   "poloq-instruments": "baseline",
+  "precipiceaudio": "2026-12-19",
   "properstudio": "2026-11-29",
   "quirkey": "baseline",
   "saustin2010": "baseline",
@@ -187,9 +194,11 @@
   "sttm": "2026-11-21",
   "sunskiefer": "baseline",
   "swtdr34mz-afk": "2026-11-25",
+  "sxbox6621-oss": "2026-12-19",
   "theremoteviewer": "2026-12-14",
   "timomacquis": "baseline",
   "tkleisas": "2026-11-29",
+  "togomassey": "2026-12-19",
   "tonyalonsotech": "baseline",
   "unauthorised-service": "2026-12-03",
   "uncertainblume": "2026-12-08",
@@ -495,6 +504,12 @@
    ],
    "since": "2026-12-16"
   },
+  "deanslamajr": {
+   "plugins": [
+    "super-wavetable-lfo-turbo"
+   ],
+   "since": "2026-12-19"
+  },
   "dnkkit": {
    "plugins": [
     "mpc-chord-track"
@@ -603,6 +618,12 @@
    ],
    "since": "2026-11-27"
   },
+  "leirrhea": {
+   "plugins": [
+    "baglama"
+   ],
+   "since": "2026-12-19"
+  },
   "lichthaus": {
    "plugins": [
     "revvy85",
@@ -675,6 +696,12 @@
     "molgino-noxed-prism-wave"
    ],
    "since": "2026-11-19"
+  },
+  "moo-audio": {
+   "plugins": [
+    "claw-chain"
+   ],
+   "since": "2026-12-19"
   },
   "mpcplugins": {
    "plugins": [
@@ -839,6 +866,7 @@
   "argevox-speech-synth": "2026-12-13",
   "ashy-to-classy": "2026-11-22",
   "backspinz": "2026-12-11",
+  "baglama": "2026-12-19",
   "bathhouse": "2026-12-06",
   "bbrigadier": "2026-12-11",
   "beat-and-dungeon": "2026-11-26",
@@ -855,6 +883,7 @@
   "chirpz": "2026-12-15",
   "chorusensemble": "2026-11-19",
   "choruz": "2026-12-11",
+  "claw-chain": "2026-12-19",
   "clementine-xt": "baseline",
   "cluster": "2026-11-19",
   "colorful": "2026-12-15",
@@ -1158,6 +1187,7 @@
   "sturm-tp": "baseline",
   "stutterz": "2026-12-07",
   "subforce": "baseline",
+  "super-wavetable-lfo-turbo": "2026-12-19",
   "surgexxl": "baseline",
   "swayz": "2026-12-15",
   "swellz": "2026-12-15",

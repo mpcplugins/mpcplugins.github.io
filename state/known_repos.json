@@ -87,6 +87,14 @@
   "stars": 1,
   "license": "NOASSERTION"
  },
+ "sxbox6621-oss/AjavLimiterMB": {
+  "repo": "sxbox6621-oss/AjavLimiterMB",
+  "owner": "sxbox6621-oss",
+  "description": "MultiBand limiter",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "alittlesound/akaiplugins": {
   "repo": "alittlesound/akaiplugins",
   "owner": "alittlesound",
@@ -266,6 +274,14 @@
   ],
   "stars": 2,
   "license": "MIT"
+ },
+ "leirrhea/mpc-vst-banglama": {
+  "repo": "leirrhea/mpc-vst-banglama",
+  "owner": "leirrhea",
+  "description": "Baglama+ for Akai MPC (VST2 plugin port, armv7 + aarch64) with makam/53-TET tuning, tremolo, reverb, tone shaping and presets. Original instrument, sounds and concept by Safwan Matni (© 2003), ported with his permission. Unofficial, free, not affiliated with Akai/inMusic.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "Guizmoh/SUBKRUSHER-MPC": {
   "repo": "Guizmoh/SUBKRUSHER-MPC",
@@ -485,6 +501,24 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "moo-audio/claw-chain": {
+  "repo": "moo-audio/claw-chain",
+  "owner": "moo-audio",
+  "description": "Claw Chain: frequency-range (12-band spectral) sidechain for Akai MPC. Tested on MPC Live III (Gen2) and MPC One (Gen1); MPC 3 desktop; MPC Sample Knob FX.",
+  "topics": [
+   "akai-mpc",
+   "audio-plugin",
+   "mpc-live",
+   "mpc-plugin",
+   "multiband",
+   "sidechain",
+   "spectral",
+   "trackspacer",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "sd88me/mpc-vst-clementineXT": {
   "repo": "sd88me/mpc-vst-clementineXT",
   "owner": "sd88me",
@@ -673,6 +707,14 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "MeowMangler/MPC-Sample-Plugins-1.4": {
+  "repo": "MeowMangler/MPC-Sample-Plugins-1.4",
+  "owner": "MeowMangler",
+  "description": "Collection of Plugins I am currently working on",
+  "topics": [],
+  "stars": 1,
+  "license": null
+ },
  "GreasyCratez/DeadStarz": {
   "repo": "GreasyCratez/DeadStarz",
   "owner": "GreasyCratez",
@@ -852,6 +894,14 @@
   "stars": 2,
   "license": "MIT"
  },
+ "no3z/mpc-dubsiren": {
+  "repo": "no3z/mpc-dubsiren",
+  "owner": "no3z",
+  "description": "Native ARM VST2 dub siren for Akai Force/MPC OS. The engine ports BARZINE Siren Deck's siren and echo into C++, connected to sd88me's MPC wrapper, parameter system, native touchscreen skin, Q-Links and portable installer. Attribution and preserved notices are in NOTICE.md and VENDORED.md.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "nachtaktiv303/mpc-vst-dub-station": {
   "repo": "nachtaktiv303/mpc-vst-dub-station",
   "owner": "nachtaktiv303",
@@ -947,6 +997,30 @@
   "topics": [],
   "stars": 1,
   "license": "MIT"
+ },
+ "togomassey/ESP-92-1": {
+  "repo": "togomassey/ESP-92-1",
+  "owner": "togomassey",
+  "description": "Multi-effects engine inspired by Ensoniq DP/4. Native plugin for Akai MPC",
+  "topics": [
+   "akai",
+   "akai-force",
+   "akai-mpc",
+   "audio",
+   "audio-plugin",
+   "audio-processing",
+   "dp4",
+   "dsp",
+   "effects",
+   "ensoniq",
+   "mpc",
+   "mpc-plugin",
+   "multi-effect",
+   "plugin",
+   "reverb"
+  ],
+  "stars": 1,
+  "license": null
  },
  "lichthaus/mpc-vst-esque80": {
   "repo": "lichthaus/mpc-vst-esque80",
@@ -1282,6 +1356,14 @@
    "mpc-plugin",
    "vst2"
   ],
+  "stars": 1,
+  "license": "MIT"
+ },
+ "mahklo/mpc-guitar-tuner": {
+  "repo": "mahklo/mpc-guitar-tuner",
+  "owner": "mahklo",
+  "description": "Chromatic guitar tuner effect for Akai MPC (MPC Sample Knob FX, Melodee)",
+  "topics": [],
   "stars": 1,
   "license": "MIT"
  },
@@ -2456,6 +2538,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "mamedos568/pardon-dx7-synth": {
+  "repo": "mamedos568/pardon-dx7-synth",
+  "owner": "mamedos568",
+  "description": "DX7-style FM + wavetable synth plugin for standalone Akai MPC, with touch screen pages, Q-Links and effects. Works on MPC Live II.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "chlfeijao/PentaLoop": {
   "repo": "chlfeijao/PentaLoop",
   "owner": "chlfeijao",
@@ -3113,6 +3203,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "Echoscape/SERIES-9-MPC-VST": {
+  "repo": "Echoscape/SERIES-9-MPC-VST",
+  "owner": "Echoscape",
+  "description": "SERIES-9-MPC-VST",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "simonflore/live-os": {
   "repo": "simonflore/live-os",
   "owner": "simonflore",
@@ -3526,6 +3624,14 @@
   "stars": 2,
   "license": "MIT"
  },
+ "precipiceaudio/summit": {
+  "repo": "precipiceaudio/summit",
+  "owner": "precipiceaudio",
+  "description": "Summit: a free, dreamy granular effect for Akai MPC, by Precipice Audio",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "Luminous-Works/mpc-vst-sunflower": {
   "repo": "Luminous-Works/mpc-vst-sunflower",
   "owner": "Luminous-Works",
@@ -3539,6 +3645,14 @@
    "vst2"
   ],
   "stars": 1,
+  "license": "MIT"
+ },
+ "deanslamajr/emh-mpc-plugins": {
+  "repo": "deanslamajr/emh-mpc-plugins",
+  "owner": "deanslamajr",
+  "description": "VST2 plugins for the Akai MPC Live III, starting with Super Wavetable LFO Turbo",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "guerrillamilliano/SurgiQ": {
@@ -3879,6 +3993,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "precipiceaudio/valley": {
+  "repo": "precipiceaudio/valley",
+  "owner": "precipiceaudio",
+  "description": "Valley: free tempo-synced sidechain-style ducking plugin for Akai MPC (MPC OS 3.10.1+). By Precipice Audio.",
+  "topics": [],
+  "stars": 0,
+  "license": null
  },
  "sunskiefer/VARIANT": {
   "repo": "sunskiefer/VARIANT",
