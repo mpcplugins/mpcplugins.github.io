@@ -103,6 +103,14 @@
   "stars": 3,
   "license": "NOASSERTION"
  },
+ "Frogspasm/AlphaBox": {
+  "repo": "Frogspasm/AlphaBox",
+  "owner": "Frogspasm",
+  "description": "Vibe Coded synth inspired by the Roland Alpha Juno-1",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "Devko/AmbientWerk": {
   "repo": "Devko/AmbientWerk",
   "owner": "Devko",
@@ -378,6 +386,14 @@
   "stars": 2,
   "license": "NOASSERTION"
  },
+ "Echoscape/Echoscape-MPC-plugin-manager": {
+  "repo": "Echoscape/Echoscape-MPC-plugin-manager",
+  "owner": "Echoscape",
+  "description": "Echoscape MPC plugin manager",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "anthonytheinventor/chimera-mpc": {
   "repo": "anthonytheinventor/chimera-mpc",
   "owner": "anthonytheinventor",
@@ -565,14 +581,6 @@
   "stars": 0,
   "license": "LGPL-2.1"
  },
- "sunskiefer/CR1": {
-  "repo": "sunskiefer/CR1",
-  "owner": "sunskiefer",
-  "description": "CR1: one-track time-stretch sampler for Akai Force / MPC OS (ARMv7 VST2). All five stretch algorithms in one plugin: Rubber Band R3, Signalsmith Stretch, Bungee, SoundTouch and SBSMS. CHOP by transient, beat or equal parts with one part per key, COMMIT render, tempo sync, filter, 4 LFO/sequencers, 4 ADSRs, 96 factory Setups. GPL-3.0.",
-  "topics": [],
-  "stars": 1,
-  "license": "GPL-3.0"
- },
  "TwistedGenetics/Crafty-Synth": {
   "repo": "TwistedGenetics/Crafty-Synth",
   "owner": "TwistedGenetics",
@@ -604,6 +612,14 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
+ },
+ "swtdr34mz-afk/CRUISE": {
+  "repo": "swtdr34mz-afk/CRUISE",
+  "owner": "swtdr34mz-afk",
+  "description": "sb need a MUSE VST?",
+  "topics": [],
+  "stars": 8,
+  "license": "MPL-2.0"
  },
  "GreasyCratez/Crushz": {
   "repo": "GreasyCratez/Crushz",
@@ -709,14 +725,6 @@
   "stars": 0,
   "license": "AGPL-3.0"
  },
- "sunskiefer/DISTRUCTION": {
-  "repo": "sunskiefer/DISTRUCTION",
-  "owner": "sunskiefer",
-  "description": "OHMFORCE OHMICIDE virtual emulation circuit emulated for MPC OS. Kaos distortion.",
-  "topics": [],
-  "stars": 1,
-  "license": "NOASSERTION"
- },
  "jnehring/mpc-plugins": {
   "repo": "jnehring/mpc-plugins",
   "owner": "jnehring",
@@ -750,7 +758,7 @@
   "owner": "swtdr34mz-afk",
   "description": "BLADE IV",
   "topics": [],
-  "stars": 8,
+  "stars": 7,
   "license": "MPL-2.0"
  },
  "biomassa/mpc-plugins": {
@@ -809,6 +817,14 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "int3ks/DrumGrid": {
+  "repo": "int3ks/DrumGrid",
+  "owner": "int3ks",
+  "description": "mpc drum step sequenzer ",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "xdma/DigitaktBridge": {
   "repo": "xdma/DigitaktBridge",
   "owner": "xdma",
@@ -859,6 +875,14 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
+ },
+ "gmorb/mpc-vst-dragonfly-early-reflections": {
+  "repo": "gmorb/mpc-vst-dragonfly-early-reflections",
+  "owner": "gmorb",
+  "description": "Dragonfly Early Reflections reverb for MPC OS Gen1 - Port of Dragonfly Reverb Early Reflections",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
  },
  "bartvw/echo84": {
   "repo": "bartvw/echo84",
@@ -940,6 +964,14 @@
   "stars": 3,
   "license": "MIT"
  },
+ "swtdr34mz-afk/F1VE": {
+  "repo": "swtdr34mz-afk/F1VE",
+  "owner": "swtdr34mz-afk",
+  "description": "A 5-voice (or 10-voice) polysynth in the spirit of the Sequential Take 5, as a VST3 for Windows and the Mac, an AU for the Mac, a standalone app and a plugin for Akai MPC hardware. By swtdr34mz. Its sound is its own: two oscillators with the Take 5's continuous SHAPE (sine → saw → square → narrow pulse), linear FM 2>1, a 4-pole ladder low-pass with",
+  "topics": [],
+  "stars": 8,
+  "license": "MPL-2.0"
+ },
  "Luminous-Works/mpc-vst-f4-phantom": {
   "repo": "Luminous-Works/mpc-vst-f4-phantom",
   "owner": "Luminous-Works",
@@ -987,14 +1019,6 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
- },
- "sunskiefer/FM1EXXL": {
-  "repo": "sunskiefer/FM1EXXL",
-  "owner": "sunskiefer",
-  "description": "FM1 has a VCV RACK2 emu open source. Now we can run FM1 firmware's inside the force!!",
-  "topics": [],
-  "stars": 10,
-  "license": "GPL-3.0"
  },
  "GreasyCratez/FoundAndLost": {
   "repo": "GreasyCratez/FoundAndLost",
@@ -1261,6 +1285,14 @@
   "stars": 1,
   "license": "MIT"
  },
+ "gmorb/mpc-vst-dragonfly": {
+  "repo": "gmorb/mpc-vst-dragonfly",
+  "owner": "gmorb",
+  "description": "Dragonfly Room Reverb (Michael Willis, Rob van den Berg) as an MPC insert effect: small-to-medium rooms with low boost, 25 presets.",
+  "topics": [],
+  "stars": 2,
+  "license": "GPL-3.0"
+ },
  "GreasyCratez/HarmonicFet": {
   "repo": "GreasyCratez/HarmonicFet",
   "owner": "GreasyCratez",
@@ -1316,14 +1348,6 @@
   ],
   "stars": 1,
   "license": "MIT"
- },
- "sunskiefer/HOMICIDE": {
-  "repo": "sunskiefer/HOMICIDE",
-  "owner": "sunskiefer",
-  "description": "HOMICIDE companion effect: sends the track it is on into a HOMICIDE kick (side-chain A)",
-  "topics": [],
-  "stars": 1,
-  "license": "GPL-3.0"
  },
  "GreasyCratez/Howlz": {
   "repo": "GreasyCratez/Howlz",
@@ -1543,6 +1567,19 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "djluckeelefty/luckeeplug-mpc-downloads": {
+  "repo": "djluckeelefty/luckeeplug-mpc-downloads",
+  "owner": "djluckeelefty",
+  "description": "Official LuckeePlug MPC Edition public betas: effects and instruments for MPC Standalone and Apple Silicon MPC Desktop.",
+  "topics": [
+   "akai",
+   "luckeeplug",
+   "mpc",
+   "mpc-plugins"
+  ],
+  "stars": 0,
+  "license": null
+ },
  "lightlikemusic/linear": {
   "repo": "lightlikemusic/linear",
   "owner": "lightlikemusic",
@@ -1643,6 +1680,14 @@
   "stars": 1,
   "license": "MIT"
  },
+ "Ygetm999/Ygetm999-lw-manager-packages": {
+  "repo": "Ygetm999/Ygetm999-lw-manager-packages",
+  "owner": "Ygetm999",
+  "description": "Free LIVEWIRED effects and instruments for AKAI MPC (OS 3.10.1 or later, External Plugin Support on), as Akai SDK zips (-mpc-sdk.zip, one plug-in folder each, 32-bit and 64-bit builds). They are listed in the Open MPC Plugin Manager as closed-source freeware.",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "lightlikemusic/lx-800": {
   "repo": "lightlikemusic/lx-800",
   "owner": "lightlikemusic",
@@ -1698,14 +1743,6 @@
   "topics": [],
   "stars": 0,
   "license": null
- },
- "sunskiefer/MAKINA": {
-  "repo": "sunskiefer/MAKINA",
-  "owner": "sunskiefer",
-  "description": "Elektron Drumchine custom 21 voices in a functional 16voice groovebox.",
-  "topics": [],
-  "stars": 1,
-  "license": "GPL-3.0"
  },
  "sunskiefer/MANTRA": {
   "repo": "sunskiefer/MANTRA",
@@ -1812,6 +1849,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "DoctorDisco92/metalguy": {
+  "repo": "DoctorDisco92/metalguy",
+  "owner": "DoctorDisco92",
+  "description": "Rockman X100 style insert effect for Akai MPC / Force: four amp voices, BBD chorus, noise gate, strobe tuner, plate reverb and dual-tap delay.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "Fmoop/MewdyFX": {
   "repo": "Fmoop/MewdyFX",
   "owner": "Fmoop",
@@ -1899,6 +1944,14 @@
   "topics": [],
   "stars": 0,
   "license": "GPL-3.0"
+ },
+ "open-mpc/modularmpc": {
+  "repo": "open-mpc/modularmpc",
+  "owner": "open-mpc",
+  "description": "A community modular synth for Akai MPC standalone: patch cables on the touchscreen, and write your own modules",
+  "topics": [],
+  "stars": 6,
+  "license": "AGPL-3.0"
  },
  "sd88me/mpc-vst-mono101": {
   "repo": "sd88me/mpc-vst-mono101",
@@ -2200,14 +2253,6 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
- "sunskiefer/NOTES": {
-  "repo": "sunskiefer/NOTES",
-  "owner": "sunskiefer",
-  "description": "Inspired on NDLR, MIDI-only chord, drone, pad and motif generator with patterns, rhythms, a chord sequencer and a mod matrix.",
-  "topics": [],
-  "stars": 3,
-  "license": "NOASSERTION"
- },
  "3dthc/mpc-addin-nova-audio": {
   "repo": "3dthc/mpc-addin-nova-audio",
   "owner": "3dthc",
@@ -2231,6 +2276,14 @@
   "topics": [],
   "stars": 2,
   "license": "NOASSERTION"
+ },
+ "CraigDamlo/NTP-16": {
+  "repo": "CraigDamlo/NTP-16",
+  "owner": "CraigDamlo",
+  "description": "A 16-slot DCO-style oscillator-stack synthesizer for Akai MPC standalone hardware",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "GreasyCratez/Numbat": {
   "repo": "GreasyCratez/Numbat",
@@ -2307,6 +2360,20 @@
    "vst2"
   ],
   "stars": 5,
+  "license": "GPL-3.0"
+ },
+ "mkissing/osirus_mpc_optimized": {
+  "repo": "mkissing/osirus_mpc_optimized",
+  "owner": "mkissing",
+  "description": "Osirus 1024 P4 for ARM64 MPC standalone. DSP56300 Virus emulation with lower memory use and 1,024 banks. Bring your own ROM. GPL-3.0-only.",
+  "topics": [
+   "arm64",
+   "dsp56300",
+   "mpc",
+   "synthesizer",
+   "vst2"
+  ],
+  "stars": 0,
   "license": "GPL-3.0"
  },
  "dnkkit/OsTirusMPC": {
@@ -2389,6 +2456,22 @@
   "stars": 0,
   "license": "MIT"
  },
+ "chlfeijao/PentaLoop": {
+  "repo": "chlfeijao/PentaLoop",
+  "owner": "chlfeijao",
+  "description": "Criação / Created by: Carlos H L Feijão (Synth Patch Vault)",
+  "topics": [],
+  "stars": 2,
+  "license": "NOASSERTION"
+ },
+ "audiomyweb/rubikod-xtrim": {
+  "repo": "audiomyweb/rubikod-xtrim",
+  "owner": "audiomyweb",
+  "description": "X'TRIM by RubiKod / MÜSSLIN: a synthesizer for melodic electronic music with 612 presets and six pages (MAIN, FX, OSC, ENV, LFO, GATE).",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "stampman3000-jpg/phase": {
   "repo": "stampman3000-jpg/phase",
   "owner": "stampman3000-jpg",
@@ -2456,6 +2539,14 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "swtdr34mz-afk/PIPAPO": {
+  "repo": "swtdr34mz-afk/PIPAPO",
+  "owner": "swtdr34mz-afk",
+  "description": "SUM 41",
+  "topics": [],
+  "stars": 11,
+  "license": "MPL-2.0"
  },
  "justinknight93/pitchsnap": {
   "repo": "justinknight93/pitchsnap",
@@ -3376,14 +3467,6 @@
   "stars": 1,
   "license": "MIT"
  },
- "sunskiefer/STROBE": {
-  "repo": "sunskiefer/STROBE",
-  "owner": "sunskiefer",
-  "description": "STROBE:  hex-spiral sequencer for Akai Force / MPC OS, by L'Cronx.",
-  "topics": [],
-  "stars": 2,
-  "license": "NOASSERTION"
- },
  "GreasyCratez/Strumz": {
   "repo": "GreasyCratez/Strumz",
   "owner": "GreasyCratez",
@@ -3813,6 +3896,34 @@
   "stars": 3,
   "license": "GPL-3.0"
  },
+ "vadzaa-jpg/vd-mid-tube-eq-mpc": {
+  "repo": "vadzaa-jpg/vd-mid-tube-eq-mpc",
+  "owner": "vadzaa-jpg",
+  "description": "Free passive tube midrange EQ plugin for Akai MPC (circuit model, early build)",
+  "topics": [
+   "akai-mpc",
+   "equalizer",
+   "mpc-plugin",
+   "tube-eq",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": null
+ },
+ "vadzaa-jpg/vd-tube-eq-mpc": {
+  "repo": "vadzaa-jpg/vd-tube-eq-mpc",
+  "owner": "vadzaa-jpg",
+  "description": "Free passive tube program EQ plugin for Akai MPC (circuit model, early build)",
+  "topics": [
+   "akai-mpc",
+   "equalizer",
+   "mpc-plugin",
+   "tube-eq",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": null
+ },
  "ShoveD01/Wulz": {
   "repo": "ShoveD01/Wulz",
   "owner": "ShoveD01",
@@ -4088,13 +4199,5 @@
   "topics": [],
   "stars": 0,
   "license": "MIT"
- },
- "sunskiefer/ZYNTH2": {
-  "repo": "sunskiefer/ZYNTH2",
-  "owner": "sunskiefer",
-  "description": "Second release of ZYNTH by L'Cronx a synthesis based on weird voices!!! ",
-  "topics": [],
-  "stars": 2,
-  "license": "NOASSERTION"
  }
 }

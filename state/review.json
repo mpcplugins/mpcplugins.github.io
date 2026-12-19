@@ -10,6 +10,14 @@
    ]
   },
   {
+   "repo": "sunskiefer/CR1",
+   "name": "CR1",
+   "version": "0.1.4",
+   "why": [
+    "same plugin ID as repaired-862117358-cr1, repaired-862117706-cr1 (maybe a copy)"
+   ]
+  },
+  {
    "repo": "sd88me/mpc-vst-cratedigger",
    "name": "Crate Digger",
    "version": "2.2.4",
@@ -23,22 +31,6 @@
    "version": "1.0.2",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
-   ]
-  },
-  {
-   "repo": "swtdr34mz-afk/ARIA",
-   "name": "CRUISE",
-   "version": "2.4",
-   "why": [
-    "same plugin ID as swtdr34mz-afk-cruise (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "swtdr34mz-afk/CRUISE",
-   "name": "CRUISE",
-   "version": "2.4",
-   "why": [
-    "same plugin ID as cruise (maybe a copy)"
    ]
   },
   {
@@ -58,19 +50,11 @@
    ]
   },
   {
-   "repo": "gmorb/mpc-vst-dragonfly",
-   "name": "Early Reflections",
-   "version": "1.3.1",
+   "repo": "sunskiefer/DISTRUCTION",
+   "name": "DISTRUCTION",
+   "version": "0.2.3",
    "why": [
-    "same plugin ID as gmorb-early-reflections (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "gmorb/mpc-vst-dragonfly-early-reflections",
-   "name": "Early Reflections",
-   "version": "1.3.1",
-   "why": [
-    "same plugin ID as early-reflections (maybe a copy)"
+    "same plugin ID as repaired-867927317-distruction, repaired-867927544-distruction (maybe a copy)"
    ]
   },
   {
@@ -90,27 +74,19 @@
    ]
   },
   {
-   "repo": "swtdr34mz-afk/F1VE",
-   "name": "F1VE",
-   "version": "2.2",
-   "why": [
-    "same plugin ID as swtdr34mz-afk-f1ve (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "swtdr34mz-afk/FAKE5",
-   "name": "F1VE",
-   "version": "2.2",
-   "why": [
-    "same plugin ID as f1ve (maybe a copy)"
-   ]
-  },
-  {
    "repo": "Bombest-Audio/op1-fx",
    "name": "Fm",
    "version": "0.6.0",
    "why": [
     "same plugin ID as op1-suite (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "sunskiefer/FM1EXXL",
+   "name": "FM1EXXL",
+   "version": "0.1.13",
+   "why": [
+    "same plugin ID as repaired-838719859-fm1exxl, repaired-838719909-fm1exxl, repaired-842271616-fm1exxl, repaired-842271679-fm1exxl, repaired-847461219-fm1exxl, repaired-847461365-fm1exxl (maybe a copy)"
    ]
   },
   {
@@ -139,19 +115,27 @@
    ]
   },
   {
-   "repo": "gmorb/mpc-vst-dragonfly",
-   "name": "Hall",
-   "version": "1.3.1",
+   "repo": "sunskiefer/HOMICIDE",
+   "name": "HOMICIDE",
+   "version": "0.1.6",
    "why": [
-    "same plugin ID as gmorb-hall (maybe a copy)"
+    "same plugin ID as repaired-867621613-homicide, repaired-867621999-homicide, repaired-903312661-homicide, repaired-903313274-homicide (maybe a copy)"
    ]
   },
   {
-   "repo": "gmorb/mpc-vst-dragonfly-hall",
-   "name": "Hall",
-   "version": "1.3.0",
+   "repo": "sunskiefer/HOMICIDE",
+   "name": "HOMICIDE D",
+   "version": "0.1.2",
    "why": [
-    "same plugin ID as hall (maybe a copy)"
+    "same plugin ID as repaired-867596681-homicide-d, repaired-867621576-homicide-d, repaired-903311821-homicide-d, repaired-903311860-homicide-d (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "sunskiefer/HOMICIDE",
+   "name": "HOMICIDE S",
+   "version": "0.1.2",
+   "why": [
+    "same plugin ID as repaired-867621073-homicide-s, repaired-867621163-homicide-s, repaired-903312000-homicide-s, repaired-903312048-homicide-s (maybe a copy)"
    ]
   },
   {
@@ -211,6 +195,14 @@
    ]
   },
   {
+   "repo": "sunskiefer/MAKINA",
+   "name": "MAKINA",
+   "version": "0.1.4",
+   "why": [
+    "same plugin ID as repaired-829695338-makina, repaired-832099383-makina, repaired-832100092-makina (maybe a copy)"
+   ]
+  },
+  {
    "repo": "sunskiefer/Meta4MPCXXL",
    "name": "Meta4MPCXXL",
    "version": "0.1.2",
@@ -227,22 +219,6 @@
    ]
   },
   {
-   "repo": "DoctorDisco92/metaldude",
-   "name": "MetalGuy",
-   "version": "1.3.0",
-   "why": [
-    "same plugin ID as doctordisco92-metalguy (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "DoctorDisco92/metalguy",
-   "name": "MetalGuy",
-   "version": "1.3.0",
-   "why": [
-    "same plugin ID as metalguy (maybe a copy)"
-   ]
-  },
-  {
    "repo": "shhQuiet/MPCMidiTransport",
    "name": "MIDI Transport",
    "version": "1.1.0",
@@ -256,22 +232,6 @@
    "version": "1.0.1",
    "why": [
     "installer does: remounts system read-write"
-   ]
-  },
-  {
-   "repo": "open-mpc/modularmpc",
-   "name": "ModularMPC",
-   "version": "1.2.1",
-   "why": [
-    "same plugin ID as open-mpc-modularmpc (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "open-mpc/ModularMPC",
-   "name": "ModularMPC",
-   "version": "1.2.1",
-   "why": [
-    "same plugin ID as modularmpc (maybe a copy)"
    ]
   },
   {
@@ -466,6 +426,15 @@
    ]
   },
   {
+   "repo": "MPCCloudSync/MPCCloudSync",
+   "name": "MPCCloudSync",
+   "version": "1.2.18",
+   "why": [
+    "risky functions: runs programs",
+    "installer does: remounts system read-write"
+   ]
+  },
+  {
    "repo": "jacob-sabella/mpc-vst-nam",
    "name": "NAM",
    "version": "1.1.2",
@@ -491,11 +460,28 @@
    ]
   },
   {
+   "repo": "sunskiefer/NOTES",
+   "name": "NOTES",
+   "version": "0.2.2",
+   "why": [
+    "same plugin ID as repaired-837512150-notes (maybe a copy)"
+   ]
+  },
+  {
    "repo": "Bombest-Audio/op1-fx",
    "name": "OP1 Suite",
    "version": "0.6.0",
    "why": [
     "same plugin ID as fm (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/open-mpc.github.io",
+   "name": "OpenMPC Plugin Manager",
+   "version": "2.5.3",
+   "why": [
+    "risky functions: internet, loads code, runs programs, web server",
+    "same plugin ID as plugin-manager-g2 (maybe a copy)"
    ]
   },
   {
@@ -524,43 +510,11 @@
    ]
   },
   {
-   "repo": "swtdr34mz-afk/PEEK",
-   "name": "PIPAPO",
-   "version": "1.8.15",
-   "why": [
-    "same plugin ID as swtdr34mz-afk-pipapo (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "swtdr34mz-afk/PIPAPO",
-   "name": "PIPAPO",
-   "version": "1.8.15",
-   "why": [
-    "same plugin ID as pipapo (maybe a copy)"
-   ]
-  },
-  {
    "repo": "timomacquis/piRemote-Force",
    "name": "piRemote",
    "version": "0.1.0",
    "why": [
     "risky functions: web server"
-   ]
-  },
-  {
-   "repo": "gmorb/mpc-vst-dragonfly",
-   "name": "Plate",
-   "version": "1.3.1",
-   "why": [
-    "same plugin ID as gmorb-plate (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "gmorb/mpc-vst-dragonfly-plate",
-   "name": "Plate",
-   "version": "1.3.0",
-   "why": [
-    "same plugin ID as plate (maybe a copy)"
    ]
   },
   {
@@ -582,11 +536,20 @@
    ]
   },
   {
-   "repo": "open-mpc/plugin-manager",
+   "repo": "open-mpc/open-mpc.github.io",
    "name": "Plugin Manager G2",
    "version": "2.5.3",
    "why": [
-    "risky functions: internet, loads code, runs programs, web server"
+    "risky functions: internet, loads code, runs programs, web server",
+    "same plugin ID as openmpc-plugin-manager (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "Echoscape/Echoscape-MPC-plugin-manager",
+   "name": "plugin store",
+   "version": "1.1.0",
+   "why": [
+    "risky functions: internet"
    ]
   },
   {
@@ -606,19 +569,279 @@
    ]
   },
   {
-   "repo": "gmorb/mpc-vst-dragonfly",
-   "name": "Room",
-   "version": "1.3.1",
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 808884365 STROBE",
+   "version": "0.6.0",
    "why": [
-    "same plugin ID as gmorb-room (maybe a copy)"
+    "same plugin ID as repaired-808884480-strobe, strobe (maybe a copy)"
    ]
   },
   {
-   "repo": "gmorb/mpc-vst-dragonfly-room",
-   "name": "Room",
-   "version": "1.3.0",
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 808884480 STROBE",
+   "version": "0.6.0",
    "why": [
-    "same plugin ID as room (maybe a copy)"
+    "same plugin ID as repaired-808884365-strobe, strobe (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 829695338 MAKINA",
+   "version": "0.1.3",
+   "why": [
+    "same plugin ID as makina, repaired-832099383-makina, repaired-832100092-makina (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 832099383 MAKINA",
+   "version": "0.1.4",
+   "why": [
+    "same plugin ID as makina, repaired-829695338-makina, repaired-832100092-makina (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 832100092 MAKINA",
+   "version": "0.1.4",
+   "why": [
+    "same plugin ID as makina, repaired-829695338-makina, repaired-832099383-makina (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 832293223 ZYNTH2",
+   "version": "0.2.0",
+   "why": [
+    "same plugin ID as repaired-832293235-zynth2, repaired-896432596-zynth2, repaired-896432602-zynth2, zynth2 (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 832293235 ZYNTH2",
+   "version": "0.2.0",
+   "why": [
+    "same plugin ID as repaired-832293223-zynth2, repaired-896432596-zynth2, repaired-896432602-zynth2, zynth2 (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 837512150 NOTES",
+   "version": "0.2.2",
+   "why": [
+    "same plugin ID as notes (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 838719859 FM1EXXL",
+   "version": "0.1.5",
+   "why": [
+    "same plugin ID as fm1exxl, repaired-838719909-fm1exxl, repaired-842271616-fm1exxl, repaired-842271679-fm1exxl, repaired-847461219-fm1exxl, repaired-847461365-fm1exxl (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 838719909 FM1EXXL",
+   "version": "0.1.5",
+   "why": [
+    "same plugin ID as fm1exxl, repaired-838719859-fm1exxl, repaired-842271616-fm1exxl, repaired-842271679-fm1exxl, repaired-847461219-fm1exxl, repaired-847461365-fm1exxl (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 842271616 FM1EXXL",
+   "version": "0.1.9",
+   "why": [
+    "same plugin ID as fm1exxl, repaired-838719859-fm1exxl, repaired-838719909-fm1exxl, repaired-842271679-fm1exxl, repaired-847461219-fm1exxl, repaired-847461365-fm1exxl (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 842271679 FM1EXXL",
+   "version": "0.1.9",
+   "why": [
+    "same plugin ID as fm1exxl, repaired-838719859-fm1exxl, repaired-838719909-fm1exxl, repaired-842271616-fm1exxl, repaired-847461219-fm1exxl, repaired-847461365-fm1exxl (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 847461219 FM1EXXL",
+   "version": "0.1.13",
+   "why": [
+    "same plugin ID as fm1exxl, repaired-838719859-fm1exxl, repaired-838719909-fm1exxl, repaired-842271616-fm1exxl, repaired-842271679-fm1exxl, repaired-847461365-fm1exxl (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 847461365 FM1EXXL",
+   "version": "0.1.13",
+   "why": [
+    "same plugin ID as fm1exxl, repaired-838719859-fm1exxl, repaired-838719909-fm1exxl, repaired-842271616-fm1exxl, repaired-842271679-fm1exxl, repaired-847461219-fm1exxl (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 860151048 WEBSHRUB",
+   "version": "0.1.8",
+   "why": [
+    "risky functions: internet, loads code, runs programs, stops programs, system changes, web server",
+    "same plugin ID as repaired-861789455-webshrub, webshrub (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 861789455 WEBSHRUB",
+   "version": "0.1.8",
+   "why": [
+    "failed the file check: needs a newer system library (glibc 2.38) than MPC OS has",
+    "risky functions: internet, loads code, runs programs, stops programs, system changes, web server",
+    "same plugin ID as repaired-860151048-webshrub, webshrub (maybe a copy)",
+    "download pulled by the safety check"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 862117358 CR1",
+   "version": "0.1.4",
+   "why": [
+    "same plugin ID as cr1, repaired-862117706-cr1 (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 862117706 CR1",
+   "version": "0.1.4",
+   "why": [
+    "same plugin ID as cr1, repaired-862117358-cr1 (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 867596681 HOMICIDE D",
+   "version": "0.1.1",
+   "why": [
+    "same plugin ID as homicide-d, repaired-867621576-homicide-d, repaired-903311821-homicide-d, repaired-903311860-homicide-d (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 867621073 HOMICIDE S",
+   "version": "0.1.1",
+   "why": [
+    "same plugin ID as homicide-s, repaired-867621163-homicide-s, repaired-903312000-homicide-s, repaired-903312048-homicide-s (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 867621163 HOMICIDE S",
+   "version": "0.1.1",
+   "why": [
+    "same plugin ID as homicide-s, repaired-867621073-homicide-s, repaired-903312000-homicide-s, repaired-903312048-homicide-s (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 867621576 HOMICIDE D",
+   "version": "0.1.1",
+   "why": [
+    "same plugin ID as homicide-d, repaired-867596681-homicide-d, repaired-903311821-homicide-d, repaired-903311860-homicide-d (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 867621613 HOMICIDE",
+   "version": "0.1.5",
+   "why": [
+    "same plugin ID as homicide, repaired-867621999-homicide, repaired-903312661-homicide, repaired-903313274-homicide (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 867621999 HOMICIDE",
+   "version": "0.1.5",
+   "why": [
+    "same plugin ID as homicide, repaired-867621613-homicide, repaired-903312661-homicide, repaired-903313274-homicide (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 867927317 DISTRUCTION",
+   "version": "0.2.3",
+   "why": [
+    "same plugin ID as distruction, repaired-867927544-distruction (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 867927544 DISTRUCTION",
+   "version": "0.2.3",
+   "why": [
+    "same plugin ID as distruction, repaired-867927317-distruction (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 896432596 ZYNTH2",
+   "version": "0.2.1",
+   "why": [
+    "same plugin ID as repaired-832293223-zynth2, repaired-832293235-zynth2, repaired-896432602-zynth2, zynth2 (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 896432602 ZYNTH2",
+   "version": "0.2.1",
+   "why": [
+    "same plugin ID as repaired-832293223-zynth2, repaired-832293235-zynth2, repaired-896432596-zynth2, zynth2 (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 903311821 HOMICIDE D",
+   "version": "0.1.2",
+   "why": [
+    "same plugin ID as homicide-d, repaired-867596681-homicide-d, repaired-867621576-homicide-d, repaired-903311860-homicide-d (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 903311860 HOMICIDE D",
+   "version": "0.1.2",
+   "why": [
+    "same plugin ID as homicide-d, repaired-867596681-homicide-d, repaired-867621576-homicide-d, repaired-903311821-homicide-d (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 903312000 HOMICIDE S",
+   "version": "0.1.2",
+   "why": [
+    "same plugin ID as homicide-s, repaired-867621073-homicide-s, repaired-867621163-homicide-s, repaired-903312048-homicide-s (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 903312048 HOMICIDE S",
+   "version": "0.1.2",
+   "why": [
+    "same plugin ID as homicide-s, repaired-867621073-homicide-s, repaired-867621163-homicide-s, repaired-903312000-homicide-s (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 903312661 HOMICIDE",
+   "version": "0.1.6",
+   "why": [
+    "same plugin ID as homicide, repaired-867621613-homicide, repaired-867621999-homicide, repaired-903313274-homicide (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "open-mpc/mpc-vst-plugins",
+   "name": "repaired 903313274 HOMICIDE",
+   "version": "0.1.6",
+   "why": [
+    "same plugin ID as homicide, repaired-867621613-homicide, repaired-867621999-homicide, repaired-903312661-homicide (maybe a copy)"
    ]
   },
   {
@@ -651,6 +874,14 @@
    "version": "0.7.2",
    "why": [
     "risky functions: internet"
+   ]
+  },
+  {
+   "repo": "sunskiefer/STROBE",
+   "name": "STROBE",
+   "version": "0.6.0",
+   "why": [
+    "same plugin ID as repaired-808884365-strobe, repaired-808884480-strobe (maybe a copy)"
    ]
   },
   {
@@ -704,44 +935,13 @@
    ]
   },
   {
-   "repo": "vadzaa-jpg/vd-audio-downloads",
-   "name": "VD Mid Tube EQ",
-   "version": "0.1.1",
-   "why": [
-    "same plugin ID as vadzaa-jpg-vd-mid-tube-eq (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "vadzaa-jpg/vd-mid-tube-eq-mpc",
-   "name": "VD Mid Tube EQ",
-   "version": "0.1.1",
-   "why": [
-    "same plugin ID as vd-mid-tube-eq (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "vadzaa-jpg/vd-audio-downloads",
-   "name": "VD Tube EQ",
-   "version": "0.1.1",
-   "why": [
-    "same plugin ID as vadzaa-jpg-vd-tube-eq (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "vadzaa-jpg/vd-tube-eq-mpc",
-   "name": "VD Tube EQ",
-   "version": "0.1.1",
-   "why": [
-    "same plugin ID as vd-tube-eq (maybe a copy)"
-   ]
-  },
-  {
    "repo": "sunskiefer/WEBSHRUB",
    "name": "WEBSHRUB",
    "version": "0.1.8",
    "why": [
     "failed the file check: needs a newer system library (glibc 2.38) than MPC OS has",
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server",
+    "same plugin ID as repaired-860151048-webshrub, repaired-861789455-webshrub (maybe a copy)",
     "download pulled by the safety check"
    ]
   },
@@ -751,6 +951,14 @@
    "version": "0.3.1",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
+   "repo": "sunskiefer/ZYNTH2",
+   "name": "ZYNTH2",
+   "version": "0.2.0",
+   "why": [
+    "same plugin ID as repaired-832293223-zynth2, repaired-832293235-zynth2, repaired-896432596-zynth2, repaired-896432602-zynth2 (maybe a copy)"
    ]
   }
  ]

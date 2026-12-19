@@ -61,14 +61,17 @@
   "CLVRK3": "baseline",
   "CRTTek": "2026-12-06",
   "Cmackg": "2026-12-08",
+  "CraigDamlo": "2026-12-19",
   "DUCKTILAR-MPC": "2026-12-14",
   "Devko": "baseline",
   "DjRcreator": "2026-12-04",
   "DoctorDisco92": "2026-12-14",
   "DumaDos": "2026-12-10",
+  "Echoscape": "2026-12-19",
   "Eurikon": "baseline",
   "Fmoop": "2026-12-14",
   "Forge-Audio": "2026-11-19",
+  "Frogspasm": "2026-12-19",
   "GreasyCratez": "2026-11-29",
   "GreasySavage": "2026-11-21",
   "Guizmoh": "2026-12-03",
@@ -94,9 +97,11 @@
   "TwistedGenetics": "2026-11-29",
   "WizKalifaQ": "2026-12-14",
   "Yan-1977": "baseline",
+  "Ygetm999": "2026-12-19",
   "alittlesound": "2026-12-08",
   "anthonytheinventor": "baseline",
   "asearan": "baseline",
+  "audiomyweb": "2026-12-19",
   "ayhamthemayhem": "2026-12-12",
   "baktagurk": "2026-11-29",
   "bartvw": "2026-12-12",
@@ -105,9 +110,11 @@
   "biomassa": "2026-11-29",
   "burgerbarn": "baseline",
   "chighja": "2026-12-03",
+  "chlfeijao": "2026-12-19",
   "cjnolet": "2026-12-16",
   "createdculture": "2026-12-16",
   "cristobaldion": "2026-12-16",
+  "djluckeelefty": "2026-12-19",
   "djokenzi": "baseline",
   "djru5h": "2026-12-14",
   "dnkkit": "baseline",
@@ -127,6 +134,7 @@
   "gmorb": "baseline",
   "gonziWeb": "2026-11-26",
   "guerrillamilliano": "2026-12-14",
+  "int3ks": "2026-12-19",
   "iridescence-audio": "2026-12-09",
   "jacob-sabella": "baseline",
   "jamiefaye": "2026-11-21",
@@ -155,6 +163,7 @@
   "michaelmenesescs": "2026-11-27",
   "mitchoster": "baseline",
   "mjasikowski": "2026-11-21",
+  "mkissing": "2026-12-19",
   "mmiroshnikov": "baseline",
   "molgino": "baseline",
   "mpcplugins": "2026-11-19",
@@ -289,6 +298,12 @@
     "mpc-radio"
    ],
    "since": "2026-11-19"
+  },
+  "Frogspasm": {
+   "plugins": [
+    "alphabox"
+   ],
+   "since": "2026-12-19"
   },
   "GreasyCratez": {
    "plugins": [
@@ -816,6 +831,7 @@
   "air3": "2026-11-19",
   "alloy": "2026-12-08",
   "alpha": "baseline",
+  "alphabox": "2026-12-19",
   "amgr": "2026-11-24",
   "anvil": "2026-12-01",
   "arena100": "2026-12-14",
