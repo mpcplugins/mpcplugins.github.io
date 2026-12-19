@@ -229,6 +229,17 @@ def check_repo(info, log):
     return entries
 
 
+def live_before(plugins, history, found_repos):
+    """Ids already on the published list on an earlier night. The repo must have been known by then too, so a new repo
+    that takes over a plugin's page address does not count as the plugin that was there."""
+    out = set()
+    for p in plugins:
+        known = (found_repos.get(p["repo"]) or {}).get("found", "")
+        if any(p["id"] in ids and known <= day for day, ids in history.items()):
+            out.add(p["id"])
+    return out
+
+
 def trending(final, today):
     """Downloads gained over the last 7 days, from our own nightly history."""
     hist = load_json(HISTORY, {})
@@ -380,7 +391,8 @@ def main(argv=None):
     final = safety.apply_yanks(final, set(overrides.get("yank", [])))
     if args.inspect:
         log("   safety checks (each new download checked once)")
-        final = safety.check_plugins(final, os.path.join(STATE_DIR, "inspect.json"), log=log)
+        final = safety.check_plugins(final, os.path.join(STATE_DIR, "inspect.json"), log=log,
+                                     was_live=live_before(final, load_json(HISTORY, {}), found_repos))
     # A plugin only our own search found goes live only when its files passed every check;
     # anything doubtful waits in state/review.json for a person.
     live = []
