@@ -175,6 +175,25 @@ def merge_same_maker(plugins, log=print):
     return plugins
 
 
+def mark_same_uids(plugins):
+    """Flag plugins that share a plugin ID (same_uid_as). Returns how many IDs are shared. A zip kept in a repo folder never counts
+    against a plugin its maker properly released: some repos keep copies of other makers' zips, and only the copy gets the flag
+    (on 2026-12-19 one such repo knocked 10 good plugins off the list)."""
+    def in_folder(p):
+        return any(b.get("blob") for b in (p["latest"].get("builds") or {}).values())
+    uids = {}
+    for p in plugins:
+        if _uid(p):
+            uids.setdefault(_uid(p), []).append(p)
+    for ps in uids.values():
+        released = {p["id"] for p in ps if not in_folder(p)}
+        for p in ps:
+            others = (released if p["id"] in released else {x["id"] for x in ps}) - {p["id"]}
+            if others:
+                p["same_uid_as"] = sorted(others)
+    return sum(1 for ps in uids.values() if len(ps) > 1)
+
+
 def check_plugins(plugins, cache_path, log=print, workers=4, max_downloads=1500):
     """Run safety checks; pulls bad versions. Returns the updated plugin list."""
     cache = load(cache_path)
@@ -292,16 +311,7 @@ def check_plugins(plugins, cache_path, log=print, workers=4, max_downloads=1500)
     plugins = merge_uid_renames(plugins, log)
 
     # the same VST plugin ID in two different plugins: MPC can load one in place of the other
-    uids = {}
-    for p in plugins:
-        if _uid(p):
-            uids.setdefault(_uid(p), set()).add(p["id"])
-    for u, ids_ in uids.items():
-        if len(ids_) > 1:
-            for p in plugins:
-                if p["id"] in ids_:
-                    p["same_uid_as"] = sorted(ids_ - {p["id"]})
-    clashes = sum(1 for ids_ in uids.values() if len(ids_) > 1)
+    clashes = mark_same_uids(plugins)
     if clashes:
         log("   %d plugin IDs used by more than one plugin" % clashes)
 
