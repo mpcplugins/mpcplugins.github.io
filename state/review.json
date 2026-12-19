@@ -10,14 +10,6 @@
    ]
   },
   {
-   "repo": "sunskiefer/CR1",
-   "name": "CR1",
-   "version": "0.1.4",
-   "why": [
-    "same plugin ID as repaired-862117358-cr1, repaired-862117706-cr1 (maybe a copy)"
-   ]
-  },
-  {
    "repo": "sd88me/mpc-vst-cratedigger",
    "name": "Crate Digger",
    "version": "2.2.4",
@@ -50,11 +42,19 @@
    ]
   },
   {
-   "repo": "sunskiefer/DISTRUCTION",
-   "name": "DISTRUCTION",
-   "version": "0.2.3",
+   "repo": "saustin2010/mpc-vst-incipience",
+   "name": "DRUM Incipience",
+   "version": "1.1.1",
    "why": [
-    "same plugin ID as repaired-867927317-distruction, repaired-867927544-distruction (maybe a copy)"
+    "risky functions: stops programs"
+   ]
+  },
+  {
+   "repo": "saustin2010/mpc-vst-percolator",
+   "name": "DRUM Percolator",
+   "version": "2.1.0",
+   "why": [
+    "risky functions: stops programs"
    ]
   },
   {
@@ -83,19 +83,27 @@
   },
   {
    "repo": "sunskiefer/FM1EXXL",
-   "name": "FM1EXXL",
-   "version": "0.1.13",
-   "why": [
-    "same plugin ID as repaired-838719859-fm1exxl, repaired-838719909-fm1exxl, repaired-842271616-fm1exxl, repaired-842271679-fm1exxl, repaired-847461219-fm1exxl, repaired-847461365-fm1exxl (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "sunskiefer/FM1EXXL",
    "name": "FM1EXXL engines",
    "version": "0.2.1",
    "why": [
     "failed the file check: no MPC plugin library (ARM .so) found inside",
     "download pulled by the safety check"
+   ]
+  },
+  {
+   "repo": "saustin2010/mpc-vst-incipience",
+   "name": "FX Incipience OUT",
+   "version": "1.1.1",
+   "why": [
+    "risky functions: stops programs"
+   ]
+  },
+  {
+   "repo": "saustin2010/mpc-vst-percolator",
+   "name": "FX Percolator OUT",
+   "version": "2.1.0",
+   "why": [
+    "risky functions: stops programs"
    ]
   },
   {
@@ -112,30 +120,6 @@
    "version": "1.1.0",
    "why": [
     "risky functions: internet, runs programs, stops programs"
-   ]
-  },
-  {
-   "repo": "sunskiefer/HOMICIDE",
-   "name": "HOMICIDE",
-   "version": "0.1.6",
-   "why": [
-    "same plugin ID as repaired-867621613-homicide, repaired-867621999-homicide, repaired-903312661-homicide, repaired-903313274-homicide (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "sunskiefer/HOMICIDE",
-   "name": "HOMICIDE D",
-   "version": "0.1.2",
-   "why": [
-    "same plugin ID as repaired-867596681-homicide-d, repaired-867621576-homicide-d, repaired-903311821-homicide-d, repaired-903311860-homicide-d (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "sunskiefer/HOMICIDE",
-   "name": "HOMICIDE S",
-   "version": "0.1.2",
-   "why": [
-    "same plugin ID as repaired-867621073-homicide-s, repaired-867621163-homicide-s, repaired-903312000-homicide-s, repaired-903312048-homicide-s (maybe a copy)"
    ]
   },
   {
@@ -192,14 +176,6 @@
    "version": "0.4.1",
    "why": [
     "same plugin ID as machinemodule-tap (maybe a copy)"
-   ]
-  },
-  {
-   "repo": "sunskiefer/MAKINA",
-   "name": "MAKINA",
-   "version": "0.1.4",
-   "why": [
-    "same plugin ID as repaired-829695338-makina, repaired-832099383-makina, repaired-832100092-makina (maybe a copy)"
    ]
   },
   {
@@ -457,14 +433,6 @@
    "why": [
     "risky functions: loads code, runs programs, stops programs, web server",
     "installer does: downloads files"
-   ]
-  },
-  {
-   "repo": "sunskiefer/NOTES",
-   "name": "NOTES",
-   "version": "0.2.2",
-   "why": [
-    "same plugin ID as repaired-837512150-notes (maybe a copy)"
    ]
   },
   {
@@ -869,19 +837,19 @@
    ]
   },
   {
+   "repo": "neumetal/sdr-radio-mpc",
+   "name": "SDR Radio",
+   "version": "0.5.0",
+   "why": [
+    "risky functions: web server"
+   ]
+  },
+  {
    "repo": "hed0rah/skywave-mpc",
    "name": "Skywave",
    "version": "0.7.2",
    "why": [
     "risky functions: internet"
-   ]
-  },
-  {
-   "repo": "sunskiefer/STROBE",
-   "name": "STROBE",
-   "version": "0.6.0",
-   "why": [
-    "same plugin ID as repaired-808884365-strobe, repaired-808884480-strobe (maybe a copy)"
    ]
   },
   {
@@ -898,6 +866,22 @@
    "version": "0.3.4",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
+   "repo": "saustin2010/mpc-vst-obxd",
+   "name": "SYN OB Xd",
+   "version": "1.1.1",
+   "why": [
+    "same plugin ID as ob-xd (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "saustin2010/mpc-vst-open303",
+   "name": "SYN Open303",
+   "version": "1.2.1",
+   "why": [
+    "same plugin ID as acid-303 (maybe a copy)"
    ]
   },
   {
@@ -951,14 +935,6 @@
    "version": "0.3.1",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
-   ]
-  },
-  {
-   "repo": "sunskiefer/ZYNTH2",
-   "name": "ZYNTH2",
-   "version": "0.2.0",
-   "why": [
-    "same plugin ID as repaired-832293223-zynth2, repaired-832293235-zynth2, repaired-896432596-zynth2, repaired-896432602-zynth2 (maybe a copy)"
    ]
   }
  ]
