@@ -57,7 +57,7 @@ def _check_version(version, cache, budget):
     """Check every build of one version (cached). Returns {kind: result}."""
     results = {}
     for kind, b in version.get("builds", {}).items():
-        sha = b.get("sha256")
+        sha = b.get("sha256") or ("git:" + b["blob"] if b.get("blob") else None)   # a zip kept in the repo has only a git id
         with _lock:
             hit = cache.get(sha) if sha else None
         if hit is not None and hit.get("v") != inspect.VERSION and not hit.get("problems"):
@@ -67,13 +67,21 @@ def _check_version(version, cache, budget):
                 if budget[0] <= 0:
                     continue
                 budget[0] -= 1
-            hit = inspect.check_zip(b["url"], sha, kind)
+            hit = inspect.check_zip(b["url"], b.get("sha256"), kind)
             if hit.get("sha256"):
                 with _lock:
                     cache[hit["sha256"]] = hit
                     if sha and sha != hit["sha256"]:
                         cache[sha] = hit
+        if b.get("blob") and not b.get("sha256"):
+            b["sha256"] = hit.get("sha256")          # MPC Plugins Manager checks every download against this
         results[kind] = hit
+    # a zip kept in the repo with no CPU in its name ('X_MPC.zip') that holds both 32-bit and 64-bit code works on both MPCs
+    b, hit = version.get("builds", {}).get("gen1"), results.get("gen1")
+    if b and b.get("blob") and hit and "sdk" not in version["builds"]:
+        if {"arm32", "arm64"} <= {l.get("cpu") for l in hit.get("libraries", [])}:
+            version["builds"]["sdk"] = version["builds"].pop("gen1")
+            results["sdk"] = results.pop("gen1")
     return results
 
 
@@ -133,6 +141,40 @@ def merge_uid_renames(plugins, log=print):
     return [p for p in plugins if p["id"] not in gone]
 
 
+def _version_key(p):
+    return [int(n) for n in re.findall(r"\d+", p["latest"]["version"].split("-")[0])]
+
+
+def merge_same_maker(plugins, log=print):
+    """One maker posting the same plugin in two of their own repos (its own repo + an 'all downloads' repo) is one plugin,
+    not a copy. Same owner + same plugin ID + same name: keep one (a repo we vouch for, then one whose files pass, then the
+    newest version, then the repo named after it, then the repo with the fewest plugins). Different makers sharing an ID are never merged: that could be a fake."""
+    per_repo, groups = {}, {}
+    for p in plugins:
+        per_repo[p["repo"]] = per_repo.get(p["repo"], 0) + 1
+        if _uid(p):
+            name = re.sub(r"[^a-z0-9]", "", p["name"].lower())
+            groups.setdefault((p["repo"].split("/")[0].lower(), _uid(p), name), []).append(p)
+    gone = set()
+    for ps in groups.values():
+        if len({p["repo"] for p in ps}) < 2:
+            continue
+        ps.sort(key=lambda p: p["repo"].lower())
+        def own_repo(p):                             # 'CRUISE' in repo CRUISE, 'VD Tube EQ' in repo vd-tube-eq-mpc
+            return re.sub(r"[^a-z0-9]", "", p["name"].lower()) in re.sub(r"[^a-z0-9]", "", p["repo"].split("/")[1].lower())
+        ps.sort(key=lambda p: (not p.get("found_by_search"), bool(p["safety"]["ok"]), _version_key(p), own_repo(p), -per_repo[p["repo"]]),
+                reverse=True)
+        keep, extra = ps[0], [p for p in ps[1:] if p["repo"] != ps[0]["repo"]]
+        gone.update(p["id"] for p in extra)
+        log("   %s: same plugin in %s, listed once" % (keep["repo"], ", ".join(p["repo"] for p in extra)))
+        if keep.get("found_by_search"):              # never listed before: give it the shortest of the page addresses
+            keep["_id"] = min([keep["id"]] + [p["id"] for p in extra], key=len)
+    plugins = [p for p in plugins if p["id"] not in gone]
+    for p in plugins:
+        p["id"] = p.pop("_id", p["id"])
+    return plugins
+
+
 def check_plugins(plugins, cache_path, log=print, workers=4, max_downloads=1500):
     """Run safety checks; pulls bad versions. Returns the updated plugin list."""
     cache = load(cache_path)
@@ -162,6 +204,8 @@ def check_plugins(plugins, cache_path, log=print, workers=4, max_downloads=1500)
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
         plugins = list(pool.map(one, plugins))
+
+    plugins = merge_same_maker(plugins, log)
 
     # re-check "tested" for plugins whose newest version was pulled
     for p in plugins:

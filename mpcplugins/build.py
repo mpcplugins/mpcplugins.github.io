@@ -29,6 +29,7 @@ HISTORY = os.path.join(STATE_DIR, "downloads.json")
 SEEN = os.path.join(STATE_DIR, "search_seen.json")       # every search hit we checked, and when it last changed
 FOUND = os.path.join(STATE_DIR, "found_repos.json")      # plugin repos our own search found
 SEARCH_BUDGET = 150                                       # new repos checked per night
+SEARCH_RULES = 2       # bump when we learn to spot more kinds of plugin repos: old misses are then checked again
 WORKERS = 6            # repos checked at once; low enough to stay polite to GitHub
 
 EFFECT_WORDS = ("reverb", "delay", "echo", " eq", "equaliz", "compress", "limiter", "saturat", "distort", "overdrive",
@@ -330,11 +331,16 @@ def main(argv=None):
         seen = load_json(SEEN, {})
         ranked = discover.ranked_candidates({p["repo"].split("/")[0] for p in plugins}, log=log)
         todo = {}
+        fresh, again = [], []
         for repo, info in ranked:
             if repo in pool or repo in found_repos:
                 continue
-            if seen.get(repo, {}).get("pushed") == info.get("pushed"):
-                continue
+            old = seen.get(repo, {})
+            if old.get("pushed") != info.get("pushed"):
+                fresh.append((repo, info))
+            elif not old.get("plugin") and old.get("rules", 1) < SEARCH_RULES:
+                again.append((repo, info))          # looked at with older rules: once more, after the new ones
+        for repo, info in fresh + again:
             todo[repo] = dict(info, repo=repo, owner=info.get("owner") or repo.split("/")[0],
                               description=info.get("description") or "", topics=info.get("topics") or [])
             if len(todo) >= SEARCH_BUDGET:
@@ -344,7 +350,7 @@ def main(argv=None):
         hits = {e["repo"] for e in new_entries}
         for repo, info in todo.items():
             if repo not in failed:              # a check that broke is tried again another night
-                seen[repo] = {"pushed": info.get("pushed"), "plugin": repo in hits, "checked": today}
+                seen[repo] = {"pushed": info.get("pushed"), "plugin": repo in hits, "checked": today, "rules": SEARCH_RULES}
         for e in new_entries:
             found_repos.setdefault(e["repo"], {"found": today})
             e["found_by_search"] = True

@@ -17,6 +17,21 @@
         "prism-wave": "noxed-prism-wave"
     },
     "plugins": {
+        "xtrim": {
+            "kind": "instrument",
+            "style": "synth",
+            "description": "X'TRIM by RubiKod / MÜSSLIN: a synthesizer for melodic electronic music with 612 presets and six pages (MAIN, FX, OSC, ENV, LFO, GATE)."
+        },
+        "phantom": {
+            "kind": "instrument",
+            "style": "drum-machine",
+            "description": "PHANTOM by RubiKod / MÜSSLIN: a kick drum instrument with 10 kick presets inspired by the 808 and 909 families, on three pages."
+        },
+        "phantom-pump": {
+            "kind": "effect",
+            "style": "dynamics",
+            "description": "PHANTOM PUMP by RubiKod / MÜSSLIN: a stereo pumping effect that follows the song tempo, with 76 presets on three pages."
+        },
         "mpc-plugins-manager": {
             "maker": "The Disk King",
             "kind": "instrument"

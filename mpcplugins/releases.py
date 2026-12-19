@@ -318,7 +318,56 @@ def _api_releases(repo, max_releases):
     return one_per_version(merge_renames(drop_bundles(products, repo), repo))
 
 
+def folder_builds(repo):
+    """MPC zips a maker keeps as plain files in the repo ('downloads/XTRIM_v1.6.0_MPC.zip') instead of GitHub Releases.
+    Same shape as mpc_releases. Each link is pinned to the commit that last changed the file, so the file behind it
+    never changes and its checksum stays right. GitHub has no checksum or download count for these: the safety check
+    works out the checksum. Only looked at when the repo has no MPC build in its Releases."""
+    status, data, _ = fetch_json("https://api.github.com/repos/%s/git/trees/HEAD?recursive=1" % repo)
+    if status != 200 or not isinstance(data, dict):
+        return {}
+    products, seen = {}, {}
+    files = [f for f in data.get("tree", []) if f.get("type") == "blob" and build_of(f["path"].rsplit("/", 1)[-1])]
+    for f in files[:MAX_FOLDER_FILES]:
+        name = f["path"].rsplit("/", 1)[-1]
+        status, commits, _ = fetch_json("https://api.github.com/repos/%s/commits?per_page=1&path=%s" % (repo, quote(f["path"], safe="")))
+        if status != 200 or not commits:
+            continue
+        version = asset_version({"x": {"name": name}}, "")
+        if not version:                      # no version in the name: nothing to compare updates with
+            continue
+        products.setdefault(_canon(product_of(name), seen), {}).setdefault(version, []).append((name, f, commits[0]))
+    out = {}
+    for product, versions in products.items():
+        rows = []
+        for version, found in versions.items():
+            builds, updated = {}, ""
+            for name, f, commit in found:
+                updated = max(updated, commit["commit"]["committer"]["date"])
+                builds.setdefault(build_of(name), {
+                    "name": name,
+                    "url": "https://raw.githubusercontent.com/%s/%s/%s" % (repo, commit["sha"], quote(f["path"])),
+                    "sha256": None, "blob": f["sha"], "size": f.get("size"), "downloads": 0})
+            rows.append({"version": version, "tag": version, "title": "%s %s" % (product, version), "updated": updated,
+                         "prerelease": is_prerelease(version), "notes": "", "downloads": 0, "builds": builds})
+        # by version number, not date: old and new versions are often uploaded together
+        rows.sort(key=lambda v: [int(n) for n in re.findall(r"\d+", v["version"])], reverse=True)
+        out[product] = rows
+    return out
+
+
+MAX_FOLDER_FILES = 30
+
+
 def mpc_releases(repo, max_releases=10, pause=0.4):
+    """MPC builds in a repo: from its GitHub Releases, or from zips kept in the repo when there are none there."""
+    found = _from_releases(repo, max_releases, pause)
+    if found or repo in MANY_PLUGIN_REPOS:      # our own repo always uses Releases: never fall back if GitHub hiccups
+        return found
+    return folder_builds(repo)
+
+
+def _from_releases(repo, max_releases=10, pause=0.4):
     """MPC builds in a repo, grouped by plugin, newest release first:
     {product_name: [{version, tag, title, updated, prerelease, builds: {gen1|gen2|sdk: {name,url,sha256}}}]}"""
     if os.environ.get("GITHUB_TOKEN"):
