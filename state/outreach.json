@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -415,7 +415,11 @@
     "randomizer",
     "spacez",
     "sporez",
-    "tidez"
+    "tidez",
+    "crumbz",
+    "rexz",
+    "sitarz",
+    "stadiumz"
    ],
    "since": "2026-11-29"
   },
@@ -496,7 +500,8 @@
   },
   "cjnolet": {
    "plugins": [
-    "fatstack"
+    "fatstack",
+    "focus-dynamics"
    ],
    "since": "2026-12-19"
   },
@@ -517,6 +522,13 @@
     "mpc-chord-track"
    ],
    "since": "2026-12-12"
+  },
+  "donrizalito210": {
+   "plugins": [
+    "rheezo-drums",
+    "rheezo-master"
+   ],
+   "since": "2026-12-20"
   },
   "dreamstaticsounds": {
    "plugins": [
@@ -768,7 +780,23 @@
     "sd88me-jupe-6",
     "jade",
     "weasel-208",
-    "tr-mpc-tap-fx"
+    "tr-mpc-tap-fx",
+    "aw-ambience",
+    "aw-console-strips",
+    "aw-consoles",
+    "aw-distortion",
+    "aw-dynamics",
+    "aw-effects",
+    "aw-filter",
+    "aw-reverb",
+    "aw-saturation",
+    "aw-tape",
+    "aw-utility",
+    "distortion-dst-1",
+    "distortion-gnaw-308",
+    "je-8086",
+    "overdrive-ts808",
+    "reverbicon-224"
    ],
    "since": "2026-11-19"
   },
@@ -868,6 +896,17 @@
   "argevox-geraet": "2026-11-26",
   "argevox-speech-synth": "2026-12-13",
   "ashy-to-classy": "2026-11-22",
+  "aw-ambience": "2026-12-20",
+  "aw-console-strips": "2026-12-20",
+  "aw-consoles": "2026-12-20",
+  "aw-distortion": "2026-12-20",
+  "aw-dynamics": "2026-12-20",
+  "aw-effects": "2026-12-20",
+  "aw-filter": "2026-12-20",
+  "aw-reverb": "2026-12-20",
+  "aw-saturation": "2026-12-20",
+  "aw-tape": "2026-12-20",
+  "aw-utility": "2026-12-20",
   "backspinz": "2026-12-11",
   "baglama": "2026-12-19",
   "bathhouse": "2026-12-06",
@@ -900,6 +939,7 @@
   "costello-reverb": "2026-11-23",
   "crate-digger": "2026-11-24",
   "creaturesx8": "2026-12-17",
+  "crumbz": "2026-12-20",
   "crushz": "2026-12-15",
   "csxxl": "baseline",
   "ctrl-brick": "2026-12-06",
@@ -915,6 +955,8 @@
   "dexed-dx7": "baseline",
   "digital": "2026-11-19",
   "diskking-670-compressor": "2026-11-23",
+  "distortion-dst-1": "2026-12-20",
+  "distortion-gnaw-308": "2026-12-20",
   "distruction": "2026-12-12",
   "djfx-looper-native": "baseline",
   "dkx-160-compressor": "2026-11-24",
@@ -946,6 +988,7 @@
   "fet-compressor": "2026-11-26",
   "fm": "2026-11-19",
   "fm1exxl": "2026-12-06",
+  "focus-dynamics": "2026-12-20",
   "force-link-audio": "baseline",
   "found-lost": "2026-12-06",
   "foursome": "2026-12-13",
@@ -987,6 +1030,7 @@
   "jamclock": "2026-11-26",
   "jamiro": "2026-11-23",
   "jc303-mpc": "baseline",
+  "je-8086": "2026-12-20",
   "jn-106": "baseline",
   "juicez": "2026-12-18",
   "junkz": "2026-12-15",
@@ -1101,6 +1145,7 @@
   "osirus": "baseline",
   "ostirusmpc": "baseline",
   "overcast": "baseline",
+  "overdrive-ts808": "2026-12-20",
   "overtimez": "2026-12-11",
   "padstep-16": "baseline",
   "palettz": "2026-12-18",
@@ -1148,8 +1193,12 @@
   "remix16": "2026-11-24",
   "remixxxl": "2026-11-19",
   "rev-246": "2026-11-23",
+  "reverbicon-224": "2026-12-20",
   "revolver": "2026-12-06",
   "revvy85": "2026-11-26",
+  "rexz": "2026-12-20",
+  "rheezo-drums": "2026-12-20",
+  "rheezo-master": "2026-12-20",
   "riftz": "2026-12-07",
   "rmxxxl": "baseline",
   "rockz": "2026-12-15",
@@ -1168,6 +1217,7 @@
   "shhhhh": "2026-11-26",
   "sidboy": "2026-12-06",
   "sinewz": "2026-12-15",
+  "sitarz": "2026-12-20",
   "sixteen04": "2026-12-09",
   "skullcrushz": "2026-12-07",
   "slicez": "2026-12-11",
@@ -1179,6 +1229,7 @@
   "sq8lmpc": "baseline",
   "squashz": "2026-12-11",
   "squealz": "2026-12-11",
+  "stadiumz": "2026-12-20",
   "stampman3000-jpg-phase": "2026-12-10",
   "steprunner-8": "baseline",
   "strain": "2026-12-06",

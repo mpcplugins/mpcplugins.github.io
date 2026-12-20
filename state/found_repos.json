@@ -1777,5 +1777,86 @@
  },
  "veltrea/syn-neko-punch": {
   "found": "2026-12-19"
+ },
+ "chighja/deep-freeze-mpc": {
+  "found": "2026-12-20"
+ },
+ "chighja/dr-octavus-mpc": {
+  "found": "2026-12-20"
+ },
+ "chighja/echo-16-mpc": {
+  "found": "2026-12-20"
+ },
+ "chighja/echo-loop-mpc": {
+  "found": "2026-12-20"
+ },
+ "chighja/galileo-mpc": {
+  "found": "2026-12-20"
+ },
+ "chighja/gud-haze-mpc": {
+  "found": "2026-12-20"
+ },
+ "chighja/gud-void-mpc": {
+  "found": "2026-12-20"
+ },
+ "chighja/highland-c7-mpc": {
+  "found": "2026-12-20"
+ },
+ "chighja/martian-amphunter-mpc": {
+  "found": "2026-12-20"
+ },
+ "chighja/mellochonk-mpc": {
+  "found": "2026-12-20"
+ },
+ "chighja/voxtron-mpc": {
+  "found": "2026-12-20"
+ },
+ "chighja/woodi-mpc": {
+  "found": "2026-12-20"
+ },
+ "cjnolet/focus-dynamics-mpc": {
+  "found": "2026-12-20"
+ },
+ "GreasyCratez/Crumbz": {
+  "found": "2026-12-20"
+ },
+ "jasonnicklaus1980-coder/DaFlip": {
+  "found": "2026-12-20"
+ },
+ "jasonnicklaus1980-coder/DaLufs": {
+  "found": "2026-12-20"
+ },
+ "jasonnicklaus1980-coder/DJ-Scrarch-MPC-Standalone": {
+  "found": "2026-12-20"
+ },
+ "jasonnicklaus1980-coder/DjScratch": {
+  "found": "2026-12-20"
+ },
+ "jasonnicklaus1980-coder/DJScratch2.1": {
+  "found": "2026-12-20"
+ },
+ "jasonnicklaus1980-coder/DJScratchRevised": {
+  "found": "2026-12-20"
+ },
+ "jasonnicklaus1980-coder/DJScratchRevision": {
+  "found": "2026-12-20"
+ },
+ "jasonnicklaus1980-coder/GlueBus": {
+  "found": "2026-12-20"
+ },
+ "jasonnicklaus1980-coder/Silicon-": {
+  "found": "2026-12-20"
+ },
+ "jasonnicklaus1980-coder/SP1200MPC": {
+  "found": "2026-12-20"
+ },
+ "jasonnicklaus1980-coder/SwingBox": {
+  "found": "2026-12-20"
+ },
+ "moo-audio/moophon": {
+  "found": "2026-12-20"
+ },
+ "veltrea/amp-detonator": {
+  "found": "2026-12-20"
  }
 }

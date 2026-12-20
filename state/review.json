@@ -462,7 +462,7 @@
   {
    "repo": "open-mpc/open-mpc.github.io",
    "name": "OpenMPC Plugin Manager",
-   "version": "2.5.3",
+   "version": "2.5.4",
    "why": [
     "risky functions: internet, loads code, runs programs, web server",
     "same plugin ID as plugin-manager-g2 (maybe a copy)"
@@ -513,7 +513,7 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager App",
-   "version": "2.5.3",
+   "version": "2.5.4",
    "why": [
     "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
@@ -522,7 +522,7 @@
   {
    "repo": "open-mpc/open-mpc.github.io",
    "name": "Plugin Manager G2",
-   "version": "2.5.3",
+   "version": "2.5.4",
    "why": [
     "risky functions: internet, loads code, runs programs, web server",
     "same plugin ID as openmpc-plugin-manager (maybe a copy)"
@@ -531,7 +531,7 @@
   {
    "repo": "Echoscape/Echoscape-MPC-plugin-manager",
    "name": "plugin store",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "why": [
     "risky functions: internet"
    ]

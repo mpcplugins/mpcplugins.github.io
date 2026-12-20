@@ -143,6 +143,14 @@
   "stars": 2,
   "license": "NOASSERTION"
  },
+ "veltrea/amp-detonator": {
+  "repo": "veltrea/amp-detonator",
+  "owner": "veltrea",
+  "description": "Detonator: a high-gain guitar amp simulator for Akai MPC",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "tkleisas/ans-1964": {
   "repo": "tkleisas/ans-1964",
   "owner": "tkleisas",
@@ -266,7 +274,7 @@
  "sunskiefer/AXiS": {
   "repo": "sunskiefer/AXiS",
   "owner": "sunskiefer",
-  "description": "Inspired on expressive e touché but using your phone.",
+  "description": "Your phone as an expressive MIDI controller. Tilt it, twist it, shake it, turn it to face north, east, south or west, or hold it screen-down and play without touching the screen. Every movement can be mapped to any MIDI parameter, on anything that takes MIDI.",
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
@@ -671,6 +679,18 @@
   "stars": 8,
   "license": "MPL-2.0"
  },
+ "GreasyCratez/Crumbz": {
+  "repo": "GreasyCratez/Crumbz",
+  "owner": "GreasyCratez",
+  "description": "An 8-bit converter box with a draggable clock, eight keys that mute or flip each bit, and a multimode filter, plus wave shapers, delay, pitch and an eight-step filter sequencer.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Crushz": {
   "repo": "GreasyCratez/Crushz",
   "owner": "GreasyCratez",
@@ -723,6 +743,22 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "jasonnicklaus1980-coder/DaFlip": {
+  "repo": "jasonnicklaus1980-coder/DaFlip",
+  "owner": "jasonnicklaus1980-coder",
+  "description": "Air Utility style plugin",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
+ "jasonnicklaus1980-coder/DaLufs": {
+  "repo": "jasonnicklaus1980-coder/DaLufs",
+  "owner": "jasonnicklaus1980-coder",
+  "description": "Make sure your music can be heard with the proper Lufs outputs for multiple streaming apps",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "MeowMangler/MPC-Sample-Plugins-1.4": {
   "repo": "MeowMangler/MPC-Sample-Plugins-1.4",
   "owner": "MeowMangler",
@@ -743,20 +779,20 @@
   "stars": 1,
   "license": "MIT"
  },
- "veltrea/detonator": {
-  "repo": "veltrea/detonator",
-  "owner": "veltrea",
-  "description": "Detonator: a high-gain guitar amp simulator for Akai MPC",
+ "chighja/deep-freeze-mpc": {
+  "repo": "chighja/deep-freeze-mpc",
+  "owner": "chighja",
+  "description": "A freeze pedal for Akai MPC (standalone, VST2), by BIG1990. One big button grabs the last moments of what you play and holds them as a smooth, endless pad. Your live playing can stay on top, or be ducked out.",
   "topics": [],
   "stars": 0,
-  "license": "NOASSERTION"
+  "license": "MIT"
  },
  "sd88me/mpc-vst-dx7": {
   "repo": "sd88me/mpc-vst-dx7",
   "owner": "sd88me",
   "description": "Dexed (DX7) native VST2 plugin port for Akai MPC OS / Force",
   "topics": [],
-  "stars": 17,
+  "stars": 18,
   "license": "GPL-3.0"
  },
  "sunskiefer/DINXXL": {
@@ -807,6 +843,46 @@
   "stars": 1,
   "license": "Apache-2.0"
  },
+ "jasonnicklaus1980-coder/DJ-Scrarch-MPC-Standalone": {
+  "repo": "jasonnicklaus1980-coder/DJ-Scrarch-MPC-Standalone",
+  "owner": "jasonnicklaus1980-coder",
+  "description": "Real Time MPC Scratch FX on Incoming audio",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
+ "jasonnicklaus1980-coder/DjScratch": {
+  "repo": "jasonnicklaus1980-coder/DjScratch",
+  "owner": "jasonnicklaus1980-coder",
+  "description": "",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
+ "jasonnicklaus1980-coder/DJScratch2.1": {
+  "repo": "jasonnicklaus1980-coder/DJScratch2.1",
+  "owner": "jasonnicklaus1980-coder",
+  "description": "",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
+ "jasonnicklaus1980-coder/DJScratchRevised": {
+  "repo": "jasonnicklaus1980-coder/DJScratchRevised",
+  "owner": "jasonnicklaus1980-coder",
+  "description": "MPC Standalone Turntable",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
+ "jasonnicklaus1980-coder/DJScratchRevision": {
+  "repo": "jasonnicklaus1980-coder/DJScratchRevision",
+  "owner": "jasonnicklaus1980-coder",
+  "description": "",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "GreasyCratez/DownBad": {
   "repo": "GreasyCratez/DownBad",
   "owner": "GreasyCratez",
@@ -826,6 +902,14 @@
   "topics": [],
   "stars": 2,
   "license": "GPL-3.0"
+ },
+ "chighja/dr-octavus-mpc": {
+  "repo": "chighja/dr-octavus-mpc",
+  "owner": "chighja",
+  "description": "Polyphonic octave generator for the Akai MPC (Live III, MPC Key). Two octaves down, two up, each with its own level, with Filter, Attack swell and Detune. Built for synth leads, organs and electric pianos.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "swtdr34mz-afk/DR34MLESS": {
   "repo": "swtdr34mz-afk/DR34MLESS",
@@ -979,6 +1063,22 @@
   "stars": 0,
   "license": "GPL-3.0"
  },
+ "chighja/echo-16-mpc": {
+  "repo": "chighja/echo-16-mpc",
+  "owner": "chighja",
+  "description": "A 15-model delay for Akai MPC (standalone, VST2), by BIG1990. An original design (own name and artwork).",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "chighja/echo-loop-mpc": {
+  "repo": "chighja/echo-loop-mpc",
+  "owner": "chighja",
+  "description": "A stereo phrase looper for Akai MPC (standalone, VST2), by BIG1990, in the ECHO-16 look.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "bartvw/echo84": {
   "repo": "bartvw/echo84",
   "owner": "bartvw",
@@ -1032,7 +1132,7 @@
   "owner": "ericscorpse",
   "description": "An Ensoniq EPS-16 Plus running inside an Akai MPC standalone. Not a sample player that sounds like one — the whole machine: a 68000 executing Ensoniq's real operating system out of the real boot EPROMs, the ES5505 OTIS playing the voices, the ES5510 ESP doing the effects, the DUART, the WD1772 floppy controller and the SCSI port.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "GPL-3.0"
  },
  "drj-io/SlowOps.MPC.EQ.Artist": {
@@ -1147,6 +1247,14 @@
   "stars": 11,
   "license": "GPL-3.0"
  },
+ "cjnolet/focus-dynamics-mpc": {
+  "repo": "cjnolet/focus-dynamics-mpc",
+  "owner": "cjnolet",
+  "description": "The main branch is preparing Focus DX 1.1.0, which is unreleased. The current download remains FOCUS Dynamics 1.0.0, under its released name.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/FoundAndLost": {
   "repo": "GreasyCratez/FoundAndLost",
   "owner": "GreasyCratez",
@@ -1221,7 +1329,7 @@
    "vibraphone",
    "vst-plugin"
   ],
-  "stars": 22,
+  "stars": 23,
   "license": "GPL-3.0"
  },
  "cristobaldion/fusion-mpc": {
@@ -1286,6 +1394,14 @@
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
+ },
+ "chighja/galileo-mpc": {
+  "repo": "chighja/galileo-mpc",
+  "owner": "chighja",
+  "description": "A six-voice Juno-style polysynth for the Akai MPC (Live III, Live II, X, One, Force), by BIG1990. It has the Juno-6, Juno-60 and Juno-106 voices of the Ultramaster KR-106 engine, all 256 factory patches, the Juno chorus, arpeggiator and hold, and a BIG1990 delay and reverb after it. The panel follows mpc-vst-jn106's realistic JN-106 skin, in blue, ",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
  },
  "cristobaldion/gamma-specter-equalizer-mpc": {
   "repo": "cristobaldion/gamma-specter-equalizer-mpc",
@@ -1451,6 +1567,22 @@
   "stars": 1,
   "license": "MIT"
  },
+ "chighja/gud-haze-mpc": {
+  "repo": "chighja/gud-haze-mpc",
+  "owner": "chighja",
+  "description": "A modulation multi-effect for Akai MPC (standalone, VST2), by BIG1990: BBD chorus with Ensemble, a vibrato, a phaser, a flanger and a tremolo, each with its own on/off.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "chighja/gud-void-mpc": {
+  "repo": "chighja/gud-void-mpc",
+  "owner": "chighja",
+  "description": "A delay, echo and reverb multi-effect for Akai MPC (standalone, VST2), by BIG1990: tape-style echo, a stereo delay (tempo sync, ping pong, filters), and a reverb with Shimmer and Reverse.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "mahklo/mpc-guitar-tuner": {
   "repo": "mahklo/mpc-guitar-tuner",
   "owner": "mahklo",
@@ -1537,6 +1669,14 @@
    "vst2"
   ],
   "stars": 1,
+  "license": "MIT"
+ },
+ "chighja/highland-c7-mpc": {
+  "repo": "chighja/highland-c7-mpc",
+  "owner": "chighja",
+  "description": "A tonewheel organ for the Akai MPC (VST2), by BIG1990.",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "sunskiefer/HOMICIDE": {
@@ -1958,6 +2098,14 @@
   "stars": 2,
   "license": "NOASSERTION"
  },
+ "chighja/martian-amphunter-mpc": {
+  "repo": "chighja/martian-amphunter-mpc",
+  "owner": "chighja",
+  "description": "A Neural Amp Modeler player for Akai MPC (standalone, VST2), by BIG1990. It runs .nam amp captures plus a cab impulse response (.wav), with a noise gate and a 3-band tone stack.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "Devko/MasterWerk": {
   "repo": "Devko/MasterWerk",
   "owner": "Devko",
@@ -2011,6 +2159,14 @@
   "repo": "createdculture/megazfmz",
   "owner": "createdculture",
   "description": "MegazFMz: 12-voice dual-OPN2-style 4-operator FM synth plugin for Akai Force and MPC (Granular Drift)",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "chighja/mellochonk-mpc": {
+  "repo": "chighja/mellochonk-mpc",
+  "owner": "chighja",
+  "description": "A tape-replay keyboard for the Akai MPC, built from four Mellotron tapes: Choir, Cello, Flute and Violins. Three pages (Mellotron, Dual Tape and Effects) laid out after AIR Mellotron: cyan panel, chrome knobs, silver tape plate, cream panels, dark effects plates.",
   "topics": [],
   "stars": 0,
   "license": "MIT"
@@ -2209,6 +2365,14 @@
    "vst2"
   ],
   "stars": 1,
+  "license": "MIT"
+ },
+ "moo-audio/moophon": {
+  "repo": "moo-audio/moophon",
+  "owner": "moo-audio",
+  "description": "MooPhon: an analogue-style synth for the Akai MPC, made for basses and leads with real analogue character (MONO/POLY, ladder filter, MPE).",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "sd88me/mpc-vst-morpho-PE": {
@@ -2699,7 +2863,7 @@
   "owner": "chlfeijao",
   "description": "Criação / Created by: Carlos H L Feijão (Synth Patch Vault)",
   "topics": [],
-  "stars": 3,
+  "stars": 7,
   "license": "NOASSERTION"
  },
  "audiomyweb/rubikod-xtrim": {
@@ -3209,7 +3373,7 @@
  "donrizalito210/rheezo-mpc-plugins": {
   "repo": "donrizalito210/rheezo-mpc-plugins",
   "owner": "donrizalito210",
-  "description": "Rheezo MPC plugins - mastering , drum channel strip and synths for AKAI MPC (MPC OS 3.10.1+) free closed -source releases.",
+  "description": "Free MPC plugins by Rheezo, a beatmaker: Rheezo Master mastering and Rheezo Drums channel strip for MPC OS 3.10.1+, free closed-source releases.",
   "topics": [],
   "stars": 0,
   "license": null
@@ -3567,6 +3731,14 @@
   "stars": 2,
   "license": "MIT"
  },
+ "jasonnicklaus1980-coder/Silicon-": {
+  "repo": "jasonnicklaus1980-coder/Silicon-",
+  "owner": "jasonnicklaus1980-coder",
+  "description": "Shannon Instruments four-chip FM synthesizer for Akai MPC",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Sinewz": {
   "repo": "GreasyCratez/Sinewz",
   "owner": "GreasyCratez",
@@ -3661,6 +3833,14 @@
   "description": "SP1200 Inspired MPC Plugin Standalone",
   "topics": [],
   "stars": 5,
+  "license": null
+ },
+ "jasonnicklaus1980-coder/SP1200MPC": {
+  "repo": "jasonnicklaus1980-coder/SP1200MPC",
+  "owner": "jasonnicklaus1980-coder",
+  "description": "SP1200 Inspired MPC Plugin",
+  "topics": [],
+  "stars": 0,
   "license": null
  },
  "cristobaldion/space-time-continuum-mpc": {
@@ -3975,6 +4155,14 @@
   ],
   "stars": 0,
   "license": "MIT"
+ },
+ "jasonnicklaus1980-coder/SwingBox": {
+  "repo": "jasonnicklaus1980-coder/SwingBox",
+  "owner": "jasonnicklaus1980-coder",
+  "description": "Custom Swing Settings ",
+  "topics": [],
+  "stars": 0,
+  "license": null
  },
  "GreasyCratez/Swoopz": {
   "repo": "GreasyCratez/Swoopz",
@@ -4572,6 +4760,14 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "jasonnicklaus1980-coder/GlueBus": {
+  "repo": "jasonnicklaus1980-coder/GlueBus",
+  "owner": "jasonnicklaus1980-coder",
+  "description": "SSL like G Series MPC Standalone Plugin ",
+  "topics": [],
+  "stars": 5,
+  "license": null
+ },
  "anthonytheinventor/vhs-vibes": {
   "repo": "anthonytheinventor/vhs-vibes",
   "owner": "anthonytheinventor",
@@ -4639,6 +4835,14 @@
   ],
   "stars": 2,
   "license": "GPL-3.0"
+ },
+ "chighja/voxtron-mpc": {
+  "repo": "chighja/voxtron-mpc",
+  "owner": "chighja",
+  "description": "An 8/12/16/20-band vocoder for Akai MPC (standalone, VST2), by BIG1990, built on Voxman by Stampman3000 (MIT). Formant shift, sibilance clarity, built-in string and chord carriers, ensemble chorus, and pitch-follow carriers with Glide and Snap.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "Luminous-Works/mpc-vst-vulcan-rotary": {
   "repo": "Luminous-Works/mpc-vst-vulcan-rotary",
@@ -4751,6 +4955,14 @@
   "topics": [],
   "stars": 0,
   "license": null
+ },
+ "chighja/woodi-mpc": {
+  "repo": "chighja/woodi-mpc",
+  "owner": "chighja",
+  "description": "A Solina-style string ensemble for the Akai MPC. Original design: it is not an emulation or sample copy of any hardware. Dark panel, cream legends, six colour-coded section faders and walnut cheeks.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "sunskiefer/Wreck": {
   "repo": "sunskiefer/Wreck",
