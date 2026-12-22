@@ -383,6 +383,18 @@
   "stars": 0,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/Breathz": {
+  "repo": "GreasyCratez/Breathz",
+  "owner": "GreasyCratez",
+  "description": "A physical-modelling synthesizer you play by breath: any driver (reed, lips, air jet, bow or pluck) can excite any body (pipe, cone, string or bar).",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Bugz": {
   "repo": "GreasyCratez/Bugz",
   "owner": "GreasyCratez",
@@ -410,6 +422,18 @@
   "stars": 2,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/Bytez": {
+  "repo": "GreasyCratez/Bytez",
+  "owner": "GreasyCratez",
+  "description": "A polyphonic Bytebeat, Floatbeat and recursive-math synthesizer: one-line formulas of a time counter become melodies, beats and glitch.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "Shrekage2024/cadenza-force": {
   "repo": "Shrekage2024/cadenza-force",
   "owner": "Shrekage2024",
@@ -417,14 +441,6 @@
   "topics": [],
   "stars": 2,
   "license": "NOASSERTION"
- },
- "Echoscape/Echoscape-MPC-plugin-manager": {
-  "repo": "Echoscape/Echoscape-MPC-plugin-manager",
-  "owner": "Echoscape",
-  "description": "Echoscape MPC plugin manager",
-  "topics": [],
-  "stars": 0,
-  "license": "MIT"
  },
  "anthonytheinventor/chimera-mpc": {
   "repo": "anthonytheinventor/chimera-mpc",
@@ -678,8 +694,15 @@
  "Fmoop/CreaturesX8": {
   "repo": "Fmoop/CreaturesX8",
   "owner": "Fmoop",
-  "description": "Eight Creatures. Infinite Sound. A stereo multi-FX plugin by FMooP.",
-  "topics": [],
+  "description": "Stereo multi-effects plugin by FMooP with 8 engines and 64 algorithms. Tested on Akai Force and MPC One (Gen2).",
+  "topics": [
+   "akai-force",
+   "akai-mpc",
+   "audio-plugin",
+   "fmoop",
+   "mpc-one",
+   "multi-effects"
+  ],
   "stars": 0,
   "license": "NOASSERTION"
  },
@@ -828,7 +851,7 @@
   "owner": "sd88me",
   "description": "Dexed (DX7) native VST2 plugin port for Akai MPC OS / Force",
   "topics": [],
-  "stars": 19,
+  "stars": 20,
   "license": "GPL-3.0"
  },
  "sunskiefer/DINXXL": {
@@ -836,7 +859,7 @@
   "owner": "sunskiefer",
   "description": "DINXXL is BlastBeats. for MPC OS.",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "GPL-3.0"
  },
  "baktagurk/disco-pole": {
@@ -1794,7 +1817,7 @@
    "mpc-sample",
    "vst2"
   ],
-  "stars": 3,
+  "stars": 4,
   "license": "MIT"
  },
  "GreasyCratez/Hybridz": {
@@ -2153,6 +2176,18 @@
   "stars": 0,
   "license": null
  },
+ "GreasyCratez/Magmaz": {
+  "repo": "GreasyCratez/Magmaz",
+  "owner": "GreasyCratez",
+  "description": "A five-voice polysynth whose voices take turns, each with its own random detune, wow, pitch dips and stereo place.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "sunskiefer/MAKINA": {
   "repo": "sunskiefer/MAKINA",
   "owner": "sunskiefer",
@@ -2313,8 +2348,17 @@
  "Fmoop/MewdyFX": {
   "repo": "Fmoop/MewdyFX",
   "owner": "Fmoop",
-  "description": "Free stereo multi-effects pedalboard for Akai MPC, Force and MPC Desktop (Windows x64). 8 effects, 46 models, animated controls and flexible routing. Built with Akai MPC Plugin Builder SDK 1.2. Tested on firmware 3.11.0.",
-  "topics": [],
+  "description": "Free stereo multi-effects pedalboard by FMooP with 46 models. Tested on Akai Force, MPC One (Gen2) and MPC Desktop for Windows x64.",
+  "topics": [
+   "akai-force",
+   "akai-mpc",
+   "audio-plugin",
+   "fmoop",
+   "mpc-desktop",
+   "mpc-one",
+   "multi-effects",
+   "windows-x64"
+  ],
   "stars": 0,
   "license": "NOASSERTION"
  },
@@ -2427,7 +2471,7 @@
   "owner": "sd88me",
   "description": "Monomodule One: the Monomachine's synth engine as an MPC OS instrument (Gen2; runs your own OS file)",
   "topics": [],
-  "stars": 29,
+  "stars": 30,
   "license": "AGPL-3.0"
  },
  "GreasyCratez/Monoz": {
@@ -2570,7 +2614,7 @@
   "owner": "jacob-sabella",
   "description": "Makes an Akai MPC standalone a class-compliant USB audio interface on its USB device port: an LD_PRELOAD addin",
   "topics": [],
-  "stars": 16,
+  "stars": 17,
   "license": "MIT"
  },
  "cristobaldion/mpl-1-mpc": {
@@ -3313,6 +3357,18 @@
   "stars": 1,
   "license": "MIT"
  },
+ "GreasyCratez/Pulsarz": {
+  "repo": "GreasyCratez/Pulsarz",
+  "owner": "GreasyCratez",
+  "description": "A formant synthesizer built from short bursts of sound and silence, with three formants a voice and an A E I O U vowel control.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "MagicStino/pulytek": {
   "repo": "MagicStino/pulytek",
   "owner": "MagicStino",
@@ -3643,7 +3699,7 @@
   "owner": "lightlikemusic",
   "description": "Sculpt: four tracks of loop shaping. Each track runs a loop through Source, Grain, Filter, Color and Space, with a screen per module and the Q-Links following it.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "saustin2010/mpc-vst-drum-map": {
@@ -4167,6 +4223,18 @@
    "vst2"
   ],
   "stars": 2,
+  "license": "MIT"
+ },
+ "GreasyCratez/Strataz": {
+  "repo": "GreasyCratez/Strataz",
+  "owner": "GreasyCratez",
+  "description": "A core-sample synthesizer that splits any WAV into six timbre layers and plays them with a granular engine where speed and pitch are independent.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
   "license": "MIT"
  },
  "stampman3000-jpg/mpc-stream": {
@@ -4855,6 +4923,36 @@
   "stars": 0,
   "license": null
  },
+ "Fmoop/UEBEL-GEMEIN": {
+  "repo": "Fmoop/UEBEL-GEMEIN",
+  "owner": "Fmoop",
+  "description": "Virtual analog mono/duo instrument by FMooP. Tested on Akai Force, MPC One (Gen2) and MPC3 Desktop for Windows.",
+  "topics": [
+   "akai-force",
+   "akai-mpc",
+   "audio-plugin",
+   "fmoop",
+   "mpc-desktop",
+   "mpc-one",
+   "synthesizer",
+   "virtual-analog",
+   "windows"
+  ],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
+ "GreasyCratez/Undertonez": {
+  "repo": "GreasyCratez/Undertonez",
+  "owner": "GreasyCratez",
+  "description": "A subharmonic synthesizer: every key also plays its undertones, the key's pitch divided by 1 to 24, from two manuals of locked dividers.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "fullbann/undertow": {
   "repo": "fullbann/undertow",
   "owner": "fullbann",
@@ -5040,7 +5138,7 @@
   "owner": "CLVRK3",
   "description": "The Vital spectral-warping wavetable synth engine, running as a plugin on MPC standalone, built with the MPC Plugin SDK. It runs Vital's real engine, not a copy of it: the same oscillators, warps, filters, envelopes, LFOs, modulation matrix and effects. It plays .vital patches. Vital's GUI is not included because the MPC has no plugin windows. Inst",
   "topics": [],
-  "stars": 14,
+  "stars": 15,
   "license": "GPL-3.0"
  },
  "GreasyCratez/Warpz": {

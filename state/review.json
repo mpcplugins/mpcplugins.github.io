@@ -211,6 +211,16 @@
    ]
   },
   {
+   "repo": "biomassa/metaMPC",
+   "name": "metampc",
+   "version": "0.2.0",
+   "why": [
+    "failed the file check: built for the wrong MPC: expected 32-bit ARM (Gen1)",
+    "risky functions: web server",
+    "download pulled by the safety check"
+   ]
+  },
+  {
    "repo": "shhQuiet/MPCMidiTransport",
    "name": "MIDI Transport",
    "version": "1.1.0",
@@ -409,15 +419,6 @@
    ]
   },
   {
-   "repo": "AndrewJoncas/MPCCloudSync",
-   "name": "MPCCloudSync",
-   "version": "1.2.17",
-   "why": [
-    "risky functions: runs programs",
-    "installer does: remounts system read-write"
-   ]
-  },
-  {
    "repo": "MPCCloudSync/MPCCloudSync",
    "name": "MPCCloudSync",
    "version": "1.2.18",
@@ -513,7 +514,7 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager App",
-   "version": "2.6.0",
+   "version": "2.6.1",
    "why": [
     "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
@@ -522,7 +523,7 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager G2",
-   "version": "2.6.0",
+   "version": "2.6.1",
    "why": [
     "risky functions: internet, loads code, runs programs, web server"
    ]
@@ -911,9 +912,9 @@
   {
    "repo": "Safian/SynthyBoy",
    "name": "SynthyBoy",
-   "version": "0.1.0-alpha",
+   "version": "0.5.0-alpha",
    "why": [
-    "risky functions: runs programs, stops programs"
+    "risky functions: internet, runs programs, stops programs"
    ]
   },
   {
