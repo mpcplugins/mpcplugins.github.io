@@ -912,9 +912,17 @@
   {
    "repo": "Safian/SynthyBoy",
    "name": "SynthyBoy",
-   "version": "0.5.0-alpha",
+   "version": "0.5.1-alpha",
    "why": [
     "risky functions: internet, runs programs, stops programs"
+   ]
+  },
+  {
+   "repo": "Safian/SynthyBoyEQ",
+   "name": "SynthyBoyEQ",
+   "version": "0.1.0-alpha",
+   "why": [
+    "risky functions: runs programs, stops programs"
    ]
   },
   {
