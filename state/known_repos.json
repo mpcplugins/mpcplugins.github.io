@@ -99,6 +99,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Acousticz": {
+  "repo": "GreasyCratez/Acousticz",
+  "owner": "GreasyCratez",
+  "description": "An acoustic guitar played by chords, with chord pads, strings to strum by touch, strum and picking sequencers and fourteen bodies.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "mmiroshnikov/mpc-airwindows": {
   "repo": "mmiroshnikov/mpc-airwindows",
   "owner": "mmiroshnikov",
@@ -106,14 +118,6 @@
   "topics": [],
   "stars": 3,
   "license": "MIT"
- },
- "sxbox6621-oss/AjavLimiterMB": {
-  "repo": "sxbox6621-oss/AjavLimiterMB",
-  "owner": "sxbox6621-oss",
-  "description": "MultiBand limiter",
-  "topics": [],
-  "stars": 0,
-  "license": null
  },
  "alittlesound/akaiplugins": {
   "repo": "alittlesound/akaiplugins",
@@ -343,6 +347,18 @@
   "stars": 0,
   "license": null
  },
+ "GreasyCratez/Bassz": {
+  "repo": "GreasyCratez/Bassz",
+  "owner": "GreasyCratez",
+  "description": "An electric bass with its amplifier, modelled strings that hit the frets, a groove sequencer and a walking-bass player.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Bathhouse": {
   "repo": "GreasyCratez/Bathhouse",
   "owner": "GreasyCratez",
@@ -362,6 +378,18 @@
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
+ },
+ "GreasyCratez/Bigfuzz": {
+  "repo": "GreasyCratez/Bigfuzz",
+  "owner": "GreasyCratez",
+  "description": "A thick, sustaining fuzz with five circuit eras on one switch, a scooped tone stack and a clean low-end blend.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "lightlikemusic/binaural-echo": {
   "repo": "lightlikemusic/binaural-echo",
@@ -393,6 +421,18 @@
    "vst2"
   ],
   "stars": 1,
+  "license": "MIT"
+ },
+ "GreasyCratez/Blinkerz": {
+  "repo": "GreasyCratez/Blinkerz",
+  "owner": "GreasyCratez",
+  "description": "Eight resonant filters that blink on and off to step patterns, free or locked to the tempo.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
   "license": "MIT"
  },
  "sd88me/mpc-vst-boris": {
@@ -490,6 +530,18 @@
   "stars": 2,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/Chainsawz": {
+  "repo": "GreasyCratez/Chainsawz",
+  "owner": "GreasyCratez",
+  "description": "A buzz-saw distortion with huge lows and upper mids, a clean sub blend for drums and 808s and a fast gate.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "anthonytheinventor/chimera-mpc": {
   "repo": "anthonytheinventor/chimera-mpc",
   "owner": "anthonytheinventor",
@@ -526,7 +578,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "dollaman04-lgtm/Chop-Key": {
@@ -597,6 +649,18 @@
   "repo": "GreasyCratez/Clampz",
   "owner": "GreasyCratez",
   "description": "A compressor with a live picture of the sound being squeezed and six compression styles on one page of sixteen controls.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Clavz": {
+  "repo": "GreasyCratez/Clavz",
+  "owner": "GreasyCratez",
+  "description": "Clav and harpsichord from one modelled string, with everything between them on one pad.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -1134,6 +1198,18 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/Dronez": {
+  "repo": "GreasyCratez/Dronez",
+  "owner": "GreasyCratez",
+  "description": "A drone machine you can play like a weather system: press a key and it lives by itself.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "chighja/druid-mpc": {
   "repo": "chighja/druid-mpc",
   "owner": "chighja",
@@ -1187,7 +1263,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 2,
+  "stars": 3,
   "license": "MIT"
  },
  "no3z/mpc-dubsiren": {
@@ -1292,6 +1368,18 @@
   "description": "Effect rack VST for MPC OS on the Akai Force: drive, filter, EQ, compressor/OTT, chorus, phaser/flanger, delay and reverb in any order, macros, LFOs, mod matrix, touchscreen pages",
   "topics": [],
   "stars": 1,
+  "license": "MIT"
+ },
+ "GreasyCratez/Electricz": {
+  "repo": "GreasyCratez/Electricz",
+  "owner": "GreasyCratez",
+  "description": "An electric guitar with its amplifier, played by chords, with six movable pickups, ten amps and twenty cabinets.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
   "license": "MIT"
  },
  "SureEel/plug-in-collection": {
@@ -1830,6 +1918,18 @@
   "stars": 1,
   "license": "MIT"
  },
+ "GreasyCratez/Hairz": {
+  "repo": "GreasyCratez/Hairz",
+  "owner": "GreasyCratez",
+  "description": "A two-transistor fuzz of the sixties solved as a circuit, with five transistor sets and a guitar volume knob that really cleans it up.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "gmorb/mpc-vst-dragonfly": {
   "repo": "gmorb/mpc-vst-dragonfly",
   "owner": "gmorb",
@@ -1838,12 +1938,36 @@
   "stars": 2,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/Handz": {
+  "repo": "GreasyCratez/Handz",
+  "owner": "GreasyCratez",
+  "description": "Modelled hand percussion: four seats at the table, twenty-five instruments and 24 grooves.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/HarmonicFet": {
   "repo": "GreasyCratez/HarmonicFet",
   "owner": "GreasyCratez",
   "description": "Dual harmonic generator: an even (2nd) and an odd (3rd) harmonic circuit blended under the dry signal, with a circuit-bent page.",
   "topics": [],
   "stars": 2,
+  "license": "MIT"
+ },
+ "GreasyCratez/Harpz": {
+  "repo": "GreasyCratez/Harpz",
+  "owner": "GreasyCratez",
+  "description": "A concert harp built from physics, with 22 strings to touch, seven pedals, glissandos and a wind that plays the strings.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
   "license": "MIT"
  },
  "swtdr34mz-afk/HARTERMIST": {
@@ -2144,6 +2268,18 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/Limitz": {
+  "repo": "GreasyCratez/Limitz",
+  "owner": "GreasyCratez",
+  "description": "A master limiter in a black studio rack, with five styles, a soft clipper and a loudness meter.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "lightlikemusic/linear": {
   "repo": "lightlikemusic/linear",
   "owner": "lightlikemusic",
@@ -2300,6 +2436,14 @@
   "stars": 5,
   "license": "GPL-3.0"
  },
+ "CLVRK3/m0rph3-mpc": {
+  "repo": "CLVRK3/m0rph3-mpc",
+  "owner": "CLVRK3",
+  "description": "M0RPH3 by CLVRKE: 10-module tempo-synced multiband multi-FX VST2 plugin for Akai MPC standalone & MPC Sample",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "MagicStino/Magic-Tape-Echo": {
   "repo": "MagicStino/Magic-Tape-Echo",
   "owner": "MagicStino",
@@ -2327,6 +2471,18 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Malletz": {
+  "repo": "GreasyCratez/Malletz",
+  "owner": "GreasyCratez",
+  "description": "A mallet synthesizer with fifteen kinds of modelled bar and a Morph between any two.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "sunskiefer/MANTRA": {
   "repo": "sunskiefer/MANTRA",
@@ -2534,6 +2690,18 @@
   "repo": "GreasyCratez/Minicosm",
   "owner": "GreasyCratez",
   "description": "Granular looper and glitch effect: eleven effects, a hold sampler, reverb, filter and a 60-second phrase looper.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Mixtapez": {
+  "repo": "GreasyCratez/Mixtapez",
+  "owner": "GreasyCratez",
+  "description": "A synthesizer made of worn-out media: three tracks of oscillators, factory recordings or your own WAVs, run through a cassette, a video deck, a record and a skipping disc.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -2994,6 +3162,18 @@
   "stars": 9,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/Octavez": {
+  "repo": "GreasyCratez/Octavez",
+  "owner": "GreasyCratez",
+  "description": "Polyphonic, organ-like octaves from chords, drums or samples: two down, one down, one up and two up.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "3dthc/Odin2-MPC": {
   "repo": "3dthc/Odin2-MPC",
   "owner": "3dthc",
@@ -3084,6 +3264,18 @@
   "topics": [],
   "stars": 2,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Otterz": {
+  "repo": "GreasyCratez/Otterz",
+  "owner": "GreasyCratez",
+  "description": "A three-band compressor that pushes loud parts down and lifts quiet parts up at the same time.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "sd88me/mpc-vst-OTT": {
   "repo": "sd88me/mpc-vst-OTT",
@@ -3177,6 +3369,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Pawnz": {
+  "repo": "GreasyCratez/Pawnz",
+  "owner": "GreasyCratez",
+  "description": "A pawn shop shelf of forty-eight old gadgets to play your sound through, with covers, microphones, rooms and your own impulse responses.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "audiomyweb/rubikod-xtrim": {
   "repo": "audiomyweb/rubikod-xtrim",
   "owner": "audiomyweb",
@@ -3240,6 +3444,18 @@
   "topics": [],
   "stars": 1,
   "license": "MPL-2.0"
+ },
+ "GreasyCratez/Picklez": {
+  "repo": "GreasyCratez/Picklez",
+  "owner": "GreasyCratez",
+  "description": "A green mid-hump overdrive with five clipping voices, a boost and a circuit-bent page, keeping your notes clear while it drives.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "timomacquis/piClideaN-MPC": {
   "repo": "timomacquis/piClideaN-MPC",
@@ -3357,6 +3573,18 @@
   "repo": "GreasyCratez/Polyz",
   "owner": "GreasyCratez",
   "description": "A polyphonic synthesizer with three oscillator models, five filter types and old-converter grit on every voice.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Pondz": {
+  "repo": "GreasyCratez/Pondz",
+  "owner": "GreasyCratez",
+  "description": "An ambient chord pond: touch the water and chords spread out, come back and fade.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -3729,6 +3957,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Rewindz": {
+  "repo": "GreasyCratez/Rewindz",
+  "owner": "GreasyCratez",
+  "description": "A video deck and tape machines gone to seed, with saturation, wow, dropouts and chew, and a transport you can stop, rewind and reverse in time.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Rexz": {
   "repo": "GreasyCratez/Rexz",
   "owner": "GreasyCratez",
@@ -3834,6 +4074,18 @@
   "stars": 2,
   "license": "MIT"
  },
+ "GreasyCratez/Rotorz": {
+  "repo": "GreasyCratez/Rotorz",
+  "owner": "GreasyCratez",
+  "description": "A whole rotary speaker cabinet for any instrument: spinning horn and drum, wooden box, microphones and room.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "jsmith13/mpc-salamander-kit": {
   "repo": "jsmith13/mpc-salamander-kit",
   "owner": "jsmith13",
@@ -3850,6 +4102,18 @@
   "stars": 1,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/SampleMorphz": {
+  "repo": "GreasyCratez/SampleMorphz",
+  "owner": "GreasyCratez",
+  "description": "A morphing synthesizer for your own samples: put a WAV on each corner of a square, blend them with a puck, and record its motion in time with the song.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "Saiasan/SamplePanzer": {
   "repo": "Saiasan/SamplePanzer",
   "owner": "Saiasan",
@@ -3857,6 +4121,18 @@
   "topics": [],
   "stars": 2,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Saxz": {
+  "repo": "GreasyCratez/Saxz",
+  "owner": "GreasyCratez",
+  "description": "Sax, clarinet, oboe and duduk from one modelled reed on one modelled pipe.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "shhQuiet/ScatterloomMPC": {
   "repo": "shhQuiet/ScatterloomMPC",
@@ -4096,6 +4372,18 @@
   "stars": 2,
   "license": "NOASSERTION"
  },
+ "GreasyCratez/Shriekz": {
+  "repo": "GreasyCratez/Shriekz",
+  "owner": "GreasyCratez",
+  "description": "An octave-up fuzz with three octave circuits, controls that make the octave speak and clean low end underneath.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Shufflez": {
   "repo": "GreasyCratez/Shufflez",
   "owner": "GreasyCratez",
@@ -4121,6 +4409,18 @@
   ],
   "stars": 0,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Sidebandz": {
+  "repo": "GreasyCratez/Sidebandz",
+  "owner": "GreasyCratez",
+  "description": "A stereo frequency shifter with through-zero shifts, barber-pole feedback, pitch and detune modes and forward or reverse echoes.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "uncertainblume/mpc-sightreading": {
   "repo": "uncertainblume/mpc-sightreading",
@@ -4163,6 +4463,18 @@
   "owner": "garrettw472",
   "description": "Eight-voice sine bass synthesizer for standalone MPC Gen2 with four reorderable processing stages, four LFOs and Sub Thru.",
   "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Sirenz": {
+  "repo": "GreasyCratez/Sirenz",
+  "owner": "GreasyCratez",
+  "description": "A dub siren with 32 siren cards, a tape echo you can push into a howl and a spring tank.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 0,
   "license": "MIT"
  },
@@ -4216,6 +4528,18 @@
    "vst2"
   ],
   "stars": 1,
+  "license": "MIT"
+ },
+ "GreasyCratez/Sneakz": {
+  "repo": "GreasyCratez/Sneakz",
+  "owner": "GreasyCratez",
+  "description": "Attack and decay on a VCA in stereo: turn a stab into a swell or a pad into a pluck.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
   "license": "MIT"
  },
  "3dthc/Sonix": {
@@ -4294,6 +4618,18 @@
   "repo": "GreasyCratez/Spirez",
   "owner": "GreasyCratez",
   "description": "Micro loops feed a cathedral reverb with resonant filters you set by hand, play with your picking or leave to an LFO.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Spoolz": {
+  "repo": "GreasyCratez/Spoolz",
+  "owner": "GreasyCratez",
+  "description": "A tape-replay keyboard: every key pulls its own strip of tape past a playback head, with twelve tapes inside and room to print your own WAVs.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",
@@ -4414,6 +4750,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Steelz": {
+  "repo": "GreasyCratez/Steelz",
+  "owner": "GreasyCratez",
+  "description": "Sixteen modelled steel guitars with a player that works the bar, pedals and picks to reach each chord.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "3dthc/StepFX": {
   "repo": "3dthc/StepFX",
   "owner": "3dthc",
@@ -4510,7 +4858,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "lightlikemusic/studio424": {
@@ -4879,8 +5227,15 @@
  "DUCKTILAR-MPC/syncutor-sy-16": {
   "repo": "DUCKTILAR-MPC/syncutor-sy-16",
   "owner": "DUCKTILAR-MPC",
-  "description": "MPC plugin, 16 synthetics drums, mixer, FX and presets.",
-  "topics": [],
+  "description": "MPC plugin with 16 synthetic drums, selector, groovebox with cromatic layering, macros, mixer, FX and presets.",
+  "topics": [
+   "akai-mpc",
+   "drum-machine",
+   "glitch",
+   "groovebox",
+   "morphing",
+   "synthesizer"
+  ],
   "stars": 0,
   "license": "MIT"
  },
@@ -4918,6 +5273,18 @@
   "description": "A cassette effect for the Akai MPC Sample and the other standalone MPCs: tone shaping, tape saturation, and the dull, wandering top end of a worn tape.",
   "topics": [],
   "stars": 1,
+  "license": "MIT"
+ },
+ "GreasyCratez/Tapeheadz": {
+  "repo": "GreasyCratez/Tapeheadz",
+  "owner": "GreasyCratez",
+  "description": "A three-head tape echo with a spring tank, modelled as a machine, with keys to twist it, stop it and layer on the loop.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
   "license": "MIT"
  },
  "GreasyCratez/Tapewormz": {
@@ -5000,6 +5367,18 @@
   "owner": "MELTDOWN-PLUGINS",
   "description": "Additional MPC functionality! A midi (re)triggerable for fast en precise ducking development and control",
   "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Throatz": {
+  "repo": "GreasyCratez/Throatz",
+  "owner": "GreasyCratez",
+  "description": "A voice changer: pitch and formant apart, harmony singers, doubles, a vocoder, a talk box and a speech chip.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
   "stars": 0,
   "license": "MIT"
  },
@@ -5229,6 +5608,18 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/Uprightz": {
+  "repo": "GreasyCratez/Uprightz",
+  "owner": "GreasyCratez",
+  "description": "A double bass that can walk by itself: pluck, slap or bow modelled strings in fourteen bodies and eight recording eras.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "precipiceaudio/valley": {
   "repo": "precipiceaudio/valley",
   "owner": "precipiceaudio",
@@ -5336,6 +5727,18 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
+ },
+ "GreasyCratez/Vibez": {
+  "repo": "GreasyCratez/Vibez",
+  "owner": "GreasyCratez",
+  "description": "A lamp-and-photocell swirl with chorus or vibrato, a treadle for speed and the bulb's own slow throb.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "bartvw/vinyl33": {
   "repo": "bartvw/vinyl33",
@@ -5509,6 +5912,18 @@
   "repo": "GreasyCratez/WhackzGame",
   "owner": "GreasyCratez",
   "description": "A mole-whacking arcade game you play on the 16 pads, with a touch-screen playfield and LED scores.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "GreasyCratez/Whirlz": {
+  "repo": "GreasyCratez/Whirlz",
+  "owner": "GreasyCratez",
+  "description": "A spinning horn and drum cabinet for any track, with valve preamp, real motor inertia and two microphones.",
   "topics": [
    "akai-mpc",
    "mpc-plugin",

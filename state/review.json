@@ -231,7 +231,7 @@
   {
    "repo": "3dthc/MPC-MIDI-Converter",
    "name": "MIDIMouse",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "why": [
     "installer does: remounts system read-write"
    ]
@@ -419,15 +419,6 @@
    ]
   },
   {
-   "repo": "MPCCloudSync/MPCCloudSync",
-   "name": "MPCCloudSync",
-   "version": "1.2.18",
-   "why": [
-    "risky functions: runs programs",
-    "installer does: remounts system read-write"
-   ]
-  },
-  {
    "repo": "jacob-sabella/mpc-vst-nam",
    "name": "NAM",
    "version": "1.3.0",
@@ -512,20 +503,21 @@
    ]
   },
   {
-   "repo": "open-mpc/plugin-manager",
-   "name": "Plugin Manager App",
-   "version": "2.6.1",
+   "repo": "open-mpc/open-mpc.github.io",
+   "name": "Plugin Manager G2",
+   "version": "2.5.4",
    "why": [
-    "risky functions: loads code, runs programs, web server",
-    "installer does: remounts system read-write"
+    "risky functions: internet, loads code, runs programs, web server",
+    "same plugin ID as openmpc-plugin-manager (maybe a copy)"
    ]
   },
   {
    "repo": "open-mpc/plugin-manager",
-   "name": "Plugin Manager G2",
+   "name": "Plugin Manager Launcher",
    "version": "2.6.1",
    "why": [
-    "risky functions: internet, loads code, runs programs, web server"
+    "risky functions: internet, loads code, runs programs, web server",
+    "installer does: remounts system read-write"
    ]
   },
   {
