@@ -423,6 +423,18 @@
   "stars": 1,
   "license": "MIT"
  },
+ "GreasyCratez/Bladez": {
+  "repo": "GreasyCratez/Bladez",
+  "owner": "GreasyCratez",
+  "description": "Two complete synths under every key that get brighter and louder as you lean into them.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Blinkerz": {
   "repo": "GreasyCratez/Blinkerz",
   "owner": "GreasyCratez",
@@ -910,6 +922,14 @@
   "stars": 0,
   "license": "AGPL-3.0"
  },
+ "tonyalonsotech/CTRL-Giant": {
+  "repo": "tonyalonsotech/CTRL-Giant",
+  "owner": "tonyalonsotech",
+  "description": "CTRL Giant is a polyphonic wavetable synthesizer for MPC standalone hardware. It plays up to 16 notes at once, and every note runs through its own oscillators, filters, insert effects and envelopes before the notes are mixed and finished with compression, EQ, effects, stereo width and a loudness maximizer.",
+  "topics": [],
+  "stars": 0,
+  "license": "AGPL-3.0"
+ },
  "tonyalonsotech/CTRL-MixBus": {
   "repo": "tonyalonsotech/CTRL-MixBus",
   "owner": "tonyalonsotech",
@@ -1001,6 +1021,18 @@
   "topics": [],
   "stars": 20,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Digitz": {
+  "repo": "GreasyCratez/Digitz",
+  "owner": "GreasyCratez",
+  "description": "A late-1980s digital synth with four sources of waves and samples, six machine characters and two effect units.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "sunskiefer/DINXXL": {
   "repo": "sunskiefer/DINXXL",
@@ -1287,7 +1319,7 @@
   "owner": "swtdr34mz-afk",
   "description": "ASMR",
   "topics": [],
-  "stars": 20,
+  "stars": 21,
   "license": "MPL-2.0"
  },
  "Luminous-Works/mpc-vst-Dust-87": {
@@ -1826,6 +1858,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Grandz": {
+  "repo": "GreasyCratez/Grandz",
+  "owner": "GreasyCratez",
+  "description": "An acoustic piano built from physics, with ten pianos, a morph between any two and no samples.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Grazerz": {
   "repo": "GreasyCratez/Grazerz",
   "owner": "GreasyCratez",
@@ -2267,6 +2311,18 @@
   "topics": [],
   "stars": 1,
   "license": "GPL-3.0"
+ },
+ "GreasyCratez/Ladderz": {
+  "repo": "GreasyCratez/Ladderz",
+  "owner": "GreasyCratez",
+  "description": "An East Coast modular synth you patch by tapping, with a mixer that overloads and feeds back.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "GreasyCratez/Limitz": {
   "repo": "GreasyCratez/Limitz",
@@ -3123,7 +3179,7 @@
   "owner": "3dthc",
   "description": "An editor and librarian for the Novation MiniNova, as a native plugin for Akai MPC OS standalone devices, with its own MPC screen skin. It also works as a SysEx librarian for any other synth: receive, list, export and send patch dumps back.",
   "topics": [],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "molgino/noxend-mpc-plugins": {
@@ -3216,6 +3272,18 @@
   "description": "OP3000, an MPC FM arcade instrument.",
   "topics": [],
   "stars": 1,
+  "license": "MIT"
+ },
+ "GreasyCratez/Operatorz": {
+  "repo": "GreasyCratez/Operatorz",
+  "owner": "GreasyCratez",
+  "description": "Two six-operator FM synths under one keyboard, played single, layered or split, that also open 32-voice .syx banks.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
   "license": "MIT"
  },
  "GreasyCratez/Orbitz": {
@@ -3722,7 +3790,7 @@
   "owner": "swtdr34mz-afk",
   "description": "P6",
   "topics": [],
-  "stars": 13,
+  "stars": 14,
   "license": "MPL-2.0"
  },
  "sd88me/mpc-vst-profit8": {
@@ -5562,6 +5630,21 @@
   "stars": 0,
   "license": null
  },
+ "sunskiefer/TWMPC": {
+  "repo": "sunskiefer/TWMPC",
+  "owner": "sunskiefer",
+  "description": "Traunwerk on MPC OS... Drums synth into granular!!! madness. Instrument and art by trockenmoos (Christoph Campregher); open source port to the Akai Force and MPC by L'Cronx.",
+  "topics": [
+   "akai-force",
+   "drum-machine",
+   "granular-synthesis",
+   "mpc-os",
+   "traunwerk",
+   "vst2"
+  ],
+  "stars": 1,
+  "license": "AGPL-3.0"
+ },
  "Fmoop/UEBEL-GEMEIN": {
   "repo": "Fmoop/UEBEL-GEMEIN",
   "owner": "Fmoop",
@@ -5647,7 +5730,7 @@
  "vadzaa-jpg/vd-mid-tube-eq-mpc": {
   "repo": "vadzaa-jpg/vd-mid-tube-eq-mpc",
   "owner": "vadzaa-jpg",
-  "description": "Free passive tube midrange EQ plugin for Akai MPC (circuit model, early build)",
+  "description": "Free passive tube midrange EQ plugin for MPC (circuit model, early build)",
   "topics": [
    "akai-mpc",
    "equalizer",
@@ -5661,7 +5744,7 @@
  "vadzaa-jpg/vd-tube-eq-mpc": {
   "repo": "vadzaa-jpg/vd-tube-eq-mpc",
   "owner": "vadzaa-jpg",
-  "description": "Free passive tube program EQ plugin for Akai MPC (circuit model, early build)",
+  "description": "Free passive tube program EQ plugin for MPC (circuit model, early build)",
   "topics": [
    "akai-mpc",
    "equalizer",

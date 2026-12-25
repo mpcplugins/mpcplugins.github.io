@@ -28,7 +28,7 @@
   {
    "repo": "tonyalonsotech/CTRL-Manager",
    "name": "CTRL Manager",
-   "version": "1.6.0",
+   "version": "1.7.0",
    "why": [
     "risky functions: loads code, runs programs"
    ]
@@ -380,7 +380,7 @@
   {
    "repo": "jhirn/mpc-sidekick",
    "name": "MPC Sidekick",
-   "version": "0.4.0",
+   "version": "0.4.1",
    "why": [
     "risky functions: runs programs",
     "installer does: remounts system read-write"

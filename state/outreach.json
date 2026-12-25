@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -507,7 +507,12 @@
     "throatz",
     "uprightz",
     "vibez",
-    "whirlz"
+    "whirlz",
+    "bladez",
+    "digitz",
+    "grandz",
+    "ladderz",
+    "operatorz"
    ],
    "since": "2026-11-29"
   },
@@ -954,14 +959,16 @@
     "zynth2",
     "distruction",
     "homicide",
-    "samplelib"
+    "samplelib",
+    "twmpc"
    ],
    "since": "2026-11-19"
   },
   "tonyalonsotech": {
    "plugins": [
     "ctrl-brick",
-    "ctrl-eq"
+    "ctrl-eq",
+    "ctrl-giant"
    ],
    "since": "2026-12-06"
   },
@@ -1019,6 +1026,7 @@
   "binaural-echo": "2026-11-20",
   "bipolar-feedback": "2026-12-11",
   "bitbratz": "2026-12-11",
+  "bladez": "2026-12-25",
   "blinkerz": "2026-12-24",
   "boris-granular": "baseline",
   "brazz": "2026-12-23",
@@ -1059,6 +1067,7 @@
   "csxxl": "baseline",
   "ctrl-brick": "2026-12-06",
   "ctrl-eq": "2026-12-11",
+  "ctrl-giant": "2026-12-25",
   "ctrl-mixbus": "baseline",
   "culturez": "2026-12-21",
   "curvez": "2026-12-21",
@@ -1071,6 +1080,7 @@
   "density2": "2026-11-19",
   "dexed-dx7": "baseline",
   "digital": "2026-11-19",
+  "digitz": "2026-12-25",
   "diskking-670-compressor": "2026-11-23",
   "distortion-dst-1": "2026-12-20",
   "distortion-gnaw-308": "2026-12-20",
@@ -1134,6 +1144,7 @@
   "goldz": "2026-12-11",
   "gpp-link": "baseline",
   "grainbloom": "baseline",
+  "grandz": "2026-12-25",
   "grazerz": "2026-12-15",
   "greasydrumz": "2026-12-15",
   "grid": "2026-11-19",
@@ -1180,6 +1191,7 @@
   "king-sp-1200-sampler": "2026-12-14",
   "knockz": "2026-12-11",
   "knots": "2026-12-08",
+  "ladderz": "2026-12-25",
   "liminal-amp": "baseline",
   "liminal-hz": "2026-11-27",
   "limitz": "2026-12-24",
@@ -1282,6 +1294,7 @@
   "op1-suite": "2026-11-19",
   "op3000": "2026-11-21",
   "open-mpc-pimorph": "2026-11-19",
+  "operatorz": "2026-12-25",
   "orbitz": "2026-12-23",
   "osc-to-midi": "2026-11-21",
   "osirus": "baseline",
@@ -1444,6 +1457,7 @@
   "twenty": "2026-11-21",
   "twenty-fx": "2026-11-21",
   "twinz": "2026-12-06",
+  "twmpc": "2026-12-25",
   "uebel-gemein": "2026-12-22",
   "undertonez": "2026-12-22",
   "undertow": "baseline",
