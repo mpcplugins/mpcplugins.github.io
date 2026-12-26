@@ -2,6 +2,15 @@
  "note": "Found by our search but NOT live, with the reason. To publish one anyway, add its repo to overrides.json add_repos.",
  "plugins": [
   {
+   "repo": "sunskiefer/BLUE-EVOLVER",
+   "name": "BLUE EVOLVER",
+   "version": "0.1.0",
+   "why": [
+    "failed the file check: needs a newer system library (glibc 2.38) than MPC OS has",
+    "download pulled by the safety check"
+   ]
+  },
+  {
    "repo": "esazhin/musiccat-mpc",
    "name": "Catalog Sync",
    "version": "0.1.1",
@@ -380,7 +389,7 @@
   {
    "repo": "jhirn/mpc-sidekick",
    "name": "MPC Sidekick",
-   "version": "0.4.1",
+   "version": "0.4.2",
    "why": [
     "risky functions: runs programs",
     "installer does: remounts system read-write"
@@ -503,6 +512,15 @@
    ]
   },
   {
+   "repo": "open-mpc/plugin-manager",
+   "name": "Plugin Manager App",
+   "version": "3.0.0",
+   "why": [
+    "risky functions: runs programs",
+    "installer does: remounts system read-write"
+   ]
+  },
+  {
    "repo": "open-mpc/open-mpc.github.io",
    "name": "Plugin Manager G2",
    "version": "2.5.4",
@@ -512,11 +530,20 @@
    ]
   },
   {
+   "repo": "open-mpc/open-mpc.github.io",
+   "name": "Plugin Manager Launcher",
+   "version": "3.0.0",
+   "why": [
+    "risky functions: loads code, runs programs, web server",
+    "installer does: remounts system read-write"
+   ]
+  },
+  {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager Launcher",
-   "version": "2.6.1",
+   "version": "3.0.0",
    "why": [
-    "risky functions: internet, loads code, runs programs, web server",
+    "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
    ]
   },
@@ -870,6 +897,15 @@
    ]
   },
   {
+   "repo": "sunskiefer/SUNSIN",
+   "name": "SUNSIN",
+   "version": "0.1.0",
+   "why": [
+    "failed the file check: needs a newer system library (glibc 2.38) than MPC OS has",
+    "download pulled by the safety check"
+   ]
+  },
+  {
    "repo": "sunskiefer/SurgeXXL",
    "name": "SurgeXXL",
    "version": "0.2.0",
@@ -941,6 +977,15 @@
    "version": "0.10.7",
    "why": [
     "risky functions: web server"
+   ]
+  },
+  {
+   "repo": "sunskiefer/VSYNTH-XT",
+   "name": "VXT",
+   "version": "0.1.0",
+   "why": [
+    "failed the file check: needs a newer system library (glibc 2.38) than MPC OS has",
+    "download pulled by the safety check"
    ]
   },
   {
