@@ -43,7 +43,7 @@
   }
  },
  "key_check": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "login": "mpcplugins",
   "ok": true,
   "result": "OK: key for mpcplugins, can post notes",
@@ -85,6 +85,7 @@
   "MagicStino": "baseline",
   "MeowMangler": "2026-12-19",
   "ModConcepts": "2026-12-08",
+  "Nuxman2000": "2026-12-27",
   "PotentialBreakfast": "baseline",
   "RAS-G": "2026-11-21",
   "Saiasan": "2026-12-03",
@@ -93,6 +94,7 @@
   "Shrekage2024": "baseline",
   "SoundBot": "2026-11-26",
   "Sunghyun23": "2026-11-19",
+  "Supraheadstudio": "2026-12-27",
   "SureEel": "2026-12-03",
   "TeddyK76": "2026-12-08",
   "Tinythingz": "baseline",
@@ -102,6 +104,7 @@
   "Ygetm999": "2026-12-19",
   "alittlesound": "2026-12-08",
   "anthonytheinventor": "baseline",
+  "artemkosiachenko-cell": "2026-12-27",
   "asearan": "baseline",
   "audiomyweb": "2026-12-19",
   "ayhamthemayhem": "2026-12-12",
@@ -560,6 +563,12 @@
    ],
    "since": "2026-12-08"
   },
+  "Nuxman2000": {
+   "plugins": [
+    "vintage-games"
+   ],
+   "since": "2026-12-27"
+  },
   "PotentialBreakfast": {
    "plugins": [
     "potentialcrates",
@@ -585,6 +594,19 @@
    ],
    "since": "2026-11-26"
   },
+  "Supraheadstudio": {
+   "plugins": [
+    "molette"
+   ],
+   "since": "2026-12-27"
+  },
+  "WizKalifaQ": {
+   "plugins": [
+    "luthenbox",
+    "narkina-sub"
+   ],
+   "since": "2026-12-27"
+  },
   "Yan-1977": {
    "plugins": [
     "jamiro"
@@ -607,6 +629,12 @@
     "unreel"
    ],
    "since": "2026-11-29"
+  },
+  "artemkosiachenko-cell": {
+   "plugins": [
+    "priora-rattle"
+   ],
+   "since": "2026-12-27"
   },
   "biloo77-cell": {
    "plugins": [
@@ -887,7 +915,8 @@
     "plugin-manager-g2",
     "open-mpc-pimorph",
     "plugin-manager-app",
-    "pimorph"
+    "pimorph",
+    "modularmpc"
    ],
    "since": "2026-11-19"
   },
@@ -989,6 +1018,12 @@
     "twmpc"
    ],
    "since": "2026-11-19"
+  },
+  "timomacquis": {
+   "plugins": [
+    "piclidean"
+   ],
+   "since": "2026-12-27"
   },
   "tonyalonsotech": {
    "plugins": [
@@ -1239,6 +1274,7 @@
   "lucky-dip": "baseline",
   "lufest": "baseline",
   "lufs-vu": "baseline",
+  "luthenbox": "2026-12-27",
   "lx-800": "2026-11-19",
   "lxrxxl-bazzline": "baseline",
   "lxrxxl-zynth": "baseline",
@@ -1267,6 +1303,8 @@
   "mixtapez": "2026-12-24",
   "mjx-mpc-twister": "2026-11-21",
   "model-72": "baseline",
+  "modularmpc": "2026-12-27",
+  "molette": "2026-12-27",
   "molgino-noxed-acidline": "2026-11-23",
   "molgino-noxed-prism-wave": "2026-11-23",
   "moltenz": "2026-12-26",
@@ -1310,6 +1348,7 @@
   "mutable-vibe": "2026-12-14",
   "mutantz": "2026-12-26",
   "nam": "baseline",
+  "narkina-sub": "2026-12-27",
   "nebula": "2026-12-03",
   "nepenthe": "2026-11-23",
   "netherworld": "2026-12-06",
@@ -1353,6 +1392,7 @@
   "phazes": "2026-12-23",
   "phone": "2026-11-19",
   "picklez": "2026-12-24",
+  "piclidean": "2026-12-27",
   "pimorph": "2026-11-29",
   "pitchdelay": "2026-11-19",
   "plastic-acid": "2026-12-07",
@@ -1376,6 +1416,7 @@
   "potentialpunch": "baseline",
   "potentialwarp": "baseline",
   "potentialwax": "baseline",
+  "priora-rattle": "2026-12-27",
   "prismz": "2026-12-19",
   "prloguexxl": "baseline",
   "profit-08": "baseline",
@@ -1520,6 +1561,7 @@
   "vhs-vibes": "baseline",
   "vibe-fx": "2026-12-14",
   "vibez": "2026-12-24",
+  "vintage-games": "2026-12-27",
   "vintage-military-radio": "baseline",
   "vinylz": "2026-12-06",
   "vk": "2026-12-03",

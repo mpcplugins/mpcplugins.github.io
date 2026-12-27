@@ -2421,7 +2421,7 @@
   "owner": "swtdr34mz-afk",
   "description": "Sub",
   "topics": [],
-  "stars": 8,
+  "stars": 10,
   "license": "MPL-2.0"
  },
  "sunskiefer/BUSTEDXXL": {
@@ -2568,6 +2568,14 @@
   "stars": 1,
   "license": "MIT"
  },
+ "WizKalifaQ/luthen-box-mpc": {
+  "repo": "WizKalifaQ/luthen-box-mpc",
+  "owner": "WizKalifaQ",
+  "description": "Generative Ambient, Soundscape & Physical Modeling Synthesizer for Akai MPC",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "Ygetm999/Ygetm999-lw-manager-packages": {
   "repo": "Ygetm999/Ygetm999-lw-manager-packages",
   "owner": "Ygetm999",
@@ -2621,7 +2629,7 @@
   "owner": "fullbann",
   "description": "A Korg M1-style ROM workstation for MPC OS standalone devices (Akai Force, MPC One/Live/X/Key on Gen1; MPC XL, Live III on Gen2): 100 programs, 100 combinations, the M1's 33 effects, quick-edit knobs, a Library of SysEx banks.",
   "topics": [],
-  "stars": 5,
+  "stars": 6,
   "license": "GPL-3.0"
  },
  "CLVRK3/m0rph3-mpc": {
@@ -2962,6 +2970,14 @@
   "stars": 6,
   "license": "AGPL-3.0"
  },
+ "Supraheadstudio/molette": {
+  "repo": "Supraheadstudio/molette",
+  "owner": "Supraheadstudio",
+  "description": "Click-wheel music player for standalone MPCs, by White Ritual",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "GreasyCratez/Moltenz": {
   "repo": "GreasyCratez/Moltenz",
   "owner": "GreasyCratez",
@@ -3015,7 +3031,7 @@
   "owner": "GreasyCratez",
   "description": "MoodRing: wet channel and micro-looper insert effect for standalone Akai MPCs",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "MIT"
  },
  "GreasyCratez/Moonwalkz": {
@@ -3240,6 +3256,14 @@
   "topics": [],
   "stars": 0,
   "license": "AGPL-3.0"
+ },
+ "WizKalifaQ/narkina-sub-mpc": {
+  "repo": "WizKalifaQ/narkina-sub-mpc",
+  "owner": "WizKalifaQ",
+  "description": "Narkina Sub - Precision sub-bass surgical processor for standalone Akai MPC (LR4 crossover, dynamic low-end cure, sub generator, tape saturation & mono summing).",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
  },
  "karmadealer/Nebula_drone-machine_MPC": {
   "repo": "karmadealer/Nebula_drone-machine_MPC",
@@ -3717,12 +3741,12 @@
   "stars": 0,
   "license": "MIT"
  },
- "timomacquis/piClideaN-MPC": {
-  "repo": "timomacquis/piClideaN-MPC",
+ "timomacquis/piClideaN-MPC-Public": {
+  "repo": "timomacquis/piClideaN-MPC-Public",
   "owner": "timomacquis",
-  "description": "A 16-track Euclidean and step sequencer for Akai Force and MPC, featuring Patternarium pattern import and advanced modulation.",
+  "description": "πClideaN: 16-lane Euclidean and step MIDI sequencer for Akai Force and MPC",
   "topics": [],
-  "stars": 2,
+  "stars": 0,
   "license": "MIT"
  },
  "timomacquis/piMenT-MPC": {
@@ -3756,22 +3780,6 @@
   "topics": [],
   "stars": 3,
   "license": null
- },
- "timomacquis/piToniC-MPC": {
-  "repo": "timomacquis/piToniC-MPC",
-  "owner": "timomacquis",
-  "description": "8-voice drum machine for Akai Force and MPC. Free for noncommercial use.",
-  "topics": [],
-  "stars": 2,
-  "license": "NOASSERTION"
- },
- "timomacquis/piTToresQ-MPC": {
-  "repo": "timomacquis/piTToresQ-MPC",
-  "owner": "timomacquis",
-  "description": "πTToresQ MPC — synthétiseur de percussions et séquenceur pour Akai Force et MPC",
-  "topics": [],
-  "stars": 1,
-  "license": "NOASSERTION"
  },
  "Echoscape/PIXEL-POP-MPC-VST": {
   "repo": "Echoscape/PIXEL-POP-MPC-VST",
@@ -3955,6 +3963,14 @@
   "description": "PotentialWax: a Serato Sample-style melodic sampler plugin for Akai MPC standalone",
   "topics": [],
   "stars": 3,
+  "license": "MIT"
+ },
+ "artemkosiachenko-cell/customlab-priora-rattle": {
+  "repo": "artemkosiachenko-cell/customlab-priora-rattle",
+  "owner": "artemkosiachenko-cell",
+  "description": "Stereo MPC effect: closed Priora cabin, bass-driven body rattle, alarm accents, and animated screen skin. C++ source and UI for armv7/aarch64.",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "GreasyCratez/Prismz": {
@@ -4202,7 +4218,7 @@
   "owner": "sd88me",
   "description": "A Lexicon 224 (original, firmware v4.4) style reverb as a native effect plugin for Akai MPC OS standalone devices",
   "topics": [],
-  "stars": 2,
+  "stars": 3,
   "license": "AGPL-3.0"
  },
  "GreasyCratez/Revolver": {
@@ -5547,7 +5563,7 @@
  "DUCKTILAR-MPC/syncutor-sy-16": {
   "repo": "DUCKTILAR-MPC/syncutor-sy-16",
   "owner": "DUCKTILAR-MPC",
-  "description": "MPC plugin with 16 synthetic drums, selector, groovebox with cromatic layering, macros, mixer, FX and presets.",
+  "description": "MPC plugin with 16 synthetic drums, selector, groovebox with chromatic layering, macros, mixer, FX and presets.",
   "topics": [
    "akai-mpc",
    "drum-machine",
@@ -5930,7 +5946,7 @@
    "traunwerk",
    "vst2"
   ],
-  "stars": 2,
+  "stars": 3,
   "license": "AGPL-3.0"
  },
  "Fmoop/UEBEL-GEMEIN": {
@@ -6110,6 +6126,14 @@
   ],
   "stars": 0,
   "license": "MIT"
+ },
+ "Nuxman2000/VintageGames": {
+  "repo": "Nuxman2000/VintageGames",
+  "owner": "Nuxman2000",
+  "description": "Vintage Games for the MPC Standalone Machines",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "bartvw/vinyl33": {
   "repo": "bartvw/vinyl33",
