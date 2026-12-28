@@ -60,6 +60,7 @@
   "Bombest-Audio": "baseline",
   "CLVRK3": "baseline",
   "CRTTek": "2026-12-06",
+  "CharlieGraham71": "2026-12-28",
   "Cmackg": "2026-12-08",
   "CraigDamlo": "2026-12-19",
   "DUCKTILAR-MPC": "2026-12-14",
@@ -144,6 +145,7 @@
   "gmorb": "baseline",
   "gonziWeb": "2026-11-26",
   "guerrillamilliano": "2026-12-14",
+  "hackitshotty": "2026-12-28",
   "int3ks": "2026-12-19",
   "iridescence-audio": "2026-12-09",
   "jacob-sabella": "baseline",
@@ -153,6 +155,7 @@
   "jbrisbin": "2026-12-04",
   "jessisGAWD": "2026-12-08",
   "jnehring": "2026-12-03",
+  "johnphotoholic": "2026-12-28",
   "jsmith13": "2026-12-08",
   "justinknight93": "2026-12-02",
   "karmadealer": "2026-12-03",
@@ -582,7 +585,8 @@
   },
   "Nuxman2000": {
    "plugins": [
-    "vintage-games"
+    "vintage-games",
+    "wavechip64"
    ],
    "since": "2026-12-27"
   },
@@ -760,6 +764,15 @@
    ],
    "since": "2026-11-26"
   },
+  "hackitshotty": {
+   "plugins": [
+    "brick-city",
+    "coast-2-coast",
+    "n-tune-wood",
+    "neon-moth"
+   ],
+   "since": "2026-12-28"
+  },
   "iridescence-audio": {
    "plugins": [
     "loopback"
@@ -785,6 +798,12 @@
     "gawd-sample"
    ],
    "since": "2026-12-08"
+  },
+  "johnphotoholic": {
+   "plugins": [
+    "harmonic-link"
+   ],
+   "since": "2026-12-28"
   },
   "karmadealer": {
    "plugins": [
@@ -1114,6 +1133,7 @@
   "braidz": "2026-12-28",
   "brazz": "2026-12-23",
   "breathz": "2026-12-24",
+  "brick-city": "2026-12-28",
   "bugz": "2026-12-11",
   "buttercomp2": "2026-11-19",
   "bytez": "2026-12-22",
@@ -1132,6 +1152,7 @@
   "claw-chain": "2026-12-19",
   "clementine-xt": "baseline",
   "cluster": "2026-11-19",
+  "coast-2-coast": "2026-12-28",
   "colorful": "2026-12-15",
   "combz": "2026-12-23",
   "console7channel": "2026-11-19",
@@ -1251,6 +1272,7 @@
   "hallz": "2026-12-26",
   "halo": "2026-12-08",
   "handz": "2026-12-24",
+  "harmonic-link": "2026-12-28",
   "harmonicfet": "2026-12-09",
   "harpz": "2026-12-24",
   "hauntz": "2026-12-15",
@@ -1375,9 +1397,11 @@
   "murmur-fx": "2026-12-06",
   "mutable-vibe": "2026-12-14",
   "mutantz": "2026-12-26",
+  "n-tune-wood": "2026-12-28",
   "nam": "baseline",
   "narkina-sub": "2026-12-27",
   "nebula": "2026-12-03",
+  "neon-moth": "2026-12-28",
   "nepenthe": "2026-11-23",
   "netherworld": "2026-12-06",
   "night-terrorz": "2026-12-07",
@@ -1613,6 +1637,7 @@
   "warm-front-compressor": "2026-11-23",
   "warpline": "baseline",
   "warpz": "2026-12-11",
+  "wavechip64": "2026-12-28",
   "wavez": "2026-12-18",
   "wavrec": "2026-12-14",
   "weasel-208": "2026-12-09",

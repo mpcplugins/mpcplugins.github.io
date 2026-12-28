@@ -76,7 +76,7 @@
   "owner": "sd88me",
   "description": "An accurate, circuit-modelled, hardware matched 303 voice for the Akai MPC and Force standalone, as a native VST2 plugin.",
   "topics": [],
-  "stars": 4,
+  "stars": 5,
   "license": "AGPL-3.0"
  },
  "veltrea/acid-line": {
@@ -553,6 +553,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "hackitshotty/brick-city-mpc": {
+  "repo": "hackitshotty/brick-city-mpc",
+  "owner": "hackitshotty",
+  "description": "BRICK CITY - free MPC + FL Studio plugin from N Tune Digital Records",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "GreasyCratez/Bugz": {
   "repo": "GreasyCratez/Bugz",
   "owner": "GreasyCratez",
@@ -805,6 +813,14 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "hackitshotty/coast-2-coast-mpc": {
+  "repo": "hackitshotty/coast-2-coast-mpc",
+  "owner": "hackitshotty",
+  "description": "COAST 2 COAST - free MPC + FL Studio plugin from N Tune Digital Records",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "GreasyCratez/OilSlickz": {
   "repo": "GreasyCratez/OilSlickz",
   "owner": "GreasyCratez",
@@ -838,6 +854,14 @@
    "mpc-plugin",
    "vst2"
   ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "Echoscape/CONSTELLATION-MPC-VST": {
+  "repo": "Echoscape/CONSTELLATION-MPC-VST",
+  "owner": "Echoscape",
+  "description": "Constellation MPC VST",
+  "topics": [],
   "stars": 0,
   "license": "MIT"
  },
@@ -1371,6 +1395,14 @@
   ],
   "stars": 0,
   "license": "MIT"
+ },
+ "Echoscape/DROP-ZONE-MPC-VST": {
+  "repo": "Echoscape/DROP-ZONE-MPC-VST",
+  "owner": "Echoscape",
+  "description": "Drop Zone MPC",
+  "topics": [],
+  "stars": 0,
+  "license": null
  },
  "chighja/druid-mpc": {
   "repo": "chighja/druid-mpc",
@@ -2012,6 +2044,14 @@
   "stars": 1,
   "license": "NOASSERTION"
  },
+ "Echoscape/GLAZE-MPC-VST": {
+  "repo": "Echoscape/GLAZE-MPC-VST",
+  "owner": "Echoscape",
+  "description": "GLAZE MPC",
+  "topics": [],
+  "stars": 0,
+  "license": null
+ },
  "GreasyCratez/Glimmerz": {
   "repo": "GreasyCratez/Glimmerz",
   "owner": "GreasyCratez",
@@ -2220,6 +2260,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "johnphotoholic/Harmonic-Link-for-MPC-3.x": {
+  "repo": "johnphotoholic/Harmonic-Link-for-MPC-3.x",
+  "owner": "johnphotoholic",
+  "description": "Play chords on one track, and your bass, melody and other parts follow them. A plugin for standalone Akai MPCs (MPC OS 3.10.1 or later) with 12 harmony modes and up to 15 parts.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/HarmonicFet": {
   "repo": "GreasyCratez/HarmonicFet",
   "owner": "GreasyCratez",
@@ -2345,6 +2393,22 @@
   ],
   "stars": 4,
   "license": "MIT"
+ },
+ "CharlieGraham71/Husky-Cubes": {
+  "repo": "CharlieGraham71/Husky-Cubes",
+  "owner": "CharlieGraham71",
+  "description": "Playbox inspired, for MPC Standalone. A dice-driven chord and sound plugin: 8 chords, 48 sound cubes, 204 sounds, 13 effects and a beat.",
+  "topics": [
+   "akai-mpc",
+   "beatmaking",
+   "chords",
+   "instrument-plugin",
+   "mpc",
+   "music",
+   "sampler"
+  ],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "GreasyCratez/Hybridz": {
   "repo": "GreasyCratez/Hybridz",
@@ -2850,6 +2914,14 @@
   "repo": "ModConcepts/Mates",
   "owner": "ModConcepts",
   "description": "Mates — a Eurorack-inspired instrument for the MPC and a love-letter to Mutable Instruments, built with Akai's MPC Plugin SDK (MPC OS 3.10.1 or later).",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
+ "hackitshotty/matratze-mpc": {
+  "repo": "hackitshotty/matratze-mpc",
+  "owner": "hackitshotty",
+  "description": "MATRATZE - free MPC + FL Studio plugin from N Tune Digital Records",
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
@@ -3379,6 +3451,22 @@
   "stars": 0,
   "license": "MIT"
  },
+ "hackitshotty/n-tune-vox-mpc": {
+  "repo": "hackitshotty/n-tune-vox-mpc",
+  "owner": "hackitshotty",
+  "description": "N TUNE VOX - free MPC + FL Studio plugin from N Tune Digital Records",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
+ "hackitshotty/n-tune-wood-mpc": {
+  "repo": "hackitshotty/n-tune-wood-mpc",
+  "owner": "hackitshotty",
+  "description": "N TUNE WOOD - free MPC + FL Studio plugin from N Tune Digital Records",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "biomassa/nabraMPC": {
   "repo": "biomassa/nabraMPC",
   "owner": "biomassa",
@@ -3407,6 +3495,14 @@
   "repo": "veltrea/syn-neko-punch",
   "owner": "veltrea",
   "description": "Syn Neko Punch: a synth plug-in for Akai MPC",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
+ "hackitshotty/neon-moth-mpc": {
+  "repo": "hackitshotty/neon-moth-mpc",
+  "owner": "hackitshotty",
+  "description": "NEON MOTH - free MPC + FL Studio plugin from N Tune Digital Records",
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
@@ -3459,6 +3555,14 @@
   "repo": "DumaDos/NoctoSynth",
   "owner": "DumaDos",
   "description": "An additive synthesizer plugin for Akai MPC standalone hardware (64-bit MPCs; tested on the MPC Live III). 108 built-in sounds.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
+ "hackitshotty/nocturne-keys-mpc": {
+  "repo": "hackitshotty/nocturne-keys-mpc",
+  "owner": "hackitshotty",
+  "description": "NOCTURNE KEYS - free MPC + FL Studio plugin from N Tune Digital Records",
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
@@ -5473,6 +5577,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "uncertainblume/SurgeXXL": {
+  "repo": "uncertainblume/SurgeXXL",
+  "owner": "uncertainblume",
+  "description": "Surge ported to MPC os full open source. Slight change to the code to be able to run on the mpc system. All the effects. Load surge patches and wavetables including your ones. Full wave table synth on MPC os.",
+  "topics": [],
+  "stars": 3,
+  "license": "GPL-3.0"
+ },
  "guerrillamilliano/SurgiQ": {
   "repo": "guerrillamilliano/SurgiQ",
   "owner": "guerrillamilliano",
@@ -6070,7 +6182,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "GreasyCratez/Tribalz": {
@@ -6082,7 +6194,7 @@
    "mpc-plugin",
    "vst2"
   ],
-  "stars": 0,
+  "stars": 1,
   "license": "MIT"
  },
  "DjRcreator/TribeA": {
@@ -6521,6 +6633,14 @@
   ],
   "stars": 1,
   "license": "MIT"
+ },
+ "Nuxman2000/WaveChip64": {
+  "repo": "Nuxman2000/WaveChip64",
+  "owner": "Nuxman2000",
+  "description": "Free C64-style synth, drum machine and tracker for Akai MPC standalone",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "asearan/Wavelight": {
   "repo": "asearan/Wavelight",
