@@ -21,7 +21,7 @@
   {
    "repo": "sd88me/mpc-vst-cratedigger",
    "name": "Crate Digger",
-   "version": "3.0.0",
+   "version": "3.1.0",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
    ]
@@ -150,7 +150,7 @@
   {
    "repo": "anthonytheinventor/m32-mpc",
    "name": "Komplete Kontrol M32",
-   "version": "1.5.0",
+   "version": "1.5.1",
    "why": [
     "risky functions: runs programs, web server"
    ]
@@ -405,7 +405,7 @@
   {
    "repo": "jhirn/mpc-sidekick",
    "name": "MPC Sidekick",
-   "version": "0.4.2",
+   "version": "0.4.3",
    "why": [
     "risky functions: runs programs",
     "installer does: remounts system read-write"
@@ -530,7 +530,7 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager App",
-   "version": "3.0.1",
+   "version": "3.0.3",
    "why": [
     "risky functions: runs programs",
     "installer does: remounts system read-write"
@@ -548,7 +548,7 @@
   {
    "repo": "open-mpc/open-mpc.github.io",
    "name": "Plugin Manager Launcher",
-   "version": "3.0.1",
+   "version": "3.0.2",
    "why": [
     "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
@@ -557,7 +557,7 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager Launcher",
-   "version": "3.0.1",
+   "version": "3.0.3",
    "why": [
     "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
@@ -913,6 +913,14 @@
    ]
   },
   {
+   "repo": "jhirn/steMPC",
+   "name": "steMPC",
+   "version": "0.1.0",
+   "why": [
+    "risky functions: loads code, runs programs"
+   ]
+  },
+  {
    "repo": "sunskiefer/SUNSIN",
    "name": "SUNSIN",
    "version": "0.1.0",
@@ -932,7 +940,7 @@
   {
    "repo": "uncertainblume/SurgeXXL",
    "name": "surgexxl",
-   "version": "0.3.4",
+   "version": "0.4.0",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
    ]
@@ -956,7 +964,7 @@
   {
    "repo": "Safian/SynthyBoy",
    "name": "SynthyBoy",
-   "version": "0.5.1-alpha",
+   "version": "0.5.9-alpha",
    "why": [
     "risky functions: internet, runs programs, stops programs"
    ]
@@ -964,7 +972,7 @@
   {
    "repo": "Safian/SynthyBoyEQ",
    "name": "SynthyBoyEQ",
-   "version": "0.1.0-alpha",
+   "version": "0.5.0-beta",
    "why": [
     "risky functions: runs programs, stops programs"
    ]
@@ -990,7 +998,7 @@
   {
    "repo": "sunskiefer/VADER",
    "name": "VADER",
-   "version": "0.10.7",
+   "version": "0.11.4",
    "why": [
     "risky functions: web server"
    ]
