@@ -2,6 +2,14 @@
  "note": "Found by our search but NOT live, with the reason. To publish one anyway, add its repo to overrides.json add_repos.",
  "plugins": [
   {
+   "repo": "johnphotoholic/Anginotron-for-MPC-3.x",
+   "name": "Anginotron OUT",
+   "version": "1.0.0",
+   "why": [
+    "risky functions: stops programs"
+   ]
+  },
+  {
    "repo": "sunskiefer/BLUE-EVOLVER",
    "name": "BLUE EVOLVER",
    "version": "0.1.0",
@@ -37,7 +45,7 @@
   {
    "repo": "tonyalonsotech/CTRL-Manager",
    "name": "CTRL Manager",
-   "version": "1.7.0",
+   "version": "1.8.0",
    "why": [
     "risky functions: loads code, runs programs"
    ]
@@ -105,6 +113,14 @@
    "why": [
     "failed the file check: no MPC plugin library (ARM .so) found inside",
     "download pulled by the safety check"
+   ]
+  },
+  {
+   "repo": "freqheads/focus-dx-mpc",
+   "name": "FOCUS Dynamics",
+   "version": "1.2.0",
+   "why": [
+    "same plugin ID as focus-dynamics (maybe a copy)"
    ]
   },
   {
@@ -182,7 +198,7 @@
   {
    "repo": "simonflore/live-os",
    "name": "Live OS Launcher",
-   "version": "0.5.0",
+   "version": "0.6.0",
    "why": [
     "risky functions: internet, loads code, runs programs, system changes"
    ]
@@ -209,6 +225,14 @@
    "version": "0.4.1",
    "why": [
     "same plugin ID as machinemodule-tap (maybe a copy)"
+   ]
+  },
+  {
+   "repo": "GreasyCratez/Mantraz",
+   "name": "Mantraz",
+   "version": "0.1.0",
+   "why": [
+    "same plugin ID as mantra (maybe a copy)"
    ]
   },
   {
@@ -297,7 +321,7 @@
   {
    "repo": "bigdoodah/mpc-dj",
    "name": "MPC DJ",
-   "version": "2.0.0",
+   "version": "2.0.1",
    "why": [
     "risky functions: loads code, runs programs, stops programs"
    ]
@@ -346,7 +370,7 @@
   {
    "repo": "anthonytheinventor/mpc-plugin-optimize",
    "name": "mpc plugin optimize",
-   "version": "1.11.1",
+   "version": "1.11.2",
    "why": [
     "failed the file check: no MPC plugin library (ARM .so) found inside",
     "installer does: downloads files",
@@ -530,7 +554,7 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager App",
-   "version": "3.0.3",
+   "version": "3.0.4",
    "why": [
     "risky functions: runs programs",
     "installer does: remounts system read-write"
@@ -548,7 +572,7 @@
   {
    "repo": "open-mpc/open-mpc.github.io",
    "name": "Plugin Manager Launcher",
-   "version": "3.0.2",
+   "version": "3.0.4",
    "why": [
     "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
@@ -557,7 +581,7 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager Launcher",
-   "version": "3.0.3",
+   "version": "3.0.4",
    "why": [
     "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
@@ -915,7 +939,7 @@
   {
    "repo": "jhirn/steMPC",
    "name": "steMPC",
-   "version": "0.1.1",
+   "version": "0.2.0",
    "why": [
     "risky functions: loads code, runs programs"
    ]
