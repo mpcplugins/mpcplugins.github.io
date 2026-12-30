@@ -10,6 +10,14 @@
    ]
   },
   {
+   "repo": "violon76/MPC-AU-Bridge",
+   "name": "AU Bridge",
+   "version": "0.5.0",
+   "why": [
+    "risky functions: internet, web server"
+   ]
+  },
+  {
    "repo": "sunskiefer/BLUE-EVOLVER",
    "name": "BLUE EVOLVER",
    "version": "0.1.0",
@@ -174,7 +182,7 @@
   {
    "repo": "anthonytheinventor/m32-mpc",
    "name": "Komplete Kontrol M32",
-   "version": "1.5.1",
+   "version": "1.5.3",
    "why": [
     "risky functions: runs programs, web server"
    ]
@@ -196,11 +204,37 @@
    ]
   },
   {
+   "repo": "JoeKays/mpc-live-library",
+   "name": "Live Library",
+   "version": "0.1.0",
+   "why": [
+    "risky functions: loads code, runs programs",
+    "installer does: remounts system read-write"
+   ]
+  },
+  {
    "repo": "simonflore/live-os",
    "name": "Live OS Launcher",
    "version": "0.6.0",
    "why": [
     "risky functions: internet, loads code, runs programs, system changes"
+   ]
+  },
+  {
+   "repo": "JoeKays/mpc-live-output-recorder",
+   "name": "Live Output Recorder",
+   "version": "0.4.2",
+   "why": [
+    "installer does: remounts system read-write"
+   ]
+  },
+  {
+   "repo": "JoeKays/mpc-live-web-server",
+   "name": "Live Web Server",
+   "version": "0.1.1",
+   "why": [
+    "risky functions: runs programs",
+    "installer does: remounts system read-write"
    ]
   },
   {
@@ -527,6 +561,14 @@
    ]
   },
   {
+   "repo": "JoeKays/mpc-oxi-e16",
+   "name": "OXI E16 for MPC",
+   "version": "2.0.0",
+   "why": [
+    "installer does: remounts system read-write"
+   ]
+  },
+  {
    "repo": "iridescence-audio/norms-mpc",
    "name": "Pd Patch Host",
    "version": "0.1.4",
@@ -554,7 +596,7 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager App",
-   "version": "3.0.4",
+   "version": "3.0.5",
    "why": [
     "risky functions: runs programs",
     "installer does: remounts system read-write"
@@ -572,7 +614,7 @@
   {
    "repo": "open-mpc/open-mpc.github.io",
    "name": "Plugin Manager Launcher",
-   "version": "3.0.4",
+   "version": "3.0.5",
    "why": [
     "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
@@ -581,7 +623,7 @@
   {
    "repo": "open-mpc/plugin-manager",
    "name": "Plugin Manager Launcher",
-   "version": "3.0.4",
+   "version": "3.0.5",
    "why": [
     "risky functions: loads code, runs programs, web server",
     "installer does: remounts system read-write"
@@ -939,7 +981,7 @@
   {
    "repo": "jhirn/steMPC",
    "name": "steMPC",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "why": [
     "risky functions: loads code, runs programs"
    ]
@@ -1012,6 +1054,14 @@
    ]
   },
   {
+   "repo": "violon76/MPC-AU-Bridge",
+   "name": "USB Network",
+   "version": "0.1.0",
+   "why": [
+    "installer does: remounts system read-write"
+   ]
+  },
+  {
    "repo": "sunskiefer/VADER",
    "name": "VADER",
    "version": "0.11.4",
@@ -1045,6 +1095,15 @@
    "version": "0.3.2",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
+   "repo": "sunskiefer/YMHA8RS",
+   "name": "YMHA8RS",
+   "version": "0.1.0",
+   "why": [
+    "failed the file check: needs a newer system library (glibc 2.38) than MPC OS has",
+    "download pulled by the safety check"
    ]
   }
  ]
