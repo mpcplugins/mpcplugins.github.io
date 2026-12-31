@@ -12,7 +12,7 @@
   {
    "repo": "violon76/MPC-AU-Bridge",
    "name": "AU Bridge",
-   "version": "0.5.0",
+   "version": "0.5.1",
    "why": [
     "risky functions: internet, web server"
    ]
@@ -188,6 +188,14 @@
    ]
   },
   {
+   "repo": "anthonytheinventor/s61-mpc",
+   "name": "Komplete Kontrol S61 MK2",
+   "version": "0.9.0",
+   "why": [
+    "risky functions: loads code, runs programs, web server"
+   ]
+  },
+  {
    "repo": "gmorb/mpc-vst-liminal-amp",
    "name": "Liminal Amp",
    "version": "1.1.0",
@@ -229,9 +237,25 @@
    ]
   },
   {
+   "repo": "JoeKays/mpc-live-web-e16",
+   "name": "Live Web E16",
+   "version": "0.1.1",
+   "why": [
+    "installer does: remounts system read-write"
+   ]
+  },
+  {
+   "repo": "JoeKays/mpc-live-web-mixer",
+   "name": "Live Web Mixer",
+   "version": "0.2.1",
+   "why": [
+    "installer does: remounts system read-write"
+   ]
+  },
+  {
    "repo": "JoeKays/mpc-live-web-server",
    "name": "Live Web Server",
-   "version": "0.1.1",
+   "version": "0.2.0",
    "why": [
     "risky functions: runs programs",
     "installer does: remounts system read-write"
@@ -328,14 +352,6 @@
    ]
   },
   {
-   "repo": "dnkkit/MPC-CHORD-TRACK",
-   "name": "MPC CHORD TRACK 2",
-   "version": "2.0.0",
-   "why": [
-    "risky functions: runs programs, stops programs"
-   ]
-  },
-  {
    "repo": "stampman3000-jpg/mpc-clip-bridge",
    "name": "MPC Clip Bridge",
    "version": "1.5.0",
@@ -371,10 +387,10 @@
   {
    "repo": "jacob-sabella/mpc-addin-filebrowser",
    "name": "MPC File Browser",
-   "version": "1.1.1",
+   "version": "1.2.1",
    "why": [
     "risky functions: runs programs",
-    "installer does: downloads files"
+    "installer does: downloads files, remounts system read-write"
    ]
   },
   {
@@ -388,9 +404,10 @@
   {
    "repo": "jacob-sabella/mpc-addin-gateway",
    "name": "MPC Gateway",
-   "version": "1.1.0",
+   "version": "1.1.2",
    "why": [
-    "risky functions: runs programs"
+    "risky functions: runs programs",
+    "installer does: remounts system read-write"
    ]
   },
   {
@@ -430,9 +447,10 @@
   {
    "repo": "jacob-sabella/mpc-addin-remote",
    "name": "MPC Remote addin",
-   "version": "1.5.0",
+   "version": "1.6.0",
    "why": [
-    "risky functions: web server"
+    "risky functions: web server",
+    "installer does: remounts system read-write"
    ]
   },
   {
@@ -563,7 +581,7 @@
   {
    "repo": "JoeKays/mpc-oxi-e16",
    "name": "OXI E16 for MPC",
-   "version": "2.0.0",
+   "version": "2.1.1",
    "why": [
     "installer does: remounts system read-write"
    ]
@@ -968,6 +986,14 @@
    "version": "0.5.0",
    "why": [
     "risky functions: web server"
+   ]
+  },
+  {
+   "repo": "jaysonfaya/skratcha",
+   "name": "skratcha",
+   "version": "3.3.0-b30",
+   "why": [
+    "risky functions: internet, web server"
    ]
   },
   {
