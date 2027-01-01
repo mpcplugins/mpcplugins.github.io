@@ -12,7 +12,7 @@
   {
    "repo": "violon76/MPC-AU-Bridge",
    "name": "AU Bridge",
-   "version": "0.5.1",
+   "version": "0.5.3",
    "why": [
     "risky functions: internet, web server"
    ]
@@ -48,6 +48,14 @@
    "version": "1.0.2",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
+   ]
+  },
+  {
+   "repo": "Cosmo-K-444/CrateBridge",
+   "name": "CrateBridge",
+   "version": "0.1.8",
+   "why": [
+    "risky functions: internet, loads code, runs programs, stops programs, web server"
    ]
   },
   {
@@ -190,7 +198,7 @@
   {
    "repo": "anthonytheinventor/s61-mpc",
    "name": "Komplete Kontrol S61 MK2",
-   "version": "0.9.0",
+   "version": "0.9.2",
    "why": [
     "risky functions: loads code, runs programs, web server"
    ]
@@ -957,6 +965,15 @@
    ]
   },
   {
+   "repo": "davidmoreno/rtpmidid",
+   "name": "rtpmidid",
+   "version": "26.12",
+   "why": [
+    "risky functions: internet, loads code, runs programs, stops programs, system changes, web server",
+    "installer does: changes passwords or SSH keys, remounts system read-write"
+   ]
+  },
+  {
    "repo": "domjancik/schema-mpc",
    "name": "schema input",
    "version": "0.1.0",
@@ -1007,9 +1024,17 @@
   {
    "repo": "jhirn/steMPC",
    "name": "steMPC",
-   "version": "0.3.0",
+   "version": "0.3.1",
    "why": [
     "risky functions: loads code, runs programs"
+   ]
+  },
+  {
+   "repo": "GreasyCratez/Stormz",
+   "name": "Stormz",
+   "version": "0.1.0",
+   "why": [
+    "same plugin ID as stream (maybe a copy)"
    ]
   },
   {
@@ -1024,7 +1049,7 @@
   {
    "repo": "sunskiefer/SurgeXXL",
    "name": "SurgeXXL",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
    ]
@@ -1048,7 +1073,7 @@
   {
    "repo": "Safian/SynthyBoy",
    "name": "SynthyBoy",
-   "version": "0.5.9-alpha",
+   "version": "0.9.2-beta",
    "why": [
     "risky functions: internet, runs programs, stops programs"
    ]
@@ -1056,7 +1081,7 @@
   {
    "repo": "Safian/SynthyBoyEQ",
    "name": "SynthyBoyEQ",
-   "version": "0.5.0-beta",
+   "version": "0.9.1-beta",
    "why": [
     "risky functions: runs programs, stops programs"
    ]
