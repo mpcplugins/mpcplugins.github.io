@@ -53,7 +53,7 @@
   {
    "repo": "Cosmo-K-444/CrateBridge",
    "name": "CrateBridge",
-   "version": "0.1.8",
+   "version": "0.1.11",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, web server"
    ]
@@ -198,7 +198,7 @@
   {
    "repo": "anthonytheinventor/s61-mpc",
    "name": "Komplete Kontrol S61 MK2",
-   "version": "0.9.2",
+   "version": "0.10.0",
    "why": [
     "risky functions: loads code, runs programs, web server"
    ]
@@ -222,7 +222,7 @@
   {
    "repo": "JoeKays/mpc-live-library",
    "name": "Live Library",
-   "version": "0.1.0",
+   "version": "0.5.0",
    "why": [
     "risky functions: loads code, runs programs",
     "installer does: remounts system read-write"
@@ -255,7 +255,15 @@
   {
    "repo": "JoeKays/mpc-live-web-mixer",
    "name": "Live Web Mixer",
-   "version": "0.2.1",
+   "version": "0.4.0",
+   "why": [
+    "installer does: remounts system read-write"
+   ]
+  },
+  {
+   "repo": "JoeKays/mpc-live-web-plugins",
+   "name": "Live Web Plugins",
+   "version": "0.5.0",
    "why": [
     "installer does: remounts system read-write"
    ]
@@ -263,7 +271,7 @@
   {
    "repo": "JoeKays/mpc-live-web-server",
    "name": "Live Web Server",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "why": [
     "risky functions: runs programs",
     "installer does: remounts system read-write"
@@ -589,7 +597,7 @@
   {
    "repo": "JoeKays/mpc-oxi-e16",
    "name": "OXI E16 for MPC",
-   "version": "2.1.1",
+   "version": "2.2.0",
    "why": [
     "installer does: remounts system read-write"
    ]
@@ -1049,7 +1057,7 @@
   {
    "repo": "sunskiefer/SurgeXXL",
    "name": "SurgeXXL",
-   "version": "0.3.0",
+   "version": "0.3.1",
    "why": [
     "risky functions: internet, loads code, runs programs, stops programs, system changes, web server"
    ]
@@ -1073,7 +1081,7 @@
   {
    "repo": "Safian/SynthyBoy",
    "name": "SynthyBoy",
-   "version": "0.9.2-beta",
+   "version": "0.9.3",
    "why": [
     "risky functions: internet, runs programs, stops programs"
    ]

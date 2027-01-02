@@ -2791,5 +2791,74 @@
  },
  "xdma/MPC-Master-Tap": {
   "found": "2027-01-01"
+ },
+ "Echoscape/SCRAWL-MPC-VST": {
+  "found": "2027-01-02"
+ },
+ "Echoscape/STARLINE-MPC-VST": {
+  "found": "2027-01-02"
+ },
+ "Echoscape/SUPERNOVA-MPC-VST": {
+  "found": "2027-01-02"
+ },
+ "Fmoop/FLAGSHIP-1": {
+  "found": "2027-01-02"
+ },
+ "Fmoop/FLUCH-SEGEN": {
+  "found": "2027-01-02"
+ },
+ "Fmoop/SEQUENCAIR": {
+  "found": "2027-01-02"
+ },
+ "Fmoop/SINGULARITY": {
+  "found": "2027-01-02"
+ },
+ "Fmoop/TRIPLE-DOUBLE": {
+  "found": "2027-01-02"
+ },
+ "GreasyCratez/Arcz": {
+  "found": "2027-01-02"
+ },
+ "GreasyCratez/Bearz": {
+  "found": "2027-01-02"
+ },
+ "GreasyCratez/Dreadz": {
+  "found": "2027-01-02"
+ },
+ "GreasyCratez/Drummerz": {
+  "found": "2027-01-02"
+ },
+ "GreasyCratez/Kickz": {
+  "found": "2027-01-02"
+ },
+ "GreasyCratez/Motorz": {
+  "found": "2027-01-02"
+ },
+ "GreasyCratez/Saucerz": {
+  "found": "2027-01-02"
+ },
+ "GreasyCratez/Shroomz": {
+  "found": "2027-01-02"
+ },
+ "JoeKays/mpc-live-web-plugins": {
+  "found": "2027-01-02"
+ },
+ "sunskiefer/MAKINA-DR": {
+  "found": "2027-01-02"
+ },
+ "Supraheadstudio/noct-synth": {
+  "found": "2027-01-02"
+ },
+ "transistor2441/MIDIsidechain": {
+  "found": "2027-01-02"
+ },
+ "transistor2441/MPCbeatGen": {
+  "found": "2027-01-02"
+ },
+ "transistor2441/MPCrumble": {
+  "found": "2027-01-02"
+ },
+ "transistor2441/TerraContour": {
+  "found": "2027-01-02"
  }
 }

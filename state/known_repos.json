@@ -136,7 +136,7 @@
   "owner": "chrispurusha",
   "description": "Grouping of the 'Alike\" projects.",
   "topics": [],
-  "stars": 4,
+  "stars": 6,
   "license": "GPL-3.0"
  },
  "alittlesound/akaiplugins": {
@@ -276,6 +276,18 @@
   "description": "Ten mastering chains for Akai MPC One Gen 1, MPC OS 3.10.1+, standalone. Each board from the Top 10 Boards mastering presets is one stereo VST2 effect plugin: load it on the mix bus or Main Output and the whole 4-stage chain runs in one insert.",
   "topics": [],
   "stars": 1,
+  "license": "MIT"
+ },
+ "GreasyCratez/Arcz": {
+  "repo": "GreasyCratez/Arcz",
+  "owner": "GreasyCratez",
+  "description": "A one-note synth voice made by an electric arc, with a 16-pad spark kit.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
   "license": "MIT"
  },
  "DoctorDisco92/arena-100": {
@@ -458,6 +470,18 @@
   "topics": [],
   "stars": 2,
   "license": "NOASSERTION"
+ },
+ "GreasyCratez/Bearz": {
+  "repo": "GreasyCratez/Bearz",
+  "owner": "GreasyCratez",
+  "description": "An analog-style drum machine with fourteen drums, a bass, a lead and a 16-step sequencer.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "GreasyCratez/Bigfuzz": {
   "repo": "GreasyCratez/Bigfuzz",
@@ -1552,6 +1576,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Dreadz": {
+  "repo": "GreasyCratez/Dreadz",
+  "owner": "GreasyCratez",
+  "description": "A box of frights: sixteen scare makers on sixteen pads, by lantern light.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/DriftRoom": {
   "repo": "GreasyCratez/DriftRoom",
   "owner": "GreasyCratez",
@@ -1672,6 +1708,18 @@
   "topics": [],
   "stars": 0,
   "license": "NOASSERTION"
+ },
+ "GreasyCratez/Drummerz": {
+  "repo": "GreasyCratez/Drummerz",
+  "owner": "GreasyCratez",
+  "description": "A drummer for people who cannot program drums: drag the drums onto a grid and it plays.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "GreasyCratez/Drumz": {
   "repo": "GreasyCratez/Drumz",
@@ -2016,6 +2064,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "Fmoop/FLAGSHIP-1": {
+  "repo": "Fmoop/FLAGSHIP-1",
+  "owner": "Fmoop",
+  "description": "FMooP FLAGSHIP-1 | Free seven-engine synthesizer for standalone MPC and Force. Binary releases, documentation and device reports.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "GreasyCratez/Flapperz": {
   "repo": "GreasyCratez/Flapperz",
   "owner": "GreasyCratez",
@@ -2070,6 +2126,14 @@
   "topics": [],
   "stars": 0,
   "license": "MIT"
+ },
+ "Fmoop/FLUCH-SEGEN": {
+  "repo": "Fmoop/FLUCH-SEGEN",
+  "owner": "Fmoop",
+  "description": "FMooP FLUCH&SEGEN | 18-engine standalone instrument with 54 factory presets for MPC and Force",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "GreasyCratez/Flutez": {
   "repo": "GreasyCratez/Flutez",
@@ -2294,7 +2358,7 @@
  "cristobaldion/g-force-384-mpc": {
   "repo": "cristobaldion/g-force-384-mpc",
   "owner": "cristobaldion",
-  "description": "G-Force 384: free effect plugin for Akai MPC by Chris (Cristobal) Dion (releases only)",
+  "description": "Free stereo bus compressor for standalone MPC and Force. Measured console response, 43 samples of latency at 44.1 kHz and a fast gain-reduction meter.",
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
@@ -2978,7 +3042,7 @@
   "owner": "Yan-1977",
   "description": "Jamiro: Novation X-Station-style polysynth (KS engine) for Akai MPC standalone. Loads your X-Station .syx banks.",
   "topics": [],
-  "stars": 1,
+  "stars": 2,
   "license": "MIT"
  },
  "sd88me/mpc-vst-je8086": {
@@ -3132,6 +3196,18 @@
   "topics": [],
   "stars": 1,
   "license": "NOASSERTION"
+ },
+ "GreasyCratez/Kickz": {
+  "repo": "GreasyCratez/Kickz",
+  "owner": "GreasyCratez",
+  "description": "A very familiar blue pad machine that only does kicks.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
  },
  "GreasyCratez/Kilnz": {
   "repo": "GreasyCratez/Kilnz",
@@ -3485,6 +3561,14 @@
   "stars": 1,
   "license": "GPL-3.0"
  },
+ "sunskiefer/MAKINA-DR": {
+  "repo": "sunskiefer/MAKINA-DR",
+  "owner": "sunskiefer",
+  "description": "Elektron Syntakt style drum machine: 29 custom voices, any voice on any of 16 tracks, in a functional groovebox. The voices are from open source elektron community os creations.",
+  "topics": [],
+  "stars": 0,
+  "license": "GPL-3.0"
+ },
  "GreasyCratez/Malletz": {
   "repo": "GreasyCratez/Malletz",
   "owner": "GreasyCratez",
@@ -3763,6 +3847,14 @@
    "vst2"
   ],
   "stars": 1,
+  "license": "MIT"
+ },
+ "transistor2441/MIDIsidechain": {
+  "repo": "transistor2441/MIDIsidechain",
+  "owner": "transistor2441",
+  "description": "A trigger note (C-2 by default) starts a ducking curve. While the curve runs, the plugin sends a MIDI Control Change whose value follows it, on its own MIDI port called MIDIsidechain. The MPC lists that port as a MIDI input, like a USB keyboard. Map the CC with MIDI Learn to a track volume, or to anything else MIDI Learn reaches (insert effect para",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "GreasyCratez/Milkcratez": {
@@ -4061,6 +4153,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Motorz": {
+  "repo": "GreasyCratez/Motorz",
+  "owner": "GreasyCratez",
+  "description": "A polysynth made of eight spinning motors: its pitch has weight.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "cristobaldion/mpc-2a-mpc": {
   "repo": "cristobaldion/mpc-2a-mpc",
   "owner": "cristobaldion",
@@ -4138,6 +4242,22 @@
   "description": "Makes an Akai MPC standalone a class-compliant USB audio interface on its USB device port: an LD_PRELOAD addin",
   "topics": [],
   "stars": 17,
+  "license": "MIT"
+ },
+ "transistor2441/MPCbeatGen": {
+  "repo": "transistor2441/MPCbeatGen",
+  "owner": "transistor2441",
+  "description": "A rhythm generator for standalone Akai MPCs, designed for MPCtakt. It is an insert effect: the sound passes through unchanged, and the notes go out on the plugin's own MIDI port, MPCbeatGen, locked to the MPC's transport.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "transistor2441/MPCrumble": {
+  "repo": "transistor2441/MPCrumble",
+  "owner": "transistor2441",
+  "description": "A techno rumble generator for standalone Akai MPCs, used as an insert effect on the kick track. It detects the kicks, follows their pitch and builds a rumble from 4 parallel slots (15 modules), ducked under every kick, mono in the low end and limited. The kick passes through untouched (Kick level). Inspired by what Rumble Forge (Kreuzberg Audio) ca",
+  "topics": [],
+  "stars": 0,
   "license": "MIT"
  },
  "transistor2441/MPCtakt": {
@@ -4345,6 +4465,14 @@
    "mpc-plugin",
    "vst2"
   ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "Supraheadstudio/noct-synth": {
+  "repo": "Supraheadstudio/noct-synth",
+  "owner": "Supraheadstudio",
+  "description": "Free multi-engine synth for standalone MPCs, by White Ritual",
+  "topics": [],
   "stars": 0,
   "license": "MIT"
  },
@@ -5680,6 +5808,18 @@
   "stars": 2,
   "license": "GPL-3.0"
  },
+ "GreasyCratez/Saucerz": {
+  "repo": "GreasyCratez/Saucerz",
+  "owner": "GreasyCratez",
+  "description": "A space-age effects console: fuzz, sub octave, ring modulation and a six-way phase filter on two foot pedals.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Saxz": {
   "repo": "GreasyCratez/Saxz",
   "owner": "GreasyCratez",
@@ -5736,6 +5876,14 @@
   "repo": "drj-io/SlowOps.Scratchivision",
   "owner": "drj-io",
   "description": "Scratchivision is an MPC plugin (MPC OS 3.10.1+, built for the MPC XL) that turns a turntable with Serato-style control vinyl into a scratch controller for a sample. It is an insert effect: timecode audio goes into the track, the scratched sample comes out.",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "Echoscape/SCRAWL-MPC-VST": {
+  "repo": "Echoscape/SCRAWL-MPC-VST",
+  "owner": "Echoscape",
+  "description": "SCRAWL MPC VST",
   "topics": [],
   "stars": 0,
   "license": "MIT"
@@ -5885,6 +6033,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "Fmoop/SEQUENCAIR": {
+  "repo": "Fmoop/SEQUENCAIR",
+  "owner": "Fmoop",
+  "description": "FMooP SEQUENCAIR | Two-track step sequencer with ÜBEL&GEMEIN and WAHN&SINN for standalone MPC and Akai Force.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
+ },
  "Echoscape/SERIES-9-MPC-VST": {
   "repo": "Echoscape/SERIES-9-MPC-VST",
   "owner": "Echoscape",
@@ -6010,6 +6166,18 @@
   "stars": 0,
   "license": "MIT"
  },
+ "GreasyCratez/Shroomz": {
+  "repo": "GreasyCratez/Shroomz",
+  "owner": "GreasyCratez",
+  "description": "A West Coast style synth: fold a wave, patch it with cords, and close it in a gate that rings like a drum.",
+  "topics": [
+   "akai-mpc",
+   "mpc-plugin",
+   "vst2"
+  ],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Shufflez": {
   "repo": "GreasyCratez/Shufflez",
   "owner": "GreasyCratez",
@@ -6083,6 +6251,14 @@
   ],
   "stars": 0,
   "license": "MIT"
+ },
+ "Fmoop/SINGULARITY": {
+  "repo": "Fmoop/SINGULARITY",
+  "owner": "Fmoop",
+  "description": "FMooP stereo reverb for Akai Force and MPC One Gen 2. Freeware, nine presets, ARM32 and ARM64.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "garrettw472/SinWarp": {
   "repo": "garrettw472/SinWarp",
@@ -6531,6 +6707,14 @@
   "stars": 0,
   "license": "MIT"
  },
+ "Echoscape/STARLINE-MPC-VST": {
+  "repo": "Echoscape/STARLINE-MPC-VST",
+  "owner": "Echoscape",
+  "description": "Starline MPC VST",
+  "topics": [],
+  "stars": 0,
+  "license": "MIT"
+ },
  "GreasyCratez/Staticz": {
   "repo": "GreasyCratez/Staticz",
   "owner": "GreasyCratez",
@@ -6818,6 +7002,14 @@
   "topics": [],
   "stars": 0,
   "license": "MIT"
+ },
+ "Echoscape/SUPERNOVA-MPC-VST": {
+  "repo": "Echoscape/SUPERNOVA-MPC-VST",
+  "owner": "Echoscape",
+  "description": "The easiest way is the ECHOSCAPE Plugin Store. By hand:",
+  "topics": [],
+  "stars": 0,
+  "license": null
  },
  "GreasyCratez/Surfz": {
   "repo": "GreasyCratez/Surfz",
@@ -7126,7 +7318,7 @@
  "DUCKTILAR-MPC/syncutor-sy-16": {
   "repo": "DUCKTILAR-MPC/syncutor-sy-16",
   "owner": "DUCKTILAR-MPC",
-  "description": "MPC plugin with 16 synthetic drums, selector, groovebox with chromatic layering, macros, mixer, FX and presets.",
+  "description": "MPC plugin: 16 synthetic drums, 80 voices' polyphony, (auto)selector, (not still auto-sequenced) groovebox with monophonic chromatic layering, macros, mixer, FX and presets' morphing. Stay updated to obtain the most.",
   "topics": [
    "akai-mpc",
    "drum-machine",
@@ -7283,6 +7475,14 @@
    "mpc-plugin",
    "vst2"
   ],
+  "stars": 0,
+  "license": "MIT"
+ },
+ "transistor2441/TerraContour": {
+  "repo": "transistor2441/TerraContour",
+  "owner": "transistor2441",
+  "description": "A wave terrain synthesizer for standalone Akai MPCs. An image is a landscape, and the closed line that you draw on it with a finger is the sound.",
+  "topics": [],
   "stars": 0,
   "license": "MIT"
  },
@@ -7568,6 +7768,14 @@
   "topics": [],
   "stars": 1,
   "license": "MIT"
+ },
+ "Fmoop/TRIPLE-DOUBLE": {
+  "repo": "Fmoop/TRIPLE-DOUBLE",
+  "owner": "Fmoop",
+  "description": "FMooP TRIPLE-DOUBLE: a subtractive synthesizer with BLOOM, ECHO and AURA for standalone MPC and Akai Force. Free binary releases and documentation.",
+  "topics": [],
+  "stars": 0,
+  "license": "NOASSERTION"
  },
  "GreasyCratez/Tritopz": {
   "repo": "GreasyCratez/Tritopz",
